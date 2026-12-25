@@ -1,6 +1,6 @@
 # Tuning walkthrough implementation plan
 
-> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
+> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [x]`) syntax for tracking.
 
 **Goal:** Let the user rehearse an evidence-based ISP parameter selection and release review.
 
@@ -28,10 +28,10 @@ Real bundled data only. Product gates are explicitly illustrative, selected afte
 
 **Interfaces:** `summarize(results: dict) -> dict` emits source candidate scores, frozen configs and evaluation gates per method. `main()` adds source-report hash/revision and writes artifacts.
 
-- [ ] Add tests using existing results: bilateral passes both RAW gates but fails rendered minimum; Gaussian fails individual regression gate; both identify instance siddcc-0076 as worst rendered result. Reject incomplete baseline pairing.
-- [ ] Run targeted tests and observe failure before adding the implementation.
-- [ ] Implement the derivation without re-running the ISP study; produce figure and validated standalone presets including identity and sharpening ablation.
-- [ ] Run tests, generate artifacts, inspect figure and exact numeric values, then commit.
+- [x] Add tests using existing results: bilateral passes both RAW gates but fails rendered minimum; Gaussian fails individual regression gate; both identify instance siddcc-0076 as worst rendered result. Reject incomplete baseline pairing.
+- [x] Run targeted tests and observe failure before adding the implementation.
+- [x] Implement the derivation without re-running the ISP study; produce figure and validated standalone presets including identity and sharpening ablation.
+- [x] Run tests, generate artifacts, inspect figure and exact numeric values, then commit.
 
 ## Task 2: Launch exact workbench cases
 
@@ -39,17 +39,17 @@ Real bundled data only. Product gates are explicitly illustrative, selected afte
 
 **Interfaces:** `parseLaunch(search, sampleIds)` returns `{sample, config}` with defaults merged, using pixls-2249 when no sample is specified. Reject unknown samples, config over 20000 characters, invalid config and inherited-property names. `selectSample(id, initialConfig=defaults)` initializes settings before asynchronous metadata work.
 
-- [ ] Add failing tests for default launch, configured launch, invalid sample/config/size, and inherited-property keys.
-- [ ] Implement validation and bootstrap integration; preserve existing sample-switch behavior.
-- [ ] Run Node tests and verify actual browser result config for a walkthrough link, a subsequent sample switch, and a malformed launch.
-- [ ] Commit the tested launch support.
+- [x] Add failing tests for default launch, configured launch, invalid sample/config/size, and inherited-property keys.
+- [x] Implement validation and bootstrap integration; preserve existing sample-switch behavior.
+- [x] Run Node tests and verify actual browser result config for a walkthrough link, a subsequent sample switch, and a malformed launch.
+- [x] Commit the tested launch support.
 
 ## Task 3: Teach, connect and publish
 
 **Files:** create `docs/tuning-walkthrough.md`, `reports/tuning-record-template.txt`; modify `README.md`, `docs/learning.md`, `web/index.html`, and document styles if required.
 
-- [ ] Write the brief, evidence audit, calibration decisions, controlled trials, tuning sweep, freeze, held-out reveal, release review, and further experiment instructions with source attribution.
-- [ ] Include exact launch/config links, prediction and review disclosures, actual per-instance failures, and the reusable tuning record. Mark unperformed visual/performance gates pending.
-- [ ] Build/check site, verify actual launch links, desktop/mobile rendering and source/data links; run the complete relevant suites once after integration.
-- [ ] Obtain one independent review of this change, resolve material findings once, and commit.
+- [x] Write the brief, evidence audit, calibration decisions, controlled trials, tuning sweep, freeze, held-out reveal, release review, and further experiment instructions with source attribution.
+- [x] Include exact launch/config links, prediction and review disclosures, actual per-instance failures, and the reusable tuning record. Mark unperformed visual/performance gates pending.
+- [x] Build/check site, verify actual launch links, desktop/mobile rendering and source/data links; run the complete relevant suites once after integration.
+- [x] Obtain one independent review of this change, resolve material findings once, and commit.
 - [ ] Push to the existing GitHub repository, verify CI, publish the existing public Site, verify the live guide, and stop the owned preview server.
