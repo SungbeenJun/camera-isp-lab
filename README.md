@@ -4,6 +4,8 @@ An interactive, reproducible camera image signal processing laboratory by Sungbe
 
 **[Live workbench](https://sungbeen-camera-isp-lab.junsb090.chatgpt.site)** · [Methods](docs/methods.md) · [Learning path](docs/learning.md) · [Data provenance](docs/data.md) · [Interview walkthrough](docs/interview.md)
 
+**Practice an engineering review:** the [guided tuning assignment](https://sungbeen-camera-isp-lab.junsb090.chatgpt.site/docs/tuning-walkthrough) takes you from a simulated product brief through calibration decisions, real RAW trials, parameter selection, validation failures and a release decision. It includes exact workbench presets, revealable results and a [blank tuning record](reports/tuning-record-template.txt). Read the [walkthrough source](docs/tuning-walkthrough.md) in this repository. The measurements are real; the acceptance gates are explicitly retrospective teaching examples.
+
 **Start with a diagnosis:** the [worked black-level lesson](docs/learning.md#black-level) explains why a 0.002 residual error changes weak and strong signals by very different percentages, how it can become a color problem, and what distinguishes it from exposure or white-balance gain. Reproduce its measured figure with `python scripts/black_level_case.py`.
 
 ![Denoising a real smartphone RAW crop](reports/03-denoise.png)
@@ -44,6 +46,7 @@ python -m isp_lab.cli prepare photo.DNG --crop 100 200 544 544 --output data/loc
 
 # Reproduce studies and build the website.
 python scripts/run_studies.py
+python scripts/build_tuning_walkthrough.py  # Derive the assignment from the recorded study.
 python scripts/build_site.py
 python -m http.server 8765 --directory dist
 ```

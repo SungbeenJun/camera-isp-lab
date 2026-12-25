@@ -1,0 +1,64 @@
+CAMERA ISP LAB — TUNING REVIEW RECORD
+Complete this yourself. Supplied numerical results are repository measurements;
+the walkthrough brief and thresholds are a retrospective teaching simulation.
+
+Author / date:
+Product and viewing task:
+Scope (sensor calibration / component algorithm / rendering preference):
+Primary objective and reason:
+Acceptance gates and reason (record before a NEW experiment):
+Requirements chosen before or after data inspection?:
+
+EVIDENCE AUDIT
+Dataset / release / license:
+Code revision / environment:
+Input domain / units / Bayer pattern:
+Reference construction and known limitations:
+Tuning physical scenes:
+Evaluation physical scenes:
+Has evaluation data already been inspected or used to retune?:
+Fixed ROI / masks / halo / averaging rule:
+Metrics / domain / nominal range / fixed reference renderer:
+Missing dark / flat-field / neutral / color-target evidence:
+
+CONTROLLED TRIAL
+Sample ID and camera / ISO:
+Baseline configuration file:
+Hypothesis and predicted mechanism:
+Parameter being varied and physical units:
+Other parameters held fixed, and why:
+Search grid / budget / stopping rule:
+Observed region or feature / zoom / viewing conditions:
+Uniform region observation:
+Fine structure observation:
+Edge / halo observation:
+Preference (separate from reference accuracy):
+Observation contradicting the prediction:
+Alternative explanation and distinguishing measurement:
+PNG / configuration / annotated image paths:
+
+FREEZE
+Selected configuration and exact file:
+Selection score / rationale:
+Search-boundary limitation:
+Frozen code / data / renderer / thresholds:
+Time of freeze, before evaluation inspection:
+
+VALIDATION
+Per-instance results / report path:
+Scene-weighted mean improvement:
+Worst individual regression and sample:
+Worst rendered result and sample:
+Numerical gates: pass / fail / unavailable, with values:
+Visual review evidence (pending until actually performed):
+Target-device latency / memory / power (pending if unmeasured):
+Camera calibration evidence (pending if unavailable):
+Failure diagnosis, uncertainty and next measurement:
+
+DECISION
+Ship / hold / rework, scoped to which claim?:
+Reason including failures, not only favorable averages:
+Unresolved risks and missing evidence:
+Next experiment / new untouched evaluation scenes:
+Any requirements revised after results, and why:
+What I personally ran, observed and learned:

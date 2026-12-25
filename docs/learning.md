@@ -2,6 +2,8 @@
 
 The useful outcome of this project is being able to say **what went wrong, why it produces the observed artifact, what measurement would distinguish it from another fault, and how you would verify a correction**.
 
+Want to practice the whole decision process? Take the [guided ISP tuning assignment](tuning-walkthrough.md): accept a simulated brief, decide what can be calibrated, compare real RAW candidates, freeze a configuration, then reveal validation results and make a release recommendation.
+
 Start with the worked case below. It uses the same real RAW files and Python pipeline as the workbench. You will learn three distinctions: offset versus gain, brighter versus better signal, and a higher score versus a better choice for your objective.
 
 ## A RAW number is a measurement, not a display brightness {#sensor}
