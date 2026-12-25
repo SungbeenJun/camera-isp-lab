@@ -1,0 +1,288 @@
+{
+  "thresholds_are_illustrative": true,
+  "thresholds_chosen_after_source_study": true,
+  "thresholds": {
+    "mean_raw_gain_db_min": 2.0,
+    "individual_raw_delta_db_min": -1.0,
+    "rendered_psnr_db_min": 25.0
+  },
+  "tuning": [
+    {
+      "config": {
+        "denoise": "gaussian",
+        "noise_spatial": 0.5
+      },
+      "score_raw_psnr_db": 43.64778972016087
+    },
+    {
+      "config": {
+        "denoise": "gaussian",
+        "noise_spatial": 1.0
+      },
+      "score_raw_psnr_db": 44.861218686657885
+    },
+    {
+      "config": {
+        "denoise": "bilateral",
+        "noise_spatial": 0.5,
+        "noise_sigma": 0.01
+      },
+      "score_raw_psnr_db": 41.113993614279536
+    },
+    {
+      "config": {
+        "denoise": "bilateral",
+        "noise_spatial": 0.5,
+        "noise_sigma": 0.025
+      },
+      "score_raw_psnr_db": 42.24509498015804
+    },
+    {
+      "config": {
+        "denoise": "bilateral",
+        "noise_spatial": 0.5,
+        "noise_sigma": 0.05
+      },
+      "score_raw_psnr_db": 42.86132730548249
+    },
+    {
+      "config": {
+        "denoise": "bilateral",
+        "noise_spatial": 1.0,
+        "noise_sigma": 0.01
+      },
+      "score_raw_psnr_db": 42.885762544140874
+    },
+    {
+      "config": {
+        "denoise": "bilateral",
+        "noise_spatial": 1.0,
+        "noise_sigma": 0.025
+      },
+      "score_raw_psnr_db": 45.556363879126074
+    },
+    {
+      "config": {
+        "denoise": "bilateral",
+        "noise_spatial": 1.0,
+        "noise_sigma": 0.05
+      },
+      "score_raw_psnr_db": 46.35522548694714
+    }
+  ],
+  "evaluation": {
+    "gaussian": {
+      "config": {
+        "exposure_ev": 0.0,
+        "black_offset": 0.0,
+        "wb_r": 1.0,
+        "wb_g": 1.0,
+        "wb_b": 1.0,
+        "demosaic": "mhc",
+        "denoise": "gaussian",
+        "denoise_position": "raw",
+        "noise_spatial": 1.0,
+        "noise_sigma": 0.025,
+        "tone_strength": 0.0,
+        "sharpen": 0.0,
+        "clip_negative": false
+      },
+      "mean_raw_gain_db": 3.6905652874179204,
+      "mean_rendered_psnr_db": 31.417737939168767,
+      "worst_raw_delta": {
+        "sample": "siddcc-0090",
+        "scene": "004",
+        "raw_psnr_db": 36.35689527246926,
+        "srgb_psnr_db": 32.73617063896222,
+        "srgb_ssim": 0.8652447115896121,
+        "raw_delta_db": -4.456121803407505
+      },
+      "worst_rendered": {
+        "sample": "siddcc-0076",
+        "scene": "004",
+        "raw_psnr_db": 34.44643233605482,
+        "srgb_psnr_db": 22.90064980934998,
+        "srgb_ssim": 0.46233591011315484,
+        "raw_delta_db": 6.938440930287346
+      },
+      "instances": [
+        {
+          "sample": "siddcc-0055",
+          "scene": "003",
+          "raw_psnr_db": 35.31231178509505,
+          "srgb_psnr_db": 32.42513148989295,
+          "srgb_ssim": 0.9131509004401044,
+          "raw_delta_db": 5.769465718081246
+        },
+        {
+          "sample": "siddcc-0064",
+          "scene": "003",
+          "raw_psnr_db": 37.68572705788494,
+          "srgb_psnr_db": 34.26168115558208,
+          "srgb_ssim": 0.8977072649280653,
+          "raw_delta_db": 7.660049872445555
+        },
+        {
+          "sample": "siddcc-0070",
+          "scene": "003",
+          "raw_psnr_db": 54.26290462802031,
+          "srgb_psnr_db": 36.4165101552315,
+          "srgb_ssim": 0.9208889732453387,
+          "raw_delta_db": 9.728028225278464
+        },
+        {
+          "sample": "siddcc-0076",
+          "scene": "004",
+          "raw_psnr_db": 34.44643233605482,
+          "srgb_psnr_db": 22.90064980934998,
+          "srgb_ssim": 0.46233591011315484,
+          "raw_delta_db": 6.938440930287346
+        },
+        {
+          "sample": "siddcc-0087",
+          "scene": "004",
+          "raw_psnr_db": 37.22045202888339,
+          "srgb_psnr_db": 29.76628438599385,
+          "srgb_ssim": 0.7265209329325204,
+          "raw_delta_db": -3.4964712181775823
+        },
+        {
+          "sample": "siddcc-0090",
+          "scene": "004",
+          "raw_psnr_db": 36.35689527246926,
+          "srgb_psnr_db": 32.73617063896222,
+          "srgb_ssim": 0.8652447115896121,
+          "raw_delta_db": -4.456121803407505
+        }
+      ],
+      "gates": {
+        "mean_raw_gain": true,
+        "individual_raw_regression": false,
+        "minimum_rendered_psnr": false
+      },
+      "numerical_gates_pass": false,
+      "release_decision": "hold",
+      "unverified_gates": [
+        "documented visual review",
+        "target-device performance",
+        "camera calibration"
+      ]
+    },
+    "bilateral": {
+      "config": {
+        "exposure_ev": 0.0,
+        "black_offset": 0.0,
+        "wb_r": 1.0,
+        "wb_g": 1.0,
+        "wb_b": 1.0,
+        "demosaic": "mhc",
+        "denoise": "bilateral",
+        "denoise_position": "raw",
+        "noise_spatial": 1.0,
+        "noise_sigma": 0.05,
+        "tone_strength": 0.0,
+        "sharpen": 0.0,
+        "clip_negative": false
+      },
+      "mean_raw_gain_db": 3.8381020344063157,
+      "mean_rendered_psnr_db": 30.816496888565283,
+      "worst_raw_delta": {
+        "sample": "siddcc-0090",
+        "scene": "004",
+        "raw_psnr_db": 42.15140442049552,
+        "srgb_psnr_db": 34.01460743200699,
+        "srgb_ssim": 0.8789523432045214,
+        "raw_delta_db": 1.3383873446187522
+      },
+      "worst_rendered": {
+        "sample": "siddcc-0076",
+        "scene": "004",
+        "raw_psnr_db": 30.366940929718513,
+        "srgb_psnr_db": 19.917041896680697,
+        "srgb_ssim": 0.2283926622997605,
+        "raw_delta_db": 2.85894952395104
+      },
+      "instances": [
+        {
+          "sample": "siddcc-0055",
+          "scene": "003",
+          "raw_psnr_db": 33.15288550211284,
+          "srgb_psnr_db": 31.340491192356602,
+          "srgb_ssim": 0.8151404890327477,
+          "raw_delta_db": 3.6100394350990364
+        },
+        {
+          "sample": "siddcc-0064",
+          "scene": "003",
+          "raw_psnr_db": 33.67643113105058,
+          "srgb_psnr_db": 32.93643462160133,
+          "srgb_ssim": 0.7971255390635271,
+          "raw_delta_db": 3.650753945611193
+        },
+        {
+          "sample": "siddcc-0070",
+          "scene": "003",
+          "raw_psnr_db": 54.1798306626316,
+          "srgb_psnr_db": 36.37780075481251,
+          "srgb_ssim": 0.9189306710284557,
+          "raw_delta_db": 9.644954259889758
+        },
+        {
+          "sample": "siddcc-0076",
+          "scene": "004",
+          "raw_psnr_db": 30.366940929718513,
+          "srgb_psnr_db": 19.917041896680697,
+          "srgb_ssim": 0.2283926622997605,
+          "raw_delta_db": 2.85894952395104
+        },
+        {
+          "sample": "siddcc-0087",
+          "scene": "004",
+          "raw_psnr_db": 42.64245094432909,
+          "srgb_psnr_db": 30.31260543393358,
+          "srgb_ssim": 0.7300817170760188,
+          "raw_delta_db": 1.925527697268116
+        },
+        {
+          "sample": "siddcc-0090",
+          "scene": "004",
+          "raw_psnr_db": 42.15140442049552,
+          "srgb_psnr_db": 34.01460743200699,
+          "srgb_ssim": 0.8789523432045214,
+          "raw_delta_db": 1.3383873446187522
+        }
+      ],
+      "gates": {
+        "mean_raw_gain": true,
+        "individual_raw_regression": true,
+        "minimum_rendered_psnr": false
+      },
+      "numerical_gates_pass": false,
+      "release_decision": "hold",
+      "unverified_gates": [
+        "documented visual review",
+        "target-device performance",
+        "camera calibration"
+      ]
+    }
+  },
+  "source_report": "reports/results.json",
+  "source_report_sha256": "bfe204e68ee4b56a07d8d80ba477b828391c60e30625a5be23736e534bae5473",
+  "source_experiment_revision": "d9b4ba6fe60cb2d8fe235d8d204edde9df0727e7",
+  "derivation_script_sha256": "ffb8bdcfb1e09e6fdb863b4ac8453b071ea8c9cd296f24180ba94ecadde68d43",
+  "provenance": "Derived from the published study; no new measurements. Display scores are encoded sRGB, with a fixed reference renderer.",
+  "launch_urls": {
+    "siddcc-0019/identity": "../index.html?sample=siddcc-0019&config=%7B%22exposure_ev%22%3A0.0%2C%22black_offset%22%3A0.0%2C%22wb_r%22%3A1.0%2C%22wb_g%22%3A1.0%2C%22wb_b%22%3A1.0%2C%22demosaic%22%3A%22mhc%22%2C%22denoise%22%3A%22none%22%2C%22denoise_position%22%3A%22raw%22%2C%22noise_spatial%22%3A1.0%2C%22noise_sigma%22%3A0.025%2C%22tone_strength%22%3A0.0%2C%22sharpen%22%3A0.0%2C%22clip_negative%22%3Afalse%7D",
+    "siddcc-0019/gaussian": "../index.html?sample=siddcc-0019&config=%7B%22exposure_ev%22%3A0.0%2C%22black_offset%22%3A0.0%2C%22wb_r%22%3A1.0%2C%22wb_g%22%3A1.0%2C%22wb_b%22%3A1.0%2C%22demosaic%22%3A%22mhc%22%2C%22denoise%22%3A%22gaussian%22%2C%22denoise_position%22%3A%22raw%22%2C%22noise_spatial%22%3A1.0%2C%22noise_sigma%22%3A0.025%2C%22tone_strength%22%3A0.0%2C%22sharpen%22%3A0.0%2C%22clip_negative%22%3Afalse%7D",
+    "siddcc-0019/bilateral": "../index.html?sample=siddcc-0019&config=%7B%22exposure_ev%22%3A0.0%2C%22black_offset%22%3A0.0%2C%22wb_r%22%3A1.0%2C%22wb_g%22%3A1.0%2C%22wb_b%22%3A1.0%2C%22demosaic%22%3A%22mhc%22%2C%22denoise%22%3A%22bilateral%22%2C%22denoise_position%22%3A%22raw%22%2C%22noise_spatial%22%3A1.0%2C%22noise_sigma%22%3A0.05%2C%22tone_strength%22%3A0.0%2C%22sharpen%22%3A0.0%2C%22clip_negative%22%3Afalse%7D",
+    "siddcc-0019/sharpened": "../index.html?sample=siddcc-0019&config=%7B%22exposure_ev%22%3A0.0%2C%22black_offset%22%3A0.0%2C%22wb_r%22%3A1.0%2C%22wb_g%22%3A1.0%2C%22wb_b%22%3A1.0%2C%22demosaic%22%3A%22mhc%22%2C%22denoise%22%3A%22bilateral%22%2C%22denoise_position%22%3A%22raw%22%2C%22noise_spatial%22%3A1.0%2C%22noise_sigma%22%3A0.05%2C%22tone_strength%22%3A0.0%2C%22sharpen%22%3A1.5%2C%22clip_negative%22%3Afalse%7D",
+    "siddcc-0076/identity": "../index.html?sample=siddcc-0076&config=%7B%22exposure_ev%22%3A0.0%2C%22black_offset%22%3A0.0%2C%22wb_r%22%3A1.0%2C%22wb_g%22%3A1.0%2C%22wb_b%22%3A1.0%2C%22demosaic%22%3A%22mhc%22%2C%22denoise%22%3A%22none%22%2C%22denoise_position%22%3A%22raw%22%2C%22noise_spatial%22%3A1.0%2C%22noise_sigma%22%3A0.025%2C%22tone_strength%22%3A0.0%2C%22sharpen%22%3A0.0%2C%22clip_negative%22%3Afalse%7D",
+    "siddcc-0076/gaussian": "../index.html?sample=siddcc-0076&config=%7B%22exposure_ev%22%3A0.0%2C%22black_offset%22%3A0.0%2C%22wb_r%22%3A1.0%2C%22wb_g%22%3A1.0%2C%22wb_b%22%3A1.0%2C%22demosaic%22%3A%22mhc%22%2C%22denoise%22%3A%22gaussian%22%2C%22denoise_position%22%3A%22raw%22%2C%22noise_spatial%22%3A1.0%2C%22noise_sigma%22%3A0.025%2C%22tone_strength%22%3A0.0%2C%22sharpen%22%3A0.0%2C%22clip_negative%22%3Afalse%7D",
+    "siddcc-0076/bilateral": "../index.html?sample=siddcc-0076&config=%7B%22exposure_ev%22%3A0.0%2C%22black_offset%22%3A0.0%2C%22wb_r%22%3A1.0%2C%22wb_g%22%3A1.0%2C%22wb_b%22%3A1.0%2C%22demosaic%22%3A%22mhc%22%2C%22denoise%22%3A%22bilateral%22%2C%22denoise_position%22%3A%22raw%22%2C%22noise_spatial%22%3A1.0%2C%22noise_sigma%22%3A0.05%2C%22tone_strength%22%3A0.0%2C%22sharpen%22%3A0.0%2C%22clip_negative%22%3Afalse%7D",
+    "siddcc-0076/sharpened": "../index.html?sample=siddcc-0076&config=%7B%22exposure_ev%22%3A0.0%2C%22black_offset%22%3A0.0%2C%22wb_r%22%3A1.0%2C%22wb_g%22%3A1.0%2C%22wb_b%22%3A1.0%2C%22demosaic%22%3A%22mhc%22%2C%22denoise%22%3A%22bilateral%22%2C%22denoise_position%22%3A%22raw%22%2C%22noise_spatial%22%3A1.0%2C%22noise_sigma%22%3A0.05%2C%22tone_strength%22%3A0.0%2C%22sharpen%22%3A1.5%2C%22clip_negative%22%3Afalse%7D",
+    "siddcc-0090/identity": "../index.html?sample=siddcc-0090&config=%7B%22exposure_ev%22%3A0.0%2C%22black_offset%22%3A0.0%2C%22wb_r%22%3A1.0%2C%22wb_g%22%3A1.0%2C%22wb_b%22%3A1.0%2C%22demosaic%22%3A%22mhc%22%2C%22denoise%22%3A%22none%22%2C%22denoise_position%22%3A%22raw%22%2C%22noise_spatial%22%3A1.0%2C%22noise_sigma%22%3A0.025%2C%22tone_strength%22%3A0.0%2C%22sharpen%22%3A0.0%2C%22clip_negative%22%3Afalse%7D",
+    "siddcc-0090/gaussian": "../index.html?sample=siddcc-0090&config=%7B%22exposure_ev%22%3A0.0%2C%22black_offset%22%3A0.0%2C%22wb_r%22%3A1.0%2C%22wb_g%22%3A1.0%2C%22wb_b%22%3A1.0%2C%22demosaic%22%3A%22mhc%22%2C%22denoise%22%3A%22gaussian%22%2C%22denoise_position%22%3A%22raw%22%2C%22noise_spatial%22%3A1.0%2C%22noise_sigma%22%3A0.025%2C%22tone_strength%22%3A0.0%2C%22sharpen%22%3A0.0%2C%22clip_negative%22%3Afalse%7D",
+    "siddcc-0090/bilateral": "../index.html?sample=siddcc-0090&config=%7B%22exposure_ev%22%3A0.0%2C%22black_offset%22%3A0.0%2C%22wb_r%22%3A1.0%2C%22wb_g%22%3A1.0%2C%22wb_b%22%3A1.0%2C%22demosaic%22%3A%22mhc%22%2C%22denoise%22%3A%22bilateral%22%2C%22denoise_position%22%3A%22raw%22%2C%22noise_spatial%22%3A1.0%2C%22noise_sigma%22%3A0.05%2C%22tone_strength%22%3A0.0%2C%22sharpen%22%3A0.0%2C%22clip_negative%22%3Afalse%7D",
+    "siddcc-0090/sharpened": "../index.html?sample=siddcc-0090&config=%7B%22exposure_ev%22%3A0.0%2C%22black_offset%22%3A0.0%2C%22wb_r%22%3A1.0%2C%22wb_g%22%3A1.0%2C%22wb_b%22%3A1.0%2C%22demosaic%22%3A%22mhc%22%2C%22denoise%22%3A%22bilateral%22%2C%22denoise_position%22%3A%22raw%22%2C%22noise_spatial%22%3A1.0%2C%22noise_sigma%22%3A0.05%2C%22tone_strength%22%3A0.0%2C%22sharpen%22%3A1.5%2C%22clip_negative%22%3Afalse%7D"
+  }
+}

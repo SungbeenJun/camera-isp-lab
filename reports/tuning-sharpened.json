@@ -1,0 +1,15 @@
+{
+  "exposure_ev": 0.0,
+  "black_offset": 0.0,
+  "wb_r": 1.0,
+  "wb_g": 1.0,
+  "wb_b": 1.0,
+  "demosaic": "mhc",
+  "denoise": "bilateral",
+  "denoise_position": "raw",
+  "noise_spatial": 1.0,
+  "noise_sigma": 0.05,
+  "tone_strength": 0.0,
+  "sharpen": 1.5,
+  "clip_negative": false
+}
