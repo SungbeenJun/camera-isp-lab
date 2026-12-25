@@ -8,12 +8,12 @@ How do bilinear and Malvar–He–Cutler reconstruction differ with every later 
 
 | Capture | sRGB RMS difference | Maximum difference | Bilinear ms | MHC ms |
 |---|---|---|---|---|
-| pixls-131 | 0.025 | 0.294 | 62.116 | 54.898 |
-| pixls-830 | 0.011 | 0.123 | 73.152 | 101.283 |
-| pixls-880 | 0.007 | 0.165 | 76.539 | 61.153 |
-| pixls-1035 | 0.010 | 0.238 | 284.480 | 91.888 |
-| pixls-1325 | 0.023 | 0.279 | 59.371 | 52.100 |
-| pixls-2249 | 0.036 | 0.485 | 60.230 | 48.786 |
+| pixls-131 | 0.025 | 0.294 | 75.902 | 56.962 |
+| pixls-830 | 0.011 | 0.123 | 59.137 | 51.706 |
+| pixls-880 | 0.007 | 0.165 | 59.442 | 51.253 |
+| pixls-1035 | 0.010 | 0.238 | 55.843 | 57.698 |
+| pixls-1325 | 0.023 | 0.279 | 57.534 | 48.298 |
+| pixls-2249 | 0.036 | 0.485 | 59.727 | 51.661 |
 
 ## Interpretation and limits
 
