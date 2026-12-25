@@ -26,16 +26,16 @@ Use real bundled captures. Keep intensity groups fixed. Preserve signed intermed
 
 **Files:** `scripts/black_level_case.py`, `reports/black-level-case.json`, `reports/black-level-case.png`, `docs/learning.md`.
 
-- [ ] Reproduce measured fixed-band means and verify actual normalized differences against -0.002, RGB offset against -0.002 * 4 * CCM @ as-shot gains, and digital exposure against multiplication by 1.2.
-- [ ] Save source/payload hashes, configurations, results and limits with the figure.
-- [ ] Write the self-contained lesson: model, prediction, measurement, explanation, diagnostic rule, limits, exercise with revealed reasoning, and further takeaways.
-- [ ] Inspect the figure and verify the numerical claims directly from saved evidence. No new pipeline behavior requires additional unit tests.
+- [x] Reproduce measured fixed-band means and verify actual normalized differences against -0.002, RGB offset against -0.002 * 4 * CCM @ as-shot gains, and digital exposure against multiplication by 1.2.
+- [x] Save source/payload hashes, configurations, results and limits with the figure.
+- [x] Write the self-contained lesson: model, prediction, measurement, explanation, diagnostic rule, limits, exercise with revealed reasoning, and further takeaways.
+- [x] Inspect the figure and verify the numerical claims directly from saved evidence. No new pipeline behavior requires additional unit tests.
 
 ## Task 2: Connect and publish
 
 **Files:** `web/index.html`, `web/app.js`, `web/styles.css`, `README.md`.
 
-- [ ] Add a prominent lesson link and clarify the existing residual-black control; keep current settings and schema compatible.
-- [ ] Build and check local links, lesson anchors, responsive rendering, and unchanged workbench startup.
-- [ ] Obtain one independent review limited to the new scientific explanation and evidence; resolve material issues once.
+- [x] Add a prominent lesson link and clarify the existing residual-black control; keep current settings and schema compatible.
+- [x] Build and check local links, lesson anchors, responsive rendering, and unchanged workbench startup.
+- [x] Obtain one independent review limited to the new scientific explanation and evidence; resolve material issues once.
 - [ ] Commit, publish the existing public Site, verify the live lesson, and hand off the useful takeaway directly in chat.

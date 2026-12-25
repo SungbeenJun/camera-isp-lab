@@ -1,0 +1,194 @@
+{
+  "source_revision": "fc4a222e743a60e9851605b0409e9c5da92fec6d",
+  "source_dirty": true,
+  "implementation_sha256": {
+    "scripts/black_level_case.py": "ccc2273e00254d89ef3e4961e0377962b0209ceb58fa390e99153d18c97f8736",
+    "src/isp_lab/core.py": "004bf83b4b710c24d48171f06a26cc7dff8f5003c887b26ce6eaf7881e4c06fc",
+    "src/isp_lab/data.py": "8a103e36f9ebe4c2a24342df3d36064daebb804756310629783d28f1198d643f",
+    "src/isp_lab/experiments.py": "bf91177cf6c18a596c9cd51fab3d67f44f8631b7e19d6e030b1893196d474567"
+  },
+  "python": "3.12.4",
+  "numpy": "2.5.5",
+  "baseline_config": {
+    "exposure_ev": 2,
+    "black_offset": 0.0,
+    "wb_r": 1.0,
+    "wb_g": 1.0,
+    "wb_b": 1.0,
+    "demosaic": "mhc",
+    "denoise": "none",
+    "denoise_position": "raw",
+    "noise_spatial": 1.0,
+    "noise_sigma": 0.025,
+    "tone_strength": 0.0,
+    "sharpen": 0.0,
+    "clip_negative": false
+  },
+  "changed_config": {
+    "exposure_ev": 2,
+    "black_offset": 0.002,
+    "wb_r": 1.0,
+    "wb_g": 1.0,
+    "wb_b": 1.0,
+    "demosaic": "mhc",
+    "denoise": "none",
+    "denoise_position": "raw",
+    "noise_spatial": 1.0,
+    "noise_sigma": 0.025,
+    "tone_strength": 0.0,
+    "sharpen": 0.0,
+    "clip_negative": false
+  },
+  "gain_config": {
+    "exposure_ev": 2.263034405833794,
+    "black_offset": 0.0,
+    "wb_r": 1.0,
+    "wb_g": 1.0,
+    "wb_b": 1.0,
+    "demosaic": "mhc",
+    "denoise": "none",
+    "denoise_position": "raw",
+    "noise_spatial": 1.0,
+    "noise_sigma": 0.025,
+    "tone_strength": 0.0,
+    "sharpen": 0.0,
+    "clip_negative": false
+  },
+  "offset_normalized_white_range": 0.002,
+  "protocol": "512x512 interior; measured green sites sorted once by baseline normalized value. Rank bands [0,.2), [.4,.6), [.8,1], integer boundaries; groups fixed for the changed run.",
+  "limits": "Signal bands contain scene structure; they are not noise estimates. Baseline metadata is not calibrated truth. Model checks apply before clipping, with filters/tone/sharpen off. No sensor parameters are estimated.",
+  "samples": [
+    {
+      "sample": "pixls-880",
+      "camera": "Panasonic DMC-GF1",
+      "payload_sha256": "1fdec7c7494f4c7eb022b7c9473b9654928b7716bf2ae72467ea40bff07dad47",
+      "source_url": "https://raw.pixls.us/getfile.php/880/nice/Panasonic - DMC-GF1 - 4:3.rw2",
+      "bands": [
+        {
+          "band": "lowest fifth",
+          "samples": 26214,
+          "before_mean": 0.003954816242966755,
+          "after_mean": 0.001954816242966755,
+          "absolute_change": -0.002,
+          "relative_change_pct": -50.57124976556875
+        },
+        {
+          "band": "middle fifth",
+          "samples": 26215,
+          "before_mean": 0.01985090359275239,
+          "after_mean": 0.017850903592752394,
+          "absolute_change": -0.001999999999999995,
+          "relative_change_pct": -10.075108121174894
+        },
+        {
+          "band": "highest fifth",
+          "samples": 26215,
+          "before_mean": 0.06675675516324678,
+          "after_mean": 0.06475675516324676,
+          "absolute_change": -0.0020000000000000157,
+          "relative_change_pct": -2.99595148851861
+        }
+      ],
+      "linear_rgb_delta_mean": [
+        -0.021840135157296416,
+        -0.0069160263744673925,
+        -0.012704432914093905
+      ],
+      "linear_rgb_delta_prediction": [
+        -0.02184013515720509,
+        -0.006916026374428359,
+        -0.012704432914010525
+      ],
+      "max_offset_model_error": 5.30825383648903e-16,
+      "max_gain_model_error": 0.0
+    },
+    {
+      "sample": "pixls-1035",
+      "camera": "Canon EOS 550D",
+      "payload_sha256": "e76bb1398ccf2eacf58be54dce3abcad5fdd008711fb2ae66d4ae18d7b37b601",
+      "source_url": "https://raw.pixls.us/getfile.php/1035/nice/Canon - EOS 550D - RAW (3:2).CR2",
+      "bands": [
+        {
+          "band": "lowest fifth",
+          "samples": 26214,
+          "before_mean": 0.005353745134974967,
+          "after_mean": 0.003353745134974968,
+          "absolute_change": -0.001999999999999999,
+          "relative_change_pct": -37.357026708918056
+        },
+        {
+          "band": "middle fifth",
+          "samples": 26215,
+          "before_mean": 0.025249503958091266,
+          "after_mean": 0.023249503958091264,
+          "absolute_change": -0.0020000000000000018,
+          "relative_change_pct": -7.920947688000409
+        },
+        {
+          "band": "highest fifth",
+          "samples": 26215,
+          "before_mean": 0.16544855978340356,
+          "after_mean": 0.16344855978340356,
+          "absolute_change": -0.0020000000000000018,
+          "relative_change_pct": -1.2088349409739771
+        }
+      ],
+      "linear_rgb_delta_mean": [
+        -0.02432938223069608,
+        -0.003253883463465905,
+        -0.015433637284788321
+      ],
+      "linear_rgb_delta_prediction": [
+        -0.024329382230772915,
+        -0.0032538834634800746,
+        -0.015433637284813576
+      ],
+      "max_offset_model_error": 3.389649672058681e-15,
+      "max_gain_model_error": 0.0
+    },
+    {
+      "sample": "pixls-2249",
+      "camera": "Nikon D700",
+      "payload_sha256": "5ef3f77c7ca60d995e96390e2d76a38faf22abcd53cf87a8e54025bafeb78a49",
+      "source_url": "https://raw.pixls.us/getfile.php/2249/nice/Nikon - D700 - 14bit 14bit compressed (Lossless) (3:2).NEF",
+      "bands": [
+        {
+          "band": "lowest fifth",
+          "samples": 26214,
+          "before_mean": 0.0496196762790183,
+          "after_mean": 0.047619676279018294,
+          "absolute_change": -0.0020000000000000087,
+          "relative_change_pct": -4.03065910537935
+        },
+        {
+          "band": "middle fifth",
+          "samples": 26215,
+          "before_mean": 0.16422847333646562,
+          "after_mean": 0.16222847333646562,
+          "absolute_change": -0.0020000000000000018,
+          "relative_change_pct": -1.2178156195256538
+        },
+        {
+          "band": "highest fifth",
+          "samples": 26215,
+          "before_mean": 0.48516692369171877,
+          "after_mean": 0.48316692369171876,
+          "absolute_change": -0.0020000000000000018,
+          "relative_change_pct": -0.4122292560221659
+        }
+      ],
+      "linear_rgb_delta_mean": [
+        -0.018314308512349362,
+        -0.00733299681087372,
+        -0.011593865163347686
+      ],
+      "linear_rgb_delta_prediction": [
+        -0.018314308512379033,
+        -0.007332996810872124,
+        -0.011593865163309645
+      ],
+      "max_offset_model_error": 3.66720542821497e-15,
+      "max_gain_model_error": 0.0
+    }
+  ]
+}

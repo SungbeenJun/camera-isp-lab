@@ -4,6 +4,8 @@ An interactive, reproducible camera image signal processing laboratory by Sungbe
 
 **[Live workbench](https://sungbeen-camera-isp-lab.junsb090.chatgpt.site)** · [Methods](docs/methods.md) · [Learning path](docs/learning.md) · [Data provenance](docs/data.md) · [Interview walkthrough](docs/interview.md)
 
+**Start with a diagnosis:** the [worked black-level lesson](docs/learning.md#black-level) explains why a 0.002 residual error changes weak and strong signals by very different percentages, how it can become a color problem, and what distinguishes it from exposure or white-balance gain. Reproduce its measured figure with `python scripts/black_level_case.py`.
+
 ![Denoising a real smartphone RAW crop](reports/03-denoise.png)
 
 ## What you can do

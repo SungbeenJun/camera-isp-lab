@@ -6,8 +6,8 @@ Treat this as a preparation checklist. Use only claims you can reproduce and exp
 
 1. **Problem, 30 seconds.** Explain that a RAW sensor mosaic is not a finished RGB image. Your goal is to make ISP trade-offs inspectable and reproducible on real captures.
 2. **Architecture, 45 seconds.** Show the native adapter, the shared NumPy core, the browser worker, and the experiment runner. Explain why the public demo uses native-resolution crops while the CLI tiles full frames.
-3. **One mechanism, 60 seconds.** Inspect the CFA mosaic and switch bilinear/MHC. Explain a reconstruction stencil and why a visual difference is not ground-truth accuracy.
-4. **One controlled experiment, 90 seconds.** Show the frozen scene split and paired denoising table. Describe the tuning objective, fixed clean renderer, signed RAW domain and one regression. Distinguish subset evidence from a leaderboard result.
+3. **One diagnosis, 60 seconds.** Use the [worked black-level lesson](learning.md#black-level). Predict why an additive error has a larger relative effect on weak signals, distinguish it from gain, and explain why unequal RGB errors can originate before white balance. State what dark/calibration data you would need before estimating an absolute black level.
+4. **One controlled experiment, 90 seconds.** Show the frozen scene split and paired denoising table. Explain why Gaussian and bilateral reverse rank between RAW PSNR and rendered PSNR, without claiming this table isolates the cause or establishes visual preference. Describe the tuning objective, fixed clean renderer and small evaluation scope.
 5. **Engineering decision, 45 seconds.** Explain stale worker result rejection, payload verification, or tile halos. Point to the test that would catch a failure.
 6. **Next step, 30 seconds.** Name a limitation you can address next: noise calibration, calibrated color, matched-support ordering, C++ optimization, or hardware profiling.
 

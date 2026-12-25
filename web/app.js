@@ -5,7 +5,7 @@ const stageNotes={output:'Final display: clipped to [0, 1], then piecewise sRGB 
 const groups=[
  ['LINEAR SIGNAL',[
   ['exposure_ev','Exposure',-5,5,.1,'EV · gain applied in linear RGB'],
-  ['black_offset','Black offset',-.05,.05,.0005,'Fraction of white range, subtracted after normalization'],
+  ['black_offset','Extra black subtraction',-.05,.05,.0005,'Deliberate residual error after metadata correction; +0.002 subtracts 0.2% of the white range'],
   ['clip_negative','Clip below black','checkbox','Demonstrates the bias from discarding negative samples']]],
  ['COLOR & RECONSTRUCTION',[
   ['wb_r','Red gain',.1,8,.05,'Relative to as-shot white balance'],['wb_g','Green gain',.1,8,.05,'Relative to as-shot white balance'],['wb_b','Blue gain',.1,8,.05,'Relative to as-shot white balance'],
