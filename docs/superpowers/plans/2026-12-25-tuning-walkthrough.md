@@ -52,4 +52,6 @@ Real bundled data only. Product gates are explicitly illustrative, selected afte
 - [x] Include exact launch/config links, prediction and review disclosures, actual per-instance failures, and the reusable tuning record. Mark unperformed visual/performance gates pending.
 - [x] Build/check site, verify actual launch links, desktop/mobile rendering and source/data links; run the complete relevant suites once after integration.
 - [x] Obtain one independent review of this change, resolve material findings once, and commit.
-- [ ] Push to the existing GitHub repository, verify CI, publish the existing public Site, verify the live guide, and stop the owned preview server.
+- [x] Push to the existing GitHub repository, verify CI, publish the existing public Site, verify the live guide, and stop the owned preview server.
+
+Completion: implementation commit ca5a12f passed GitHub Actions run 51775551009. Public Site version 3 deployed successfully. Live guide, figure, five downloadable files and actual bilateral workbench computation verified; owned preview server stopped. This closing update changes the execution checklist only.
