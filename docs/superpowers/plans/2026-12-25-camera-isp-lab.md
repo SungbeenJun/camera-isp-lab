@@ -73,8 +73,9 @@
 **Files:** `.github/workflows/test.yml`, `.github/workflows/pages.yml`, `LICENSE`, `THIRD_PARTY.md`, `.openai/site.json`.
 - [x] Run full tests and build; scan tracked files for unintended dataset/cache/credential content; check internal links and representative browser layouts.
 - [x] Obtain one independent whole-project code review and fix material findings with regression tests.
-- [ ] Commit verified work and create/push the intended public GitHub repository using available authorized tooling.
-- [ ] Publish the static demo with Sites, enable public access as requested, and verify the returned deployment plus user-facing URL.
+- [x] Commit verified work locally; reviewed implementation is d9b4ba6, final reports are fff575f.
+- [ ] Create/push the public GitHub repository: blocked by missing GitHub write authentication. The connected account can be identified, but Git Credential Manager has no signed-in account and the browser is at the sign-in page.
+- [x] Publish the static demo with Sites, enable public access as requested, and verify the returned deployment plus user-facing URL. Published version 1 at https://sungbeen-camera-isp-lab.junsb090.chatgpt.site on 2026-12-25.
 - [ ] Report tested capabilities, actual URLs, remaining limitations and any blocked external step accurately.
 
 ## Execution notes
