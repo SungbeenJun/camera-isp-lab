@@ -38,4 +38,13 @@ Use real bundled captures. Keep intensity groups fixed. Preserve signed intermed
 - [x] Add a prominent lesson link and clarify the existing residual-black control; keep current settings and schema compatible.
 - [x] Build and check local links, lesson anchors, responsive rendering, and unchanged workbench startup.
 - [x] Obtain one independent review limited to the new scientific explanation and evidence; resolve material issues once.
-- [ ] Commit, publish the existing public Site, verify the live lesson, and hand off the useful takeaway directly in chat.
+- [x] Commit, publish the existing public Site, verify the live lesson, and hand off the useful takeaway directly in chat.
+
+## Completion evidence
+
+- Measured lesson reproduced from clean source revision `32e1177b19fd2e276340cbcb0e782caed1f9da88`; exact implementation and payload hashes are in the report.
+- Maximum RGB offset-model error across three cameras: `3.66720542821497e-15`; digital-gain model error: zero.
+- Site build, 43 local links, 18 real RAW bundles, eight internal anchors, six existing Node tests, desktop/mobile rendering and workbench startup verified.
+- One independent scientific review: no Critical or Important issues. Corrected the Minor caveat: the bilateral filter preserves constant shifts despite being nonlinear.
+- Published version 2 to the existing public Site. Native deployment succeeded; live lesson content and its corrected filter caveat verified.
+- [Live worked lesson](https://sungbeen-camera-isp-lab.junsb090.chatgpt.site/docs/learning.html).
