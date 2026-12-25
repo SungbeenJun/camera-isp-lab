@@ -1,0 +1,14 @@
+.venv/
+.superpowers/
+.site-publish/
+dist/
+data/raw/
+data/downloads/
+runs/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.cache/
+.env*
+node_modules/
