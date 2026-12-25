@@ -1,0 +1,110 @@
+{
+  "pattern": "BGGR",
+  "domain": "normalized_unclipped_bayer",
+  "white_balance": [
+    2.4150943396226414,
+    1.0,
+    1.7297297297297298
+  ],
+  "camera_to_srgb": [
+    [
+      1.122186008298806,
+      -0.44082710435350264,
+      0.3186410960546967
+    ],
+    [
+      -0.13772483523963464,
+      1.0480514731534756,
+      0.08967336208615889
+    ],
+    [
+      -0.012053536917697628,
+      -0.32223163214804845,
+      1.334285169065746
+    ]
+  ],
+  "xyz_to_camera": [
+    [
+      1.0703125,
+      -0.3125,
+      -0.28125
+    ],
+    [
+      -0.5625,
+      1.65625,
+      -0.1171875
+    ],
+    [
+      -0.0546875,
+      0.1875,
+      0.5859375
+    ]
+  ],
+  "source_black_level": 63.75,
+  "source_white_level": 1023.0,
+  "preprocessing": "Black-subtracted and normalized by source; negative values retained; no second normalization.",
+  "color_transform": "SIDD-CC ColorMatrix2; D65 row-normalized inverse approximation.",
+  "orientation": 0,
+  "id": "siddcc-0019",
+  "instance": "0019_001_GP_00800_00640_5500_L",
+  "scene": "001",
+  "camera": "GP",
+  "iso": 800,
+  "split": "tune",
+  "path": "Raw/train/Data/0019_001_GP_00800_00640_5500_L/0019_NOISY_RAW_011.MAT",
+  "source_full_sha256": "bb83a77be57d3eec17bfdaabf55851fb8c87a9c1027aedc6a75ddf36d9eb8fda",
+  "crop_policy": "center 544x544, even origin; 16px halo",
+  "original_shape": [
+    3036,
+    4048
+  ],
+  "crop_origin": [
+    1246,
+    1752
+  ],
+  "range": [
+    21276472,
+    27882807
+  ],
+  "range_sha256": "b0abd3d05ad0cb6c4efc43a9d61a93a98c478531836ed2c6ffd8ddab1c7719cd",
+  "source_url": "https://huggingface.co/datasets/MhdMohammadi/SIDD-CC/resolve/5eb2ab6375d7f99f36b59bb5aacb46af18409412/Raw/train/Data/0019_001_GP_00800_00640_5500_L/0019_NOISY_RAW_011.MAT",
+  "name": "Scene 001 / GP / ISO 800",
+  "dataset": "SIDD-CC",
+  "dataset_revision": "5eb2ab6375d7f99f36b59bb5aacb46af18409412",
+  "license": "SIDD terms of use (upstream MIT)",
+  "source_author": "SIDD: Abdelhamed, Lin, Brown; SIDD-CC: Mohammadi et al.",
+  "reference_provenance": {
+    "original_shape": [
+      3036,
+      4048
+    ],
+    "crop_origin": [
+      1246,
+      1752
+    ],
+    "range": [
+      21276472,
+      27882807
+    ],
+    "range_sha256": "f9460fc46c0ec2a4e9deabd671ce9642f05934a3e40e8e0458806d9a1ee3faac",
+    "source_url": "https://huggingface.co/datasets/MhdMohammadi/SIDD-CC/resolve/5eb2ab6375d7f99f36b59bb5aacb46af18409412/Raw/train/Data/0019_001_GP_00800_00640_5500_L/0019_GT_RAW_011.MAT"
+  },
+  "metadata_source": "https://huggingface.co/datasets/MhdMohammadi/SIDD-CC/resolve/5eb2ab6375d7f99f36b59bb5aacb46af18409412/Raw/train/Data/0019_001_GP_00800_00640_5500_L/0019_METADATA_RAW_011.MAT",
+  "acquired": "2026-12-25",
+  "reference_description": "SIDD-CC burst-averaged estimated reference, not noise-free physical truth",
+  "halo": 16,
+  "valid_region": [
+    16,
+    16,
+    512,
+    512
+  ],
+  "schema_version": 1,
+  "shape": [
+    544,
+    544
+  ],
+  "dtype": "float32",
+  "payload_sha256": "8ac11317cdfb917496e7ecbebaa7a2ab65958bc2e33ef053e45ed824bf4cb727",
+  "reference_sha256": "62b7bdf66b86889d9d779909a0c83ff17426bb3255ed4869807c1e7583e4fe7e"
+}

@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "catalog": "https://raw.pixls.us/json/getrepository.php?set=all",
+  "license": "CC0-1.0 (verified for each catalog row on 2026-12-25)",
+  "sources": [
+    {"id":"pixls-131","camera":"Canon EOS 7D","filename":"pixls-131.CR2","url":"https://raw.pixls.us/getfile.php/131/nice/Canon - EOS 7D - RAW (3:2).CR2","sha256":"b5e47c5fcf7332ac03e0134926f17a338a42e68c1fd7f83e16f45f4b767544e8"},
+    {"id":"pixls-830","camera":"Pentax K-x","filename":"pixls-830.DNG","url":"https://raw.pixls.us/getfile.php/830/nice/Pentax - K-x - 12bit (3:2).DNG","sha256":"7a594b66b54f99bb5aba4627c78abfc41213d6911ea54e4f5d2dd6c8505f6968"},
+    {"id":"pixls-880","camera":"Panasonic DMC-GF1","filename":"pixls-880.rw2","url":"https://raw.pixls.us/getfile.php/880/nice/Panasonic - DMC-GF1 - 4:3.rw2","sha256":"c660fac3f9e4a3e03c1496db62abbe50a73ed3bd6a11056c41badf87cd0b7841"},
+    {"id":"pixls-1035","camera":"Canon EOS 550D","filename":"pixls-1035.CR2","url":"https://raw.pixls.us/getfile.php/1035/nice/Canon - EOS 550D - RAW (3:2).CR2","sha256":"f390e0ba566f0be9af2d8e7f955b815996630c0c3cb13fcfb95d98baec1890f6"},
+    {"id":"pixls-1325","camera":"Nikon D90","filename":"pixls-1325.NEF","url":"https://raw.pixls.us/getfile.php/1325/nice/Nikon - D90 - 12bit 12bit compressed (Lossy (type 2)) (3:2).NEF","sha256":"9eb3daa4e3d1c1614bccc4c6d136c4166960f936f17c437cc4d11a5786b2df06"},
+    {"id":"pixls-2249","camera":"Nikon D700","filename":"pixls-2249.NEF","url":"https://raw.pixls.us/getfile.php/2249/nice/Nikon - D700 - 14bit 14bit compressed (Lossless) (3:2).NEF","sha256":"00c3314f2ccf92aff17644943e6149e8793b517c24bb2c38a15ec41f3af109cb"}
+  ]
+}

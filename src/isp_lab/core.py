@@ -115,7 +115,23 @@ def _vector(metadata,name,length,default=None):
     return value
 
 
+def validate_metadata(metadata):
+    if not isinstance(metadata,dict) or metadata.get('pattern') not in PATTERNS:
+        raise ValueError('Metadata must specify a supported Bayer pattern')
+    if metadata.get('domain') not in ('sensor_dn','normalized_bayer','normalized_unclipped_bayer'):
+        raise ValueError('Input domain must explicitly describe Bayer normalization')
+    if metadata['domain']=='sensor_dn':
+        black=_vector(metadata,'black_level',4);white=_vector(metadata,'white_level',4)
+        if np.any(white<=black):raise ValueError('White level must exceed black level at every CFA site')
+    wb=_vector(metadata,'white_balance',3,[1,1,1])
+    if np.any(wb<=0):raise ValueError('White balance gains must be positive')
+    matrix=np.asarray(metadata.get('camera_to_srgb'),dtype=float)
+    if matrix.shape!=(3,3) or not np.isfinite(matrix).all() or np.linalg.cond(matrix)>1e5:
+        raise ValueError('A finite, nonsingular camera-to-sRGB matrix is required')
+
+
 def process(raw, metadata, config=None):
+    validate_metadata(metadata)
     cfg=validate_config(config); a=validate_raw(raw,metadata.get("pattern"))
     domain=metadata.get("domain")
     if domain not in ("sensor_dn","normalized_bayer","normalized_unclipped_bayer"):

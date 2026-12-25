@@ -4,11 +4,13 @@
 dist/
 data/raw/
 data/downloads/
+data/local-*/
 runs/
 __pycache__/
 *.py[cod]
 *.egg-info/
 .pytest_cache/
 .cache/
+matplotlib-cache/
 .env*
 node_modules/

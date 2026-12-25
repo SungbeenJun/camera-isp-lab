@@ -7,7 +7,7 @@ name = "camera-isp-lab"
 version = "0.1.0"
 description = "A real-RAW camera ISP tuning and evaluation laboratory"
 requires-python = ">=3.12"
-dependencies = ["numpy>=1.26,<3", "Pillow>=10", "rawpy>=0.24,<0.29", "scipy>=1.13", "h5py>=3.10", "matplotlib>=3.8"]
+dependencies = ["numpy>=1.26,<3", "Pillow>=10", "rawpy>=0.28,<0.29", "scipy>=1.13", "h5py>=3.10", "matplotlib>=3.8", "Markdown>=3.7,<4"]
 
 [project.optional-dependencies]
 test = ["pytest>=7.4"]

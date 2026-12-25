@@ -1,0 +1,99 @@
+{
+  "pattern": "BGGR",
+  "domain": "sensor_dn",
+  "black_level": [
+    1.0,
+    9.0,
+    9.0,
+    0.0
+  ],
+  "white_level": [
+    4094.0,
+    4094.0,
+    4094.0,
+    4094.0
+  ],
+  "white_balance": [
+    1.2613636363636365,
+    1.0,
+    3.0
+  ],
+  "camera_to_srgb": [
+    [
+      1.6668909265175396,
+      -0.46099272733377655,
+      -0.20589819918376295
+    ],
+    [
+      -0.13920650651759955,
+      1.5817566034683503,
+      -0.442550096950751
+    ],
+    [
+      -0.023857072983029668,
+      -0.3474144476102781,
+      1.3712715205933077
+    ]
+  ],
+  "xyz_to_camera": [
+    [
+      0.8842999935150146,
+      -0.28369998931884766,
+      -0.0625
+    ],
+    [
+      -0.5024999976158142,
+      1.2644000053405762,
+      0.2667999863624573
+    ],
+    [
+      -0.041099999099969864,
+      0.1234000027179718,
+      0.7409999966621399
+    ]
+  ],
+  "color_transform": "LibRaw cam_xyz; D65 sRGB matrix product, row normalization, inversion. Approximate fixed illuminant.",
+  "original_shape": [
+    2868,
+    4308
+  ],
+  "crop_origin": [
+    1160,
+    1860
+  ],
+  "orientation": 0,
+  "iso": 2000.0,
+  "exposure_seconds": 0.05000000074505806,
+  "aperture": 5.599999904632568,
+  "focal_length": 55.0,
+  "decoder": "rawpy 0.28.0",
+  "id": "pixls-830",
+  "name": "Woven fabric",
+  "camera": "Pentax K-x",
+  "focus": "High-ISO texture and detail smoothing",
+  "source_url": "https://raw.pixls.us/getfile.php/830/nice/Pentax - K-x - 12bit (3:2).DNG",
+  "source_sha256": "7a594b66b54f99bb5aba4627c78abfc41213d6911ea54e4f5d2dd6c8505f6968",
+  "license": "CC0-1.0",
+  "source_author": "raw.pixls.us contributor; name unavailable in catalog",
+  "acquired": "2026-12-25",
+  "halo": 16,
+  "valid_region": [
+    16,
+    16,
+    512,
+    512
+  ],
+  "source_filename": "pixls-830.DNG",
+  "gray_world_white_balance": [
+    0.9429724312996038,
+    1.0,
+    3.842939021612024
+  ],
+  "schema_version": 1,
+  "shape": [
+    544,
+    544
+  ],
+  "dtype": "uint16",
+  "payload_sha256": "9150f124d5a05d79fa71474768a347f0985f412d29e5091a9fec492b7a4c81bd"
+}

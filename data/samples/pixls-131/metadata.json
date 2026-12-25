@@ -1,0 +1,99 @@
+{
+  "pattern": "GBRG",
+  "domain": "sensor_dn",
+  "black_level": [
+    2048.0,
+    2047.0,
+    2048.0,
+    2047.0
+  ],
+  "white_level": [
+    11222.0,
+    11222.0,
+    11222.0,
+    11222.0
+  ],
+  "white_balance": [
+    2.115234375,
+    1.0,
+    1.48828125
+  ],
+  "camera_to_srgb": [
+    [
+      1.9204970799995749,
+      -1.041353736038216,
+      0.12085665603864093
+    ],
+    [
+      -0.24696766384188076,
+      1.7593533615080015,
+      -0.5123856976661204
+    ],
+    [
+      -0.006954941277242247,
+      -0.4895517680217618,
+      1.4965067092990039
+    ]
+  ],
+  "xyz_to_camera": [
+    [
+      0.6844000220298767,
+      -0.09960000216960907,
+      -0.08560000360012054
+    ],
+    [
+      -0.38760000467300415,
+      1.1761000156402588,
+      0.23960000276565552
+    ],
+    [
+      -0.059300001710653305,
+      0.17720000445842743,
+      0.6197999715805054
+    ]
+  ],
+  "color_transform": "LibRaw cam_xyz; D65 sRGB matrix product, row normalization, inversion. Approximate fixed illuminant.",
+  "original_shape": [
+    3464,
+    5202
+  ],
+  "crop_origin": [
+    1250,
+    2120
+  ],
+  "orientation": 0,
+  "iso": 1250.0,
+  "exposure_seconds": 0.03999999910593033,
+  "aperture": 3.5,
+  "focal_length": 15.0,
+  "decoder": "rawpy 0.28.0",
+  "id": "pixls-131",
+  "name": "Warm indoor still life",
+  "camera": "Canon EOS 7D",
+  "focus": "Shadows, glass and mixed warm color",
+  "source_url": "https://raw.pixls.us/getfile.php/131/nice/Canon - EOS 7D - RAW (3:2).CR2",
+  "source_sha256": "b5e47c5fcf7332ac03e0134926f17a338a42e68c1fd7f83e16f45f4b767544e8",
+  "license": "CC0-1.0",
+  "source_author": "raw.pixls.us contributor; name unavailable in catalog",
+  "acquired": "2026-12-25",
+  "halo": 16,
+  "valid_region": [
+    16,
+    16,
+    512,
+    512
+  ],
+  "source_filename": "pixls-131.CR2",
+  "gray_world_white_balance": [
+    1.0161833181147206,
+    1.0,
+    3.1744426961982066
+  ],
+  "schema_version": 1,
+  "shape": [
+    544,
+    544
+  ],
+  "dtype": "uint16",
+  "payload_sha256": "6b9ab0048bb4f5f2286fca1c056784aa93e32a34b41d8c21d9569b4003faa49b"
+}

@@ -1,0 +1,99 @@
+{
+  "pattern": "GBRG",
+  "domain": "sensor_dn",
+  "black_level": [
+    2048.0,
+    2048.0,
+    2049.0,
+    2048.0
+  ],
+  "white_level": [
+    12279.0,
+    12279.0,
+    12279.0,
+    12279.0
+  ],
+  "white_balance": [
+    2.0478515625,
+    1.0,
+    1.638671875
+  ],
+  "camera_to_srgb": [
+    [
+      1.874982006490025,
+      -0.9947147780116399,
+      0.11973277152161496
+    ],
+    [
+      -0.23612599959660027,
+      1.7776240410452213,
+      -0.5414980414486211
+    ],
+    [
+      -0.02015577971100776,
+      -0.4678147464144498,
+      1.4879705261254574
+    ]
+  ],
+  "xyz_to_camera": [
+    [
+      0.694100022315979,
+      -0.11640000343322754,
+      -0.08569999784231186
+    ],
+    [
+      -0.3824999928474426,
+      1.1597000360488892,
+      0.2533999979496002
+    ],
+    [
+      -0.041600000113248825,
+      0.15399999916553497,
+      0.6039000153541565
+    ]
+  ],
+  "color_transform": "LibRaw cam_xyz; D65 sRGB matrix product, row normalization, inversion. Approximate fixed illuminant.",
+  "original_shape": [
+    3464,
+    5202
+  ],
+  "crop_origin": [
+    990,
+    3660
+  ],
+  "orientation": 0,
+  "iso": 100.0,
+  "exposure_seconds": 0.0020000000949949026,
+  "aperture": 5.599999904632568,
+  "focal_length": 135.0,
+  "decoder": "rawpy 0.28.0",
+  "id": "pixls-1035",
+  "name": "Butterfly and petals",
+  "camera": "Canon EOS 550D",
+  "focus": "Fine edges and saturated natural color",
+  "source_url": "https://raw.pixls.us/getfile.php/1035/nice/Canon - EOS 550D - RAW (3:2).CR2",
+  "source_sha256": "f390e0ba566f0be9af2d8e7f955b815996630c0c3cb13fcfb95d98baec1890f6",
+  "license": "CC0-1.0",
+  "source_author": "raw.pixls.us contributor; name unavailable in catalog",
+  "acquired": "2026-12-25",
+  "halo": 16,
+  "valid_region": [
+    16,
+    16,
+    512,
+    512
+  ],
+  "source_filename": "pixls-1035.CR2",
+  "gray_world_white_balance": [
+    1.5246153256219597,
+    1.0,
+    1.5066834399469735
+  ],
+  "schema_version": 1,
+  "shape": [
+    544,
+    544
+  ],
+  "dtype": "uint16",
+  "payload_sha256": "e76bb1398ccf2eacf58be54dce3abcad5fdd008711fb2ae66d4ae18d7b37b601"
+}

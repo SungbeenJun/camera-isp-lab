@@ -1,0 +1,141 @@
+{
+  "dataset": "SIDD-CC",
+  "revision": "5eb2ab6375d7f99f36b59bb5aacb46af18409412",
+  "source": "https://huggingface.co/datasets/MhdMohammadi/SIDD-CC",
+  "split_policy": "Custom scene split of upstream train pool. Not the official benchmark.",
+  "frozen_before_tuning": true,
+  "samples": [
+    {
+      "id": "siddcc-0017",
+      "instance": "0017_001_GP_00100_00060_5500_N",
+      "scene": "001",
+      "camera": "GP",
+      "iso": 100,
+      "split": "tune",
+      "path": "Raw/train/Data/0017_001_GP_00100_00060_5500_N/0017_NOISY_RAW_106.MAT",
+      "source_full_sha256": "4f5aeb0c3984ecd3815b1acd6325f78d27d92ff9de11a567c908860f5fee4d8e",
+      "crop_policy": "center 544x544, even origin; 16px halo"
+    },
+    {
+      "id": "siddcc-0019",
+      "instance": "0019_001_GP_00800_00640_5500_L",
+      "scene": "001",
+      "camera": "GP",
+      "iso": 800,
+      "split": "tune",
+      "path": "Raw/train/Data/0019_001_GP_00800_00640_5500_L/0019_NOISY_RAW_011.MAT",
+      "source_full_sha256": "bb83a77be57d3eec17bfdaabf55851fb8c87a9c1027aedc6a75ddf36d9eb8fda",
+      "crop_policy": "center 544x544, even origin; 16px halo"
+    },
+    {
+      "id": "siddcc-0030",
+      "instance": "0030_001_IP_01600_02000_5500_N",
+      "scene": "001",
+      "camera": "IP",
+      "iso": 1600,
+      "split": "tune",
+      "path": "Raw/train/Data/0030_001_IP_01600_02000_5500_N/0030_NOISY_RAW_074.MAT",
+      "source_full_sha256": "c98954b4fd98305b1a8f1afd8ac7996722b72bf56b2018cad1dfec728dcc748b",
+      "crop_policy": "center 544x544, even origin; 16px halo"
+    },
+    {
+      "id": "siddcc-0035",
+      "instance": "0035_002_GP_00800_00350_3200_N",
+      "scene": "002",
+      "camera": "GP",
+      "iso": 800,
+      "split": "tune",
+      "path": "Raw/train/Data/0035_002_GP_00800_00350_3200_N/0035_NOISY_RAW_085.MAT",
+      "source_full_sha256": "3f4029fbd320852b266db2fb3f7ae3dd62470b464ee672508bc5dbae5800b311",
+      "crop_policy": "center 544x544, even origin; 16px halo"
+    },
+    {
+      "id": "siddcc-0040",
+      "instance": "0040_002_IP_00800_02000_5500_L",
+      "scene": "002",
+      "camera": "IP",
+      "iso": 800,
+      "split": "tune",
+      "path": "Raw/train/Data/0040_002_IP_00800_02000_5500_L/0040_NOISY_RAW_117.MAT",
+      "source_full_sha256": "5413a27f718f43709b1eb926b6fac5b14ae6aef37ebbd47c072cc90d1aa6781f",
+      "crop_policy": "center 544x544, even origin; 16px halo"
+    },
+    {
+      "id": "siddcc-0042",
+      "instance": "0042_002_IP_01600_03100_5500_N",
+      "scene": "002",
+      "camera": "IP",
+      "iso": 1600,
+      "split": "tune",
+      "path": "Raw/train/Data/0042_002_IP_01600_03100_5500_N/0042_NOISY_RAW_006.MAT",
+      "source_full_sha256": "a1bbe3d5b80acc6be08198583ba4a7fd614300be93b82ff5610c9320505cf1b3",
+      "crop_policy": "center 544x544, even origin; 16px halo"
+    },
+    {
+      "id": "siddcc-0055",
+      "instance": "0055_003_N6_00800_01000_5500_N",
+      "scene": "003",
+      "camera": "N6",
+      "iso": 800,
+      "split": "evaluation",
+      "path": "Raw/train/Data/0055_003_N6_00800_01000_5500_N/0055_NOISY_RAW_023.MAT",
+      "source_full_sha256": "d653f5a6998ddaaee83fce9270e6adb6f49d5181e9fbd20bb21873b05d913a12",
+      "crop_policy": "center 544x544, even origin; 16px halo"
+    },
+    {
+      "id": "siddcc-0064",
+      "instance": "0064_003_GP_01600_01600_4400_N",
+      "scene": "003",
+      "camera": "GP",
+      "iso": 1600,
+      "split": "evaluation",
+      "path": "Raw/train/Data/0064_003_GP_01600_01600_4400_N/0064_NOISY_RAW_031.MAT",
+      "source_full_sha256": "1edf932d7990a98db1bd180910dc93a85fad761392963cafaf1e0b0a17ed8675",
+      "crop_policy": "center 544x544, even origin; 16px halo"
+    },
+    {
+      "id": "siddcc-0070",
+      "instance": "0070_003_IP_02000_04000_3200_N",
+      "scene": "003",
+      "camera": "IP",
+      "iso": 2000,
+      "split": "evaluation",
+      "path": "Raw/train/Data/0070_003_IP_02000_04000_3200_N/0070_NOISY_RAW_030.MAT",
+      "source_full_sha256": "f8b3f5123e7a3bb05353b7092aed873fd8ec1c46439a6ee0b8cbbcbee027d8e7",
+      "crop_policy": "center 544x544, even origin; 16px halo"
+    },
+    {
+      "id": "siddcc-0076",
+      "instance": "0076_004_N6_03200_00320_3200_L",
+      "scene": "004",
+      "camera": "N6",
+      "iso": 3200,
+      "split": "evaluation",
+      "path": "Raw/train/Data/0076_004_N6_03200_00320_3200_L/0076_NOISY_RAW_094.MAT",
+      "source_full_sha256": "a878185d98a2b514505eef657ed638e0be908d2c6d3e7b02f57f4fba72396b8c",
+      "crop_policy": "center 544x544, even origin; 16px halo"
+    },
+    {
+      "id": "siddcc-0087",
+      "instance": "0087_004_GP_00800_00640_5500_L",
+      "scene": "004",
+      "camera": "GP",
+      "iso": 800,
+      "split": "evaluation",
+      "path": "Raw/train/Data/0087_004_GP_00800_00640_5500_L/0087_NOISY_RAW_018.MAT",
+      "source_full_sha256": "c18edd2af7066b9ff3a25c228bcf480b8db4f30661f3c6c35e35e0c4a6d78065",
+      "crop_policy": "center 544x544, even origin; 16px halo"
+    },
+    {
+      "id": "siddcc-0090",
+      "instance": "0090_004_IP_01600_00750_5500_N",
+      "scene": "004",
+      "camera": "IP",
+      "iso": 1600,
+      "split": "evaluation",
+      "path": "Raw/train/Data/0090_004_IP_01600_00750_5500_N/0090_NOISY_RAW_023.MAT",
+      "source_full_sha256": "642ab5b8f5d65d2f9c1c37eb4301c3ee4f5b53dc156c1d776d9d823286e1e735",
+      "crop_policy": "center 544x544, even origin; 16px halo"
+    }
+  ]
+}

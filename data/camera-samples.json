@@ -1,0 +1,50 @@
+[
+  {
+    "id": "pixls-131",
+    "name": "Warm indoor still life",
+    "camera": "Canon EOS 7D",
+    "focus": "Shadows, glass and mixed warm color",
+    "group": "Camera RAW",
+    "path": "samples/pixls-131"
+  },
+  {
+    "id": "pixls-830",
+    "name": "Woven fabric",
+    "camera": "Pentax K-x",
+    "focus": "High-ISO texture and detail smoothing",
+    "group": "Camera RAW",
+    "path": "samples/pixls-830"
+  },
+  {
+    "id": "pixls-880",
+    "name": "Printed color target",
+    "camera": "Panasonic DMC-GF1",
+    "focus": "Saturated patches and sharp printed edges; no calibrated target reference",
+    "group": "Camera RAW",
+    "path": "samples/pixls-880"
+  },
+  {
+    "id": "pixls-1035",
+    "name": "Butterfly and petals",
+    "camera": "Canon EOS 550D",
+    "focus": "Fine edges and saturated natural color",
+    "group": "Camera RAW",
+    "path": "samples/pixls-1035"
+  },
+  {
+    "id": "pixls-1325",
+    "name": "Spring branches",
+    "camera": "Nikon D90",
+    "focus": "Fine branches against a bright sky",
+    "group": "Camera RAW",
+    "path": "samples/pixls-1325"
+  },
+  {
+    "id": "pixls-2249",
+    "name": "Board game shelf",
+    "camera": "Nikon D700",
+    "focus": "Lettering, shadow detail and colored packaging",
+    "group": "Camera RAW",
+    "path": "samples/pixls-2249"
+  }
+]

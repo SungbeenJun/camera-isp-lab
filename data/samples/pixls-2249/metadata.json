@@ -1,0 +1,99 @@
+{
+  "pattern": "RGGB",
+  "domain": "sensor_dn",
+  "black_level": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "white_level": [
+    15311.0,
+    15311.0,
+    15311.0,
+    15311.0
+  ],
+  "white_balance": [
+    1.80859375,
+    1.0,
+    1.328125
+  ],
+  "camera_to_srgb": [
+    [
+      1.6694359371111926,
+      -0.4847291920411014,
+      -0.18470674507009152
+    ],
+    [
+      -0.000960696602599452,
+      1.2526897186901471,
+      -0.2517290220875475
+    ],
+    [
+      0.047139334751386694,
+      -0.3000660363272394,
+      1.2529267015758527
+    ]
+  ],
+  "xyz_to_camera": [
+    [
+      0.8138999938964844,
+      -0.21709999442100525,
+      -0.06629999727010727
+    ],
+    [
+      -0.8747000098228455,
+      1.654099941253662,
+      0.22949999570846558
+    ],
+    [
+      -0.19249999523162842,
+      0.20080000162124634,
+      0.8093000054359436
+    ]
+  ],
+  "color_transform": "LibRaw cam_xyz; D65 sRGB matrix product, row normalization, inversion. Approximate fixed illuminant.",
+  "original_shape": [
+    2844,
+    4284
+  ],
+  "crop_origin": [
+    1380,
+    1280
+  ],
+  "orientation": 0,
+  "iso": 100.0,
+  "exposure_seconds": 0.5,
+  "aperture": 8.0,
+  "focal_length": 20.0,
+  "decoder": "rawpy 0.28.0",
+  "id": "pixls-2249",
+  "name": "Board game shelf",
+  "camera": "Nikon D700",
+  "focus": "Lettering, shadow detail and colored packaging",
+  "source_url": "https://raw.pixls.us/getfile.php/2249/nice/Nikon - D700 - 14bit 14bit compressed (Lossless) (3:2).NEF",
+  "source_sha256": "00c3314f2ccf92aff17644943e6149e8793b517c24bb2c38a15ec41f3af109cb",
+  "license": "CC0-1.0",
+  "source_author": "raw.pixls.us contributor; name unavailable in catalog",
+  "acquired": "2026-12-25",
+  "halo": 16,
+  "valid_region": [
+    16,
+    16,
+    512,
+    512
+  ],
+  "source_filename": "pixls-2249.NEF",
+  "gray_world_white_balance": [
+    1.5700397753774513,
+    1.0,
+    1.3486838013681917
+  ],
+  "schema_version": 1,
+  "shape": [
+    544,
+    544
+  ],
+  "dtype": "uint16",
+  "payload_sha256": "5ef3f77c7ca60d995e96390e2d76a38faf22abcd53cf87a8e54025bafeb78a49"
+}

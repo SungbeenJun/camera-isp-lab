@@ -1,0 +1,99 @@
+{
+  "pattern": "GBRG",
+  "domain": "sensor_dn",
+  "black_level": [
+    15.0,
+    15.0,
+    15.0,
+    15.0
+  ],
+  "white_level": [
+    16319.0,
+    16319.0,
+    16319.0,
+    16319.0
+  ],
+  "white_balance": [
+    2.091254752851711,
+    1.0,
+    1.3840304182509506
+  ],
+  "camera_to_srgb": [
+    [
+      1.5970617685858466,
+      -0.5637718251103944,
+      -0.03328994347545199
+    ],
+    [
+      -0.0331708449927493,
+      1.2917411462575865,
+      -0.2585703012648375
+    ],
+    [
+      0.06212941317341785,
+      -0.41685308116673564,
+      1.3547236679933177
+    ]
+  ],
+  "xyz_to_camera": [
+    [
+      0.7888000011444092,
+      -0.19020000100135803,
+      -0.10109999775886536
+    ],
+    [
+      -0.8105999827384949,
+      1.6085000038146973,
+      0.20990000665187836
+    ],
+    [
+      -0.2353000044822693,
+      0.2865999937057495,
+      0.7329999804496765
+    ]
+  ],
+  "color_transform": "LibRaw cam_xyz; D65 sRGB matrix product, row normalization, inversion. Approximate fixed illuminant.",
+  "original_shape": [
+    3016,
+    4016
+  ],
+  "crop_origin": [
+    1570,
+    2540
+  ],
+  "orientation": 0,
+  "iso": 100.0,
+  "exposure_seconds": 0.0024999999441206455,
+  "aperture": 0.0,
+  "focal_length": 0.0,
+  "decoder": "rawpy 0.28.0",
+  "id": "pixls-880",
+  "name": "Printed color target",
+  "camera": "Panasonic DMC-GF1",
+  "focus": "Saturated patches and sharp printed edges; no calibrated target reference",
+  "source_url": "https://raw.pixls.us/getfile.php/880/nice/Panasonic - DMC-GF1 - 4:3.rw2",
+  "source_sha256": "c660fac3f9e4a3e03c1496db62abbe50a73ed3bd6a11056c41badf87cd0b7841",
+  "license": "CC0-1.0",
+  "source_author": "raw.pixls.us contributor; name unavailable in catalog",
+  "acquired": "2026-12-25",
+  "halo": 16,
+  "valid_region": [
+    16,
+    16,
+    512,
+    512
+  ],
+  "source_filename": "pixls-880.rw2",
+  "gray_world_white_balance": [
+    1.7909865634037374,
+    1.0,
+    1.4823853509675873
+  ],
+  "schema_version": 1,
+  "shape": [
+    544,
+    544
+  ],
+  "dtype": "uint16",
+  "payload_sha256": "1fdec7c7494f4c7eb022b7c9473b9654928b7716bf2ae72467ea40bff07dad47"
+}
