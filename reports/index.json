@@ -1,0 +1,42 @@
+[
+  {
+    "number": "01",
+    "title": "Shadow & color sensitivity",
+    "description": "Small offsets become visible after gain.",
+    "value": "6 captures",
+    "note": "fixed shadow masks \u00b7 one factor at a time",
+    "image": "reports/01-card.png",
+    "alt": "A real board-game shelf crop at raised exposure",
+    "href": "docs/experiments/01-shadow.html"
+  },
+  {
+    "number": "02",
+    "title": "Demosaicing trade-offs",
+    "description": "Compare reconstruction on native sensor edges.",
+    "value": "53.9 ms",
+    "note": "MHC stage \u00b7 median native 544\u00b2 crop",
+    "image": "reports/02-card.png",
+    "alt": "Printed color patches from a real RAW photograph",
+    "href": "docs/experiments/02-demosaic.html"
+  },
+  {
+    "number": "03",
+    "title": "Noise versus detail",
+    "description": "Tune on two scenes. Evaluate on two others.",
+    "value": "+3.84 dB",
+    "note": "bilateral vs identity \u00b7 mean RAW PSNR",
+    "image": "reports/03-card.png",
+    "alt": "A denoised real smartphone RAW crop",
+    "href": "docs/experiments/03-denoise.html"
+  },
+  {
+    "number": "04",
+    "title": "Order & sharpening",
+    "description": "Follow noise through nonlinear decisions.",
+    "value": "-3.82 dB",
+    "note": "sharpen 1.5 \u00b7 change in mean sRGB PSNR",
+    "image": "reports/04-card.png",
+    "alt": "Sharpened crop showing residual noise",
+    "href": "docs/experiments/04-order.html"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "gaussian": {
+    "denoise": "gaussian",
+    "noise_spatial": 1.0
+  },
+  "bilateral": {
+    "denoise": "bilateral",
+    "noise_spatial": 1.0,
+    "noise_sigma": 0.05
+  }
+}

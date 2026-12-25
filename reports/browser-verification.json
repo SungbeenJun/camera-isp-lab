@@ -1,0 +1,11 @@
+{
+  "date":"2026-12-25",
+  "runtime":"Pyodide 314.0.8 module worker, actual browser on Windows",
+  "scope":"Stage min/max/mean and 32 deterministic samples per stage; every output RGB code",
+  "cases":[
+    {"sample":"pixls-2249","config":"defaults / MHC","max_stage_difference":5.551115123125783e-17,"max_output_code_difference":0,"warm_compute_ms":88.5},
+    {"sample":"siddcc-0019","config":{"demosaic":"bilinear","denoise":"bilateral","noise_spatial":1,"noise_sigma":0.025,"exposure_ev":1,"sharpen":0.75},"max_stage_difference":2.220446049250313e-16,"max_output_code_difference":0,"warm_compute_ms":382.1}
+  ],
+  "native_full_frame":{"source":"pixls-2249.NEF","shape":[2844,4284],"tile":512,"halo":16,"render_seconds":6.658506100066006},
+  "timing_limit":"Single-run local observations; excludes first runtime download. Not a device benchmark or throughput guarantee."
+}

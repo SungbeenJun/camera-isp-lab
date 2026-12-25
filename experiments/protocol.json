@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "physical_scene_split": {"tune":["001","002"],"evaluation":["003","004"]},
+  "crop": "Center 544x544 with even origin; evaluate central 512x512, 16px context",
+  "tuning_objective": "Mean of physical-scene mean RAW PSNR; nominal range 1; no clipping",
+  "gaussian_spatial_grid": [0.5,1.0],
+  "bilateral_spatial_grid": [0.5,1.0],
+  "bilateral_range_grid": [0.01,0.025,0.05],
+  "reference_render": "default_config: MHC, fixed metadata WB and matrix, no denoising, exposure 0, tone 0, sharpening 0, sRGB transfer",
+  "ssim": {"window":11,"sigma":1.5,"k1":0.01,"k2":0.03,"covariance":"population","channels":"mean","boundary":"valid"}
+}

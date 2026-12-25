@@ -1,0 +1,1857 @@
+{
+  "protocol_version": 1,
+  "source_revision": "8ec3426f1d8005af269faa0d651e3919886870d2",
+  "source_dirty": true,
+  "python": "3.12.4",
+  "numpy": "2.5.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "dataset_revision": "5eb2ab6375d7f99f36b59bb5aacb46af18409412",
+  "crop": "512x512 interior of 544x544; 16px real context",
+  "metrics": "RAW signed normalized Bayer; rendered piecewise encoded sRGB float before uint8 quantization. Data range 1 for both. Fixed clean renderer; no reference filtering.",
+  "shadow": [
+    {
+      "sample": "pixls-131",
+      "variant": "baseline",
+      "shadow_rgb_mean": [
+        1.103432314419515,
+        0.4044434768207367,
+        0.09801089918026519
+      ],
+      "shadow_mean": 0.5352955634735042,
+      "below_zero_pct": 1.9798203284441818,
+      "high_clip_pct": 31.56527086937716
+    },
+    {
+      "sample": "pixls-131",
+      "variant": "black +0.002",
+      "shadow_rgb_mean": [
+        1.0778257832212428,
+        0.40064839807808605,
+        0.08422722096377429
+      ],
+      "shadow_mean": 0.5209004674210321,
+      "below_zero_pct": 3.0619186582489335,
+      "high_clip_pct": 31.328170054786618
+    },
+    {
+      "sample": "pixls-131",
+      "variant": "black -0.002",
+      "shadow_rgb_mean": [
+        1.1290388456177942,
+        0.4082385555633903,
+        0.11179457739675526
+      ],
+      "shadow_mean": 0.5496906595259761,
+      "below_zero_pct": 1.263931539160897,
+      "high_clip_pct": 31.793586000576703
+    },
+    {
+      "sample": "pixls-131",
+      "variant": "red gain 1.2",
+      "shadow_rgb_mean": [
+        1.4042014973839958,
+        0.36496101284824706,
+        0.09531955115062822
+      ],
+      "shadow_mean": 0.6214940204609626,
+      "below_zero_pct": 2.47445752032908,
+      "high_clip_pct": 32.628451196655135
+    },
+    {
+      "sample": "pixls-131",
+      "variant": "early floor",
+      "shadow_rgb_mean": [
+        1.1034330921717572,
+        0.40444017945062727,
+        0.09802052969203492
+      ],
+      "shadow_mean": 0.5352979337714716,
+      "below_zero_pct": 1.9785487675395932,
+      "high_clip_pct": 31.56527086937716
+    },
+    {
+      "sample": "pixls-830",
+      "variant": "baseline",
+      "shadow_rgb_mean": [
+        0.7413952194796575,
+        0.4822723361441844,
+        0.28685721234919404
+      ],
+      "shadow_mean": 0.5035082559910113,
+      "below_zero_pct": 0.010808267689001633,
+      "high_clip_pct": 3.4332873774509802
+    },
+    {
+      "sample": "pixls-830",
+      "variant": "black +0.002",
+      "shadow_rgb_mean": [
+        0.7332042732747842,
+        0.481644205845389,
+        0.2569667509904824
+      ],
+      "shadow_mean": 0.49060507670355263,
+      "below_zero_pct": 0.021616535378003267,
+      "high_clip_pct": 2.9843164287773933
+    },
+    {
+      "sample": "pixls-830",
+      "variant": "black -0.002",
+      "shadow_rgb_mean": [
+        0.7495861656845281,
+        0.48290046644298495,
+        0.31674767370790186
+      ],
+      "shadow_mean": 0.5164114352784701,
+      "below_zero_pct": 0.0031789022614710687,
+      "high_clip_pct": 3.9295658520761245
+    },
+    {
+      "sample": "pixls-830",
+      "variant": "red gain 1.2",
+      "shadow_rgb_mean": [
+        0.9504948082211059,
+        0.46422254146737313,
+        0.28269591019768114
+      ],
+      "shadow_mean": 0.5658044199620542,
+      "below_zero_pct": 0.010808267689001633,
+      "high_clip_pct": 27.778866601787772
+    },
+    {
+      "sample": "pixls-830",
+      "variant": "early floor",
+      "shadow_rgb_mean": [
+        0.7413951734242673,
+        0.4822722371544045,
+        0.2868575190757475
+      ],
+      "shadow_mean": 0.5035083098848059,
+      "below_zero_pct": 0.010808267689001633,
+      "high_clip_pct": 3.4332873774509802
+    },
+    {
+      "sample": "pixls-880",
+      "variant": "baseline",
+      "shadow_rgb_mean": [
+        0.012848042530057068,
+        0.01730605201095277,
+        0.018196737797350697
+      ],
+      "shadow_mean": 0.016116944112786906,
+      "below_zero_pct": 0.15449464990749395,
+      "high_clip_pct": 0.0
+    },
+    {
+      "sample": "pixls-880",
+      "variant": "black +0.002",
+      "shadow_rgb_mean": [
+        -0.008992092627147927,
+        0.0103900256365245,
+        0.005492304883340179
+      ],
+      "shadow_mean": 0.002296745964238915,
+      "below_zero_pct": 34.3149783516756,
+      "high_clip_pct": 0.0
+    },
+    {
+      "sample": "pixls-880",
+      "variant": "black -0.002",
+      "shadow_rgb_mean": [
+        0.03468817768726239,
+        0.024222078385381176,
+        0.03090117071136123
+      ],
+      "shadow_mean": 0.029937142261334895,
+      "below_zero_pct": 0.04005416849453547,
+      "high_clip_pct": 0.0
+    },
+    {
+      "sample": "pixls-880",
+      "variant": "red gain 1.2",
+      "shadow_rgb_mean": [
+        0.017658954733383008,
+        0.017173483507044607,
+        0.01832384594323239
+      ],
+      "shadow_mean": 0.017718761394553258,
+      "below_zero_pct": 0.12588452955425433,
+      "high_clip_pct": 0.0
+    },
+    {
+      "sample": "pixls-880",
+      "variant": "early floor",
+      "shadow_rgb_mean": [
+        0.012848042530057068,
+        0.01730605201095277,
+        0.018196737797350697
+      ],
+      "shadow_mean": 0.016116944112786906,
+      "below_zero_pct": 0.15449464990749395,
+      "high_clip_pct": 0.0
+    },
+    {
+      "sample": "pixls-1035",
+      "variant": "baseline",
+      "shadow_rgb_mean": [
+        0.03285533181834345,
+        0.019896364484895856,
+        0.022599370169091224
+      ],
+      "shadow_mean": 0.025117022157443537,
+      "below_zero_pct": 0.11698360322213533,
+      "high_clip_pct": 9.072795018742791
+    },
+    {
+      "sample": "pixls-1035",
+      "variant": "black +0.002",
+      "shadow_rgb_mean": [
+        0.008525949587570672,
+        0.016642481021415675,
+        0.007165732884277669
+      ],
+      "shadow_mean": 0.010778054497754685,
+      "below_zero_pct": 16.13674365967944,
+      "high_clip_pct": 9.033372080449826
+    },
+    {
+      "sample": "pixls-1035",
+      "variant": "black -0.002",
+      "shadow_rgb_mean": [
+        0.05718471404911626,
+        0.02315024794837587,
+        0.03803300745390511
+      ],
+      "shadow_mean": 0.0394559898171324,
+      "below_zero_pct": 0.005722024070647924,
+      "high_clip_pct": 9.119201448961938
+    },
+    {
+      "sample": "pixls-1035",
+      "variant": "red gain 1.2",
+      "shadow_rgb_mean": [
+        0.04339540009025826,
+        0.01852524761935326,
+        0.02239704305674951
+      ],
+      "shadow_mean": 0.028105896922120382,
+      "below_zero_pct": 0.1792900875469683,
+      "high_clip_pct": 9.570650410899654
+    },
+    {
+      "sample": "pixls-1035",
+      "variant": "early floor",
+      "shadow_rgb_mean": [
+        0.03285533181834345,
+        0.019896364484895856,
+        0.022599370169091224
+      ],
+      "shadow_mean": 0.025117022157443537,
+      "below_zero_pct": 0.11698360322213533,
+      "high_clip_pct": 9.072795018742791
+    },
+    {
+      "sample": "pixls-1325",
+      "variant": "baseline",
+      "shadow_rgb_mean": [
+        0.2288696369293727,
+        0.19734570063333645,
+        0.15610312793264222
+      ],
+      "shadow_mean": 0.1941061551651172,
+      "below_zero_pct": 0.011444048141295848,
+      "high_clip_pct": 3.0289206675317186
+    },
+    {
+      "sample": "pixls-1325",
+      "variant": "black +0.002",
+      "shadow_rgb_mean": [
+        0.20679564454249447,
+        0.1897753258926633,
+        0.14606646179549296
+      ],
+      "shadow_mean": 0.1808791440768847,
+      "below_zero_pct": 0.032424803067004904,
+      "high_clip_pct": 2.7210838379469435
+    },
+    {
+      "sample": "pixls-1325",
+      "variant": "black -0.002",
+      "shadow_rgb_mean": [
+        0.2509436293162469,
+        0.2049160753740093,
+        0.16613979406979099
+      ],
+      "shadow_mean": 0.20733316625334972,
+      "below_zero_pct": 0.00508624361835371,
+      "high_clip_pct": 3.3685211216839677
+    },
+    {
+      "sample": "pixls-1325",
+      "variant": "red gain 1.2",
+      "shadow_rgb_mean": [
+        0.31310333708296006,
+        0.19604364096645877,
+        0.15707197331137046
+      ],
+      "shadow_mean": 0.22207298378693163,
+      "below_zero_pct": 0.029245900805533832,
+      "high_clip_pct": 6.875247801326413
+    },
+    {
+      "sample": "pixls-1325",
+      "variant": "early floor",
+      "shadow_rgb_mean": [
+        0.2288696369293727,
+        0.19734570063333645,
+        0.15610312793264222
+      ],
+      "shadow_mean": 0.1941061551651172,
+      "below_zero_pct": 0.011444048141295848,
+      "high_clip_pct": 3.0289206675317186
+    },
+    {
+      "sample": "pixls-2249",
+      "variant": "baseline",
+      "shadow_rgb_mean": [
+        0.1604706497219919,
+        0.19442012449727772,
+        0.2031799350068235
+      ],
+      "shadow_mean": 0.18602356974203188,
+      "below_zero_pct": 2.061836006790135,
+      "high_clip_pct": 30.51887345011534
+    },
+    {
+      "sample": "pixls-2249",
+      "variant": "black +0.002",
+      "shadow_rgb_mean": [
+        0.14215634120961315,
+        0.18708712768640612,
+        0.19158606984351517
+      ],
+      "shadow_mean": 0.1736098462465116,
+      "below_zero_pct": 2.6105145371200416,
+      "high_clip_pct": 30.234690383506347
+    },
+    {
+      "sample": "pixls-2249",
+      "variant": "black -0.002",
+      "shadow_rgb_mean": [
+        0.17878495823437038,
+        0.20175312130814943,
+        0.21477380017013362
+      ],
+      "shadow_mean": 0.19843729323755216,
+      "below_zero_pct": 1.6473071518943079,
+      "high_clip_pct": 30.80654826268743
+    },
+    {
+      "sample": "pixls-2249",
+      "variant": "red gain 1.2",
+      "shadow_rgb_mean": [
+        0.22557289677683148,
+        0.193595335305687,
+        0.2035772116048876
+      ],
+      "shadow_mean": 0.20758181456246863,
+      "below_zero_pct": 1.4622950402766917,
+      "high_clip_pct": 34.92984969723184
+    },
+    {
+      "sample": "pixls-2249",
+      "variant": "early floor",
+      "shadow_rgb_mean": [
+        0.1604706497219919,
+        0.19442012449727772,
+        0.2031799350068235
+      ],
+      "shadow_mean": 0.18602356974203188,
+      "below_zero_pct": 2.061836006790135,
+      "high_clip_pct": 30.51887345011534
+    }
+  ],
+  "demosaic": [
+    {
+      "sample": "pixls-131",
+      "srgb_rms_difference": 0.024976264409424673,
+      "max_abs_difference": 0.29366090749782137,
+      "bilinear_ms": 67.04550003632903,
+      "mhc_ms": 55.28650002088398
+    },
+    {
+      "sample": "pixls-830",
+      "srgb_rms_difference": 0.011017276507039729,
+      "max_abs_difference": 0.12335552359809437,
+      "bilinear_ms": 66.77839998155832,
+      "mhc_ms": 56.26219999976456
+    },
+    {
+      "sample": "pixls-880",
+      "srgb_rms_difference": 0.0066127520864519606,
+      "max_abs_difference": 0.16474992716115652,
+      "bilinear_ms": 67.15469993650913,
+      "mhc_ms": 52.54629999399185
+    },
+    {
+      "sample": "pixls-1035",
+      "srgb_rms_difference": 0.009827280287144583,
+      "max_abs_difference": 0.2381908464952802,
+      "bilinear_ms": 73.02409992553294,
+      "mhc_ms": 57.83559998963028
+    },
+    {
+      "sample": "pixls-1325",
+      "srgb_rms_difference": 0.022672859322968357,
+      "max_abs_difference": 0.2791985912917336,
+      "bilinear_ms": 57.204099954105914,
+      "mhc_ms": 51.35349999181926
+    },
+    {
+      "sample": "pixls-2249",
+      "srgb_rms_difference": 0.03612996860551155,
+      "max_abs_difference": 0.48510924617917056,
+      "bilinear_ms": 56.55450001358986,
+      "mhc_ms": 48.12669998500496
+    }
+  ],
+  "tuning": [
+    {
+      "config": {
+        "denoise": "gaussian",
+        "noise_spatial": 0.5
+      },
+      "rows": [
+        {
+          "sample": "siddcc-0017",
+          "scene": "001",
+          "raw_psnr_db": 45.608661024286114
+        },
+        {
+          "sample": "siddcc-0019",
+          "scene": "001",
+          "raw_psnr_db": 44.723500793929546
+        },
+        {
+          "sample": "siddcc-0030",
+          "scene": "001",
+          "raw_psnr_db": 40.15633888697997
+        },
+        {
+          "sample": "siddcc-0035",
+          "scene": "002",
+          "raw_psnr_db": 35.11445090650577
+        },
+        {
+          "sample": "siddcc-0040",
+          "scene": "002",
+          "raw_psnr_db": 50.28617002732278
+        },
+        {
+          "sample": "siddcc-0042",
+          "scene": "002",
+          "raw_psnr_db": 45.99761668194108
+        }
+      ],
+      "score": 43.64778972016087
+    },
+    {
+      "config": {
+        "denoise": "gaussian",
+        "noise_spatial": 1.0
+      },
+      "rows": [
+        {
+          "sample": "siddcc-0017",
+          "scene": "001",
+          "raw_psnr_db": 41.613896758344254
+        },
+        {
+          "sample": "siddcc-0019",
+          "scene": "001",
+          "raw_psnr_db": 49.93635533079032
+        },
+        {
+          "sample": "siddcc-0030",
+          "scene": "001",
+          "raw_psnr_db": 40.744591122990826
+        },
+        {
+          "sample": "siddcc-0035",
+          "scene": "002",
+          "raw_psnr_db": 30.520372091763292
+        },
+        {
+          "sample": "siddcc-0040",
+          "scene": "002",
+          "raw_psnr_db": 56.253507150464955
+        },
+        {
+          "sample": "siddcc-0042",
+          "scene": "002",
+          "raw_psnr_db": 50.09858966559368
+        }
+      ],
+      "score": 44.861218686657885
+    },
+    {
+      "config": {
+        "denoise": "bilateral",
+        "noise_spatial": 0.5,
+        "noise_sigma": 0.01
+      },
+      "rows": [
+        {
+          "sample": "siddcc-0017",
+          "scene": "001",
+          "raw_psnr_db": 42.667058711019095
+        },
+        {
+          "sample": "siddcc-0019",
+          "scene": "001",
+          "raw_psnr_db": 41.826557733511024
+        },
+        {
+          "sample": "siddcc-0030",
+          "scene": "001",
+          "raw_psnr_db": 38.267380438914316
+        },
+        {
+          "sample": "siddcc-0035",
+          "scene": "002",
+          "raw_psnr_db": 32.22579958847746
+        },
+        {
+          "sample": "siddcc-0040",
+          "scene": "002",
+          "raw_psnr_db": 48.48129106562556
+        },
+        {
+          "sample": "siddcc-0042",
+          "scene": "002",
+          "raw_psnr_db": 43.21587414812975
+        }
+      ],
+      "score": 41.113993614279536
+    },
+    {
+      "config": {
+        "denoise": "bilateral",
+        "noise_spatial": 0.5,
+        "noise_sigma": 0.025
+      },
+      "rows": [
+        {
+          "sample": "siddcc-0017",
+          "scene": "001",
+          "raw_psnr_db": 43.771445148763945
+        },
+        {
+          "sample": "siddcc-0019",
+          "scene": "001",
+          "raw_psnr_db": 43.41965707056117
+        },
+        {
+          "sample": "siddcc-0030",
+          "scene": "001",
+          "raw_psnr_db": 39.10913218005731
+        },
+        {
+          "sample": "siddcc-0035",
+          "scene": "002",
+          "raw_psnr_db": 32.49738128609166
+        },
+        {
+          "sample": "siddcc-0040",
+          "scene": "002",
+          "raw_psnr_db": 49.837620368939575
+        },
+        {
+          "sample": "siddcc-0042",
+          "scene": "002",
+          "raw_psnr_db": 44.835333826534615
+        }
+      ],
+      "score": 42.24509498015804
+    },
+    {
+      "config": {
+        "denoise": "bilateral",
+        "noise_spatial": 0.5,
+        "noise_sigma": 0.05
+      },
+      "rows": [
+        {
+          "sample": "siddcc-0017",
+          "scene": "001",
+          "raw_psnr_db": 44.290725562660754
+        },
+        {
+          "sample": "siddcc-0019",
+          "scene": "001",
+          "raw_psnr_db": 44.29588057845411
+        },
+        {
+          "sample": "siddcc-0030",
+          "scene": "001",
+          "raw_psnr_db": 39.697408278294745
+        },
+        {
+          "sample": "siddcc-0035",
+          "scene": "002",
+          "raw_psnr_db": 33.08144401070022
+        },
+        {
+          "sample": "siddcc-0040",
+          "scene": "002",
+          "raw_psnr_db": 50.16653977328393
+        },
+        {
+          "sample": "siddcc-0042",
+          "scene": "002",
+          "raw_psnr_db": 45.635965629501165
+        }
+      ],
+      "score": 42.86132730548249
+    },
+    {
+      "config": {
+        "denoise": "bilateral",
+        "noise_spatial": 1.0,
+        "noise_sigma": 0.01
+      },
+      "rows": [
+        {
+          "sample": "siddcc-0017",
+          "scene": "001",
+          "raw_psnr_db": 44.08823996201157
+        },
+        {
+          "sample": "siddcc-0019",
+          "scene": "001",
+          "raw_psnr_db": 43.87296498647288
+        },
+        {
+          "sample": "siddcc-0030",
+          "scene": "001",
+          "raw_psnr_db": 39.12986644377377
+        },
+        {
+          "sample": "siddcc-0035",
+          "scene": "002",
+          "raw_psnr_db": 32.35274406754701
+        },
+        {
+          "sample": "siddcc-0040",
+          "scene": "002",
+          "raw_psnr_db": 52.69919803846588
+        },
+        {
+          "sample": "siddcc-0042",
+          "scene": "002",
+          "raw_psnr_db": 45.171561766574165
+        }
+      ],
+      "score": 42.885762544140874
+    },
+    {
+      "config": {
+        "denoise": "bilateral",
+        "noise_spatial": 1.0,
+        "noise_sigma": 0.025
+      },
+      "rows": [
+        {
+          "sample": "siddcc-0017",
+          "scene": "001",
+          "raw_psnr_db": 45.907761050651004
+        },
+        {
+          "sample": "siddcc-0019",
+          "scene": "001",
+          "raw_psnr_db": 48.393695756143764
+        },
+        {
+          "sample": "siddcc-0030",
+          "scene": "001",
+          "raw_psnr_db": 40.90499257043174
+        },
+        {
+          "sample": "siddcc-0035",
+          "scene": "002",
+          "raw_psnr_db": 33.07838352922997
+        },
+        {
+          "sample": "siddcc-0040",
+          "scene": "002",
+          "raw_psnr_db": 55.788255787150916
+        },
+        {
+          "sample": "siddcc-0042",
+          "scene": "002",
+          "raw_psnr_db": 49.265094581149086
+        }
+      ],
+      "score": 45.556363879126074
+    },
+    {
+      "config": {
+        "denoise": "bilateral",
+        "noise_spatial": 1.0,
+        "noise_sigma": 0.05
+      },
+      "rows": [
+        {
+          "sample": "siddcc-0017",
+          "scene": "001",
+          "raw_psnr_db": 45.790321185388116
+        },
+        {
+          "sample": "siddcc-0019",
+          "scene": "001",
+          "raw_psnr_db": 50.17346117462932
+        },
+        {
+          "sample": "siddcc-0030",
+          "scene": "001",
+          "raw_psnr_db": 41.579418290669864
+        },
+        {
+          "sample": "siddcc-0035",
+          "scene": "002",
+          "raw_psnr_db": 34.09145125036198
+        },
+        {
+          "sample": "siddcc-0040",
+          "scene": "002",
+          "raw_psnr_db": 56.17027008078427
+        },
+        {
+          "sample": "siddcc-0042",
+          "scene": "002",
+          "raw_psnr_db": 50.326430939849295
+        }
+      ],
+      "score": 46.35522548694714
+    }
+  ],
+  "frozen_denoisers": {
+    "gaussian": {
+      "denoise": "gaussian",
+      "noise_spatial": 1.0
+    },
+    "bilateral": {
+      "denoise": "bilateral",
+      "noise_spatial": 1.0,
+      "noise_sigma": 0.05
+    }
+  },
+  "denoise": [
+    {
+      "sample": "siddcc-0055",
+      "scene": "003",
+      "variant": "identity",
+      "raw_psnr_db": 29.5428460670138,
+      "srgb_psnr_db": 27.45654407101896,
+      "srgb_ssim": 0.5788175230928823,
+      "negative_pct": 0.06431570790080739,
+      "clipped_high_pct": 0.0,
+      "timings_ms": {
+        "normalized": 0.48120005521923304,
+        "raw_denoised": 0.4012999124825001,
+        "white_balanced": 2.1064000902697444,
+        "demosaiced": 87.13459991849959,
+        "color_corrected": 3.698199987411499,
+        "rgb_denoised": 0.010800082236528397,
+        "exposed": 2.2358999121934175,
+        "tone_mapped": 10.201100027188659,
+        "sharpened": 0.012399978004395962,
+        "output": 27.9760000994429
+      }
+    },
+    {
+      "sample": "siddcc-0055",
+      "scene": "003",
+      "variant": "gaussian",
+      "raw_psnr_db": 35.31231178509505,
+      "srgb_psnr_db": 32.42513148989295,
+      "srgb_ssim": 0.9131509004401044,
+      "negative_pct": 0.0,
+      "clipped_high_pct": 0.0,
+      "timings_ms": {
+        "normalized": 0.8411000017076731,
+        "raw_denoised": 16.1464000120759,
+        "white_balanced": 1.5273999888449907,
+        "demosaiced": 70.81649999599904,
+        "color_corrected": 2.821700065396726,
+        "rgb_denoised": 0.010399962775409222,
+        "exposed": 1.7632000381127,
+        "tone_mapped": 9.53849998768419,
+        "sharpened": 0.012299977242946625,
+        "output": 22.389399935491383
+      }
+    },
+    {
+      "sample": "siddcc-0055",
+      "scene": "003",
+      "variant": "bilateral",
+      "raw_psnr_db": 33.15288550211284,
+      "srgb_psnr_db": 31.340491192356602,
+      "srgb_ssim": 0.8151404890327477,
+      "negative_pct": 0.001351643598615917,
+      "clipped_high_pct": 0.0,
+      "timings_ms": {
+        "normalized": 0.7353000110015273,
+        "raw_denoised": 73.20389989763498,
+        "white_balanced": 0.9160999907180667,
+        "demosaiced": 52.12460004258901,
+        "color_corrected": 2.250300021842122,
+        "rgb_denoised": 0.008899951353669167,
+        "exposed": 1.4720000326633453,
+        "tone_mapped": 7.681000046432018,
+        "sharpened": 0.014699995517730713,
+        "output": 20.342799951322377
+      }
+    },
+    {
+      "sample": "siddcc-0064",
+      "scene": "003",
+      "variant": "identity",
+      "raw_psnr_db": 30.025677185439385,
+      "srgb_psnr_db": 25.814427879693564,
+      "srgb_ssim": 0.4191373780812931,
+      "negative_pct": 0.815041089965398,
+      "clipped_high_pct": 0.05012345011534026,
+      "timings_ms": {
+        "normalized": 0.45330007560551167,
+        "raw_denoised": 0.35260000731796026,
+        "white_balanced": 0.9314999915659428,
+        "demosaiced": 54.588899947702885,
+        "color_corrected": 2.2490000119432807,
+        "rgb_denoised": 0.006200047209858894,
+        "exposed": 1.4386000111699104,
+        "tone_mapped": 6.6896999487653375,
+        "sharpened": 0.006900052540004253,
+        "output": 20.93159989453852
+      }
+    },
+    {
+      "sample": "siddcc-0064",
+      "scene": "003",
+      "variant": "gaussian",
+      "raw_psnr_db": 37.68572705788494,
+      "srgb_psnr_db": 34.26168115558208,
+      "srgb_ssim": 0.8977072649280653,
+      "negative_pct": 0.0,
+      "clipped_high_pct": 0.0,
+      "timings_ms": {
+        "normalized": 0.49460004083812237,
+        "raw_denoised": 16.190700000151992,
+        "white_balanced": 0.8832999737933278,
+        "demosaiced": 48.45700005535036,
+        "color_corrected": 2.1924999309703708,
+        "rgb_denoised": 0.004500034265220165,
+        "exposed": 1.2604000512510538,
+        "tone_mapped": 6.580799934454262,
+        "sharpened": 0.005600042641162872,
+        "output": 18.072000006213784
+      }
+    },
+    {
+      "sample": "siddcc-0064",
+      "scene": "003",
+      "variant": "bilateral",
+      "raw_psnr_db": 33.67643113105058,
+      "srgb_psnr_db": 32.93643462160133,
+      "srgb_ssim": 0.7971255390635271,
+      "negative_pct": 0.00033791089965397927,
+      "clipped_high_pct": 0.006645581026528259,
+      "timings_ms": {
+        "normalized": 0.47209998592734337,
+        "raw_denoised": 65.36380003672093,
+        "white_balanced": 0.8656999561935663,
+        "demosaiced": 53.65300003904849,
+        "color_corrected": 3.052299958653748,
+        "rgb_denoised": 0.0067999353632330894,
+        "exposed": 1.3222000561654568,
+        "tone_mapped": 7.578599965199828,
+        "sharpened": 0.014899997040629387,
+        "output": 18.986399983987212
+      }
+    },
+    {
+      "sample": "siddcc-0070",
+      "scene": "003",
+      "variant": "identity",
+      "raw_psnr_db": 44.534876402741844,
+      "srgb_psnr_db": 28.101458607740195,
+      "srgb_ssim": 0.49486971281192516,
+      "negative_pct": 4.3320177335640135,
+      "clipped_high_pct": 0.0,
+      "timings_ms": {
+        "normalized": 0.7878999458625913,
+        "raw_denoised": 0.49720006063580513,
+        "white_balanced": 1.1191999074071646,
+        "demosaiced": 63.25000000651926,
+        "color_corrected": 2.5757000548765063,
+        "rgb_denoised": 0.005499925464391708,
+        "exposed": 1.712100114673376,
+        "tone_mapped": 8.642899920232594,
+        "sharpened": 0.011699972674250603,
+        "output": 23.05110008455813
+      }
+    },
+    {
+      "sample": "siddcc-0070",
+      "scene": "003",
+      "variant": "gaussian",
+      "raw_psnr_db": 54.26290462802031,
+      "srgb_psnr_db": 36.4165101552315,
+      "srgb_ssim": 0.9208889732453387,
+      "negative_pct": 0.5002207684544406,
+      "clipped_high_pct": 0.0,
+      "timings_ms": {
+        "normalized": 0.6683999672532082,
+        "raw_denoised": 20.573000074364245,
+        "white_balanced": 1.0849999962374568,
+        "demosaiced": 66.42649997957051,
+        "color_corrected": 2.557800034992397,
+        "rgb_denoised": 0.0071999384090304375,
+        "exposed": 1.574199995957315,
+        "tone_mapped": 7.797099999152124,
+        "sharpened": 0.012500095181167126,
+        "output": 21.122499951161444
+      }
+    },
+    {
+      "sample": "siddcc-0070",
+      "scene": "003",
+      "variant": "bilateral",
+      "raw_psnr_db": 54.1798306626316,
+      "srgb_psnr_db": 36.37780075481251,
+      "srgb_ssim": 0.9189306710284557,
+      "negative_pct": 0.5049515210495963,
+      "clipped_high_pct": 0.0,
+      "timings_ms": {
+        "normalized": 0.562199973501265,
+        "raw_denoised": 84.00039991829544,
+        "white_balanced": 0.9542000479996204,
+        "demosaiced": 56.315200054086745,
+        "color_corrected": 2.321299980394542,
+        "rgb_denoised": 0.0065999338403344154,
+        "exposed": 1.5312000177800655,
+        "tone_mapped": 7.413499988615513,
+        "sharpened": 0.008200062438845634,
+        "output": 19.917799974791706
+      }
+    },
+    {
+      "sample": "siddcc-0076",
+      "scene": "004",
+      "variant": "identity",
+      "raw_psnr_db": 27.507991405767473,
+      "srgb_psnr_db": 16.86896693652557,
+      "srgb_ssim": 0.12260352774526402,
+      "negative_pct": 26.489060697808537,
+      "clipped_high_pct": 1.0396392012687428,
+      "timings_ms": {
+        "normalized": 0.5479000974446535,
+        "raw_denoised": 0.457199988886714,
+        "white_balanced": 1.7079999670386314,
+        "demosaiced": 59.62539999745786,
+        "color_corrected": 2.540400018915534,
+        "rgb_denoised": 0.0071999384090304375,
+        "exposed": 1.726499991491437,
+        "tone_mapped": 8.195100002922118,
+        "sharpened": 0.014200108125805855,
+        "output": 20.45799989718944
+      }
+    },
+    {
+      "sample": "siddcc-0076",
+      "scene": "004",
+      "variant": "gaussian",
+      "raw_psnr_db": 34.44643233605482,
+      "srgb_psnr_db": 22.90064980934998,
+      "srgb_ssim": 0.46233591011315484,
+      "negative_pct": 14.457968389561707,
+      "clipped_high_pct": 1.0015679065743945,
+      "timings_ms": {
+        "normalized": 0.5137999542057514,
+        "raw_denoised": 20.5101000610739,
+        "white_balanced": 2.4652000283822417,
+        "demosaiced": 58.58149996493012,
+        "color_corrected": 2.262099995277822,
+        "rgb_denoised": 0.005100038833916187,
+        "exposed": 1.4885999262332916,
+        "tone_mapped": 9.150200057774782,
+        "sharpened": 0.0071999384090304375,
+        "output": 22.183699999004602
+      }
+    },
+    {
+      "sample": "siddcc-0076",
+      "scene": "004",
+      "variant": "bilateral",
+      "raw_psnr_db": 30.366940929718513,
+      "srgb_psnr_db": 19.917041896680697,
+      "srgb_ssim": 0.2283926622997605,
+      "negative_pct": 18.959166846885815,
+      "clipped_high_pct": 1.0318672505767013,
+      "timings_ms": {
+        "normalized": 0.5054000066593289,
+        "raw_denoised": 70.13939996249974,
+        "white_balanced": 1.8086000345647335,
+        "demosaiced": 49.945699982345104,
+        "color_corrected": 2.9272999381646514,
+        "rgb_denoised": 0.005500041879713535,
+        "exposed": 1.4625999610871077,
+        "tone_mapped": 6.488700048066676,
+        "sharpened": 0.003600027412176132,
+        "output": 17.840399988926947
+      }
+    },
+    {
+      "sample": "siddcc-0087",
+      "scene": "004",
+      "variant": "identity",
+      "raw_psnr_db": 40.716923247060976,
+      "srgb_psnr_db": 25.617571675761898,
+      "srgb_ssim": 0.38189893327226115,
+      "negative_pct": 18.92909277681661,
+      "clipped_high_pct": 0.3267598399653979,
+      "timings_ms": {
+        "normalized": 0.6978999590501189,
+        "raw_denoised": 0.6942000472918153,
+        "white_balanced": 1.1490000179037452,
+        "demosaiced": 71.2233999511227,
+        "color_corrected": 4.04769997112453,
+        "rgb_denoised": 0.008900067768990993,
+        "exposed": 2.4076999397948384,
+        "tone_mapped": 8.334600017406046,
+        "sharpened": 0.004500034265220165,
+        "output": 25.518700014799833
+      }
+    },
+    {
+      "sample": "siddcc-0087",
+      "scene": "004",
+      "variant": "gaussian",
+      "raw_psnr_db": 37.22045202888339,
+      "srgb_psnr_db": 29.76628438599385,
+      "srgb_ssim": 0.7265209329325204,
+      "negative_pct": 4.501649005190311,
+      "clipped_high_pct": 0.20150753316032297,
+      "timings_ms": {
+        "normalized": 0.6279000081121922,
+        "raw_denoised": 24.643799988552928,
+        "white_balanced": 1.1974000371992588,
+        "demosaiced": 70.0275000417605,
+        "color_corrected": 2.7891999343410134,
+        "rgb_denoised": 0.006200047209858894,
+        "exposed": 1.7468000296503305,
+        "tone_mapped": 9.818999911658466,
+        "sharpened": 0.004800036549568176,
+        "output": 25.13389999512583
+      }
+    },
+    {
+      "sample": "siddcc-0087",
+      "scene": "004",
+      "variant": "bilateral",
+      "raw_psnr_db": 42.64245094432909,
+      "srgb_psnr_db": 30.31260543393358,
+      "srgb_ssim": 0.7300817170760188,
+      "negative_pct": 4.584099264705882,
+      "clipped_high_pct": 0.32259227220299885,
+      "timings_ms": {
+        "normalized": 0.5070000188425183,
+        "raw_denoised": 86.08029992319643,
+        "white_balanced": 0.916199991479516,
+        "demosaiced": 60.57890004012734,
+        "color_corrected": 2.48030002694577,
+        "rgb_denoised": 0.005799927748739719,
+        "exposed": 1.5522000612691045,
+        "tone_mapped": 9.547000052407384,
+        "sharpened": 0.0066999346017837524,
+        "output": 24.699400062672794
+      }
+    },
+    {
+      "sample": "siddcc-0090",
+      "scene": "004",
+      "variant": "identity",
+      "raw_psnr_db": 40.813017075876765,
+      "srgb_psnr_db": 27.30475674561591,
+      "srgb_ssim": 0.5069178114245022,
+      "negative_pct": 6.444073493367935,
+      "clipped_high_pct": 0.9916558535178777,
+      "timings_ms": {
+        "normalized": 0.5534000229090452,
+        "raw_denoised": 0.4422999918460846,
+        "white_balanced": 1.0287000332027674,
+        "demosaiced": 56.150299962610006,
+        "color_corrected": 2.989299944601953,
+        "rgb_denoised": 0.00600004568696022,
+        "exposed": 1.442000037059188,
+        "tone_mapped": 6.548699922859669,
+        "sharpened": 0.005600042641162872,
+        "output": 19.895400037057698
+      }
+    },
+    {
+      "sample": "siddcc-0090",
+      "scene": "004",
+      "variant": "gaussian",
+      "raw_psnr_db": 36.35689527246926,
+      "srgb_psnr_db": 32.73617063896222,
+      "srgb_ssim": 0.8652447115896121,
+      "negative_pct": 0.2588397491349481,
+      "clipped_high_pct": 1.0373864619377162,
+      "timings_ms": {
+        "normalized": 0.6683000829070807,
+        "raw_denoised": 18.627099925652146,
+        "white_balanced": 0.9142000926658511,
+        "demosaiced": 55.111799971200526,
+        "color_corrected": 2.622899948619306,
+        "rgb_denoised": 0.007400056347250938,
+        "exposed": 1.7016000347211957,
+        "tone_mapped": 7.7850999077782035,
+        "sharpened": 0.010400079190731049,
+        "output": 22.928299964405596
+      }
+    },
+    {
+      "sample": "siddcc-0090",
+      "scene": "004",
+      "variant": "bilateral",
+      "raw_psnr_db": 42.15140442049552,
+      "srgb_psnr_db": 34.01460743200699,
+      "srgb_ssim": 0.8789523432045214,
+      "negative_pct": 0.266048514994233,
+      "clipped_high_pct": 0.9880514705882353,
+      "timings_ms": {
+        "normalized": 0.8919000392779708,
+        "raw_denoised": 74.87759995274246,
+        "white_balanced": 1.2576000299304724,
+        "demosaiced": 53.567999973893166,
+        "color_corrected": 2.981600002385676,
+        "rgb_denoised": 0.008699949830770493,
+        "exposed": 1.5543000772595406,
+        "tone_mapped": 6.601199973374605,
+        "sharpened": 0.006299931555986404,
+        "output": 19.529800047166646
+      }
+    }
+  ],
+  "ablation": [
+    {
+      "sample": "siddcc-0055",
+      "scene": "003",
+      "variant": "identity",
+      "raw_psnr_db": 29.5428460670138,
+      "srgb_psnr_db": 27.45654407101896,
+      "srgb_ssim": 0.5788175230928823,
+      "negative_pct": 0.06431570790080739,
+      "clipped_high_pct": 0.0,
+      "timings_ms": {
+        "normalized": 0.5001999670639634,
+        "raw_denoised": 0.35500002559274435,
+        "white_balanced": 0.9094999404624104,
+        "demosaiced": 50.14940002001822,
+        "color_corrected": 2.1936000557616353,
+        "rgb_denoised": 0.004599918611347675,
+        "exposed": 1.4860000228509307,
+        "tone_mapped": 7.959700073115528,
+        "sharpened": 0.0067999353632330894,
+        "output": 18.563600024208426
+      }
+    },
+    {
+      "sample": "siddcc-0055",
+      "scene": "003",
+      "variant": "RAW bilateral",
+      "raw_psnr_db": 33.15288550211284,
+      "srgb_psnr_db": 31.340491192356602,
+      "srgb_ssim": 0.8151404890327477,
+      "negative_pct": 0.001351643598615917,
+      "clipped_high_pct": 0.0,
+      "timings_ms": {
+        "normalized": 0.4906000103801489,
+        "raw_denoised": 70.60670002829283,
+        "white_balanced": 0.9575999574735761,
+        "demosaiced": 53.05380001664162,
+        "color_corrected": 2.893499913625419,
+        "rgb_denoised": 0.007400056347250938,
+        "exposed": 1.376100000925362,
+        "tone_mapped": 6.186999962665141,
+        "sharpened": 0.008300063200294971,
+        "output": 20.470599993132055
+      }
+    },
+    {
+      "sample": "siddcc-0055",
+      "scene": "003",
+      "variant": "RGB bilateral",
+      "raw_psnr_db": null,
+      "srgb_psnr_db": 30.20669600455975,
+      "srgb_ssim": 0.7435559904112548,
+      "negative_pct": 0.0012390066320645905,
+      "clipped_high_pct": 0.0,
+      "timings_ms": {
+        "normalized": 0.6618000334128737,
+        "raw_denoised": 0.38240000139921904,
+        "white_balanced": 1.290000043809414,
+        "demosaiced": 49.20239991042763,
+        "color_corrected": 3.640600014477968,
+        "rgb_denoised": 429.0713999653235,
+        "exposed": 1.4295000582933426,
+        "tone_mapped": 6.136100040748715,
+        "sharpened": 0.0036999117583036423,
+        "output": 18.1315999943763
+      }
+    },
+    {
+      "sample": "siddcc-0055",
+      "scene": "003",
+      "variant": "RAW + sharpen 0.75",
+      "raw_psnr_db": 33.15288550211284,
+      "srgb_psnr_db": 27.787953785713814,
+      "srgb_ssim": 0.6804557589537792,
+      "negative_pct": 0.08943375144175317,
+      "clipped_high_pct": 0.00011263696655132641,
+      "timings_ms": {
+        "normalized": 0.6502999458462,
+        "raw_denoised": 75.08700003381819,
+        "white_balanced": 0.8834999753162265,
+        "demosaiced": 52.95889999251813,
+        "color_corrected": 3.337700036354363,
+        "rgb_denoised": 0.007600057870149612,
+        "exposed": 1.4175999676808715,
+        "tone_mapped": 6.238800007849932,
+        "sharpened": 190.43870002496988,
+        "output": 20.90099989436567
+      }
+    },
+    {
+      "sample": "siddcc-0055",
+      "scene": "003",
+      "variant": "RAW + sharpen 1.5",
+      "raw_psnr_db": 33.15288550211284,
+      "srgb_psnr_db": 24.825586769337793,
+      "srgb_ssim": 0.5485206845942836,
+      "negative_pct": 0.4411989979815455,
+      "clipped_high_pct": 0.001351643598615917,
+      "timings_ms": {
+        "normalized": 0.5152999656274915,
+        "raw_denoised": 71.46310003008693,
+        "white_balanced": 0.8550999918952584,
+        "demosaiced": 52.76029999367893,
+        "color_corrected": 2.290799980983138,
+        "rgb_denoised": 0.007200054824352264,
+        "exposed": 1.3913000002503395,
+        "tone_mapped": 8.134599891491234,
+        "sharpened": 184.64590003713965,
+        "output": 17.369900015182793
+      }
+    },
+    {
+      "sample": "siddcc-0064",
+      "scene": "003",
+      "variant": "identity",
+      "raw_psnr_db": 30.025677185439385,
+      "srgb_psnr_db": 25.814427879693564,
+      "srgb_ssim": 0.4191373780812931,
+      "negative_pct": 0.815041089965398,
+      "clipped_high_pct": 0.05012345011534026,
+      "timings_ms": {
+        "normalized": 0.761799979954958,
+        "raw_denoised": 0.5990000208839774,
+        "white_balanced": 1.2836999958381057,
+        "demosaiced": 69.14979999419302,
+        "color_corrected": 2.8821000596508384,
+        "rgb_denoised": 0.00609993003308773,
+        "exposed": 1.8334999913349748,
+        "tone_mapped": 8.825800032354891,
+        "sharpened": 0.01070008147507906,
+        "output": 25.095699937082827
+      }
+    },
+    {
+      "sample": "siddcc-0064",
+      "scene": "003",
+      "variant": "RAW bilateral",
+      "raw_psnr_db": 33.67643113105058,
+      "srgb_psnr_db": 32.93643462160133,
+      "srgb_ssim": 0.7971255390635271,
+      "negative_pct": 0.00033791089965397927,
+      "clipped_high_pct": 0.006645581026528259,
+      "timings_ms": {
+        "normalized": 0.5673000123351812,
+        "raw_denoised": 85.31270001549274,
+        "white_balanced": 1.0652999626472592,
+        "demosaiced": 53.16260003019124,
+        "color_corrected": 2.3870000150054693,
+        "rgb_denoised": 0.005299923941493034,
+        "exposed": 1.4763000654056668,
+        "tone_mapped": 6.654299912042916,
+        "sharpened": 0.005600042641162872,
+        "output": 22.698399960063398
+      }
+    },
+    {
+      "sample": "siddcc-0064",
+      "scene": "003",
+      "variant": "RGB bilateral",
+      "raw_psnr_db": null,
+      "srgb_psnr_db": 30.007074720317057,
+      "srgb_ssim": 0.6546167160321995,
+      "negative_pct": 0.03367845299884659,
+      "clipped_high_pct": 0.024554858708189155,
+      "timings_ms": {
+        "normalized": 0.7158999796956778,
+        "raw_denoised": 0.46220002695918083,
+        "white_balanced": 1.196600031107664,
+        "demosaiced": 56.30419997032732,
+        "color_corrected": 2.661300008185208,
+        "rgb_denoised": 486.59690003842115,
+        "exposed": 1.7432000022381544,
+        "tone_mapped": 8.120699902065098,
+        "sharpened": 0.006500049494206905,
+        "output": 18.638000008650124
+      }
+    },
+    {
+      "sample": "siddcc-0064",
+      "scene": "003",
+      "variant": "RAW + sharpen 0.75",
+      "raw_psnr_db": 33.67643113105058,
+      "srgb_psnr_db": 30.326860879418568,
+      "srgb_ssim": 0.6763251094105913,
+      "negative_pct": 0.013741709919261824,
+      "clipped_high_pct": 0.047983347750865046,
+      "timings_ms": {
+        "normalized": 0.991599983535707,
+        "raw_denoised": 74.00329993106425,
+        "white_balanced": 0.9351000189781189,
+        "demosaiced": 52.22239997237921,
+        "color_corrected": 2.2646000143140554,
+        "rgb_denoised": 0.004200031980872154,
+        "exposed": 1.4874000335112214,
+        "tone_mapped": 8.029899909161031,
+        "sharpened": 191.0398000618443,
+        "output": 19.972700043581426
+      }
+    },
+    {
+      "sample": "siddcc-0064",
+      "scene": "003",
+      "variant": "RAW + sharpen 1.5",
+      "raw_psnr_db": 33.67643113105058,
+      "srgb_psnr_db": 27.921302572140462,
+      "srgb_ssim": 0.5616169098985951,
+      "negative_pct": 0.10599138552479816,
+      "clipped_high_pct": 0.1578043901384083,
+      "timings_ms": {
+        "normalized": 0.4904000088572502,
+        "raw_denoised": 72.7774000260979,
+        "white_balanced": 0.8932999335229397,
+        "demosaiced": 51.31390003953129,
+        "color_corrected": 2.6771000120788813,
+        "rgb_denoised": 0.00700005330145359,
+        "exposed": 1.3506999239325523,
+        "tone_mapped": 6.095699965953827,
+        "sharpened": 179.73700002767146,
+        "output": 18.476700061000884
+      }
+    },
+    {
+      "sample": "siddcc-0070",
+      "scene": "003",
+      "variant": "identity",
+      "raw_psnr_db": 44.534876402741844,
+      "srgb_psnr_db": 28.101458607740195,
+      "srgb_ssim": 0.49486971281192516,
+      "negative_pct": 4.3320177335640135,
+      "clipped_high_pct": 0.0,
+      "timings_ms": {
+        "normalized": 0.5358000053092837,
+        "raw_denoised": 0.4287000047042966,
+        "white_balanced": 1.0359999723732471,
+        "demosaiced": 60.023300000466406,
+        "color_corrected": 2.6473000179976225,
+        "rgb_denoised": 0.004100031219422817,
+        "exposed": 1.5080999583005905,
+        "tone_mapped": 7.214099983684719,
+        "sharpened": 0.005200039595365524,
+        "output": 22.55460002925247
+      }
+    },
+    {
+      "sample": "siddcc-0070",
+      "scene": "003",
+      "variant": "RAW bilateral",
+      "raw_psnr_db": 54.1798306626316,
+      "srgb_psnr_db": 36.37780075481251,
+      "srgb_ssim": 0.9189306710284557,
+      "negative_pct": 0.5049515210495963,
+      "clipped_high_pct": 0.0,
+      "timings_ms": {
+        "normalized": 1.0230999905616045,
+        "raw_denoised": 84.63060006033629,
+        "white_balanced": 1.2259000213816762,
+        "demosaiced": 58.65379993338138,
+        "color_corrected": 2.594499965198338,
+        "rgb_denoised": 0.005600042641162872,
+        "exposed": 1.9756000256165862,
+        "tone_mapped": 7.36039993353188,
+        "sharpened": 0.007600057870149612,
+        "output": 21.65550005156547
+      }
+    },
+    {
+      "sample": "siddcc-0070",
+      "scene": "003",
+      "variant": "RGB bilateral",
+      "raw_psnr_db": null,
+      "srgb_psnr_db": 32.883039631157295,
+      "srgb_ssim": 0.790571650125515,
+      "negative_pct": 1.7583756848327567,
+      "clipped_high_pct": 0.0,
+      "timings_ms": {
+        "normalized": 0.6210000719875097,
+        "raw_denoised": 0.698499963618815,
+        "white_balanced": 1.7065999563783407,
+        "demosaiced": 60.04490004852414,
+        "color_corrected": 2.6627000188454986,
+        "rgb_denoised": 485.0677999202162,
+        "exposed": 1.8690000288188457,
+        "tone_mapped": 7.595899980515242,
+        "sharpened": 0.008200062438845634,
+        "output": 23.45249999780208
+      }
+    },
+    {
+      "sample": "siddcc-0070",
+      "scene": "003",
+      "variant": "RAW + sharpen 0.75",
+      "raw_psnr_db": 54.1798306626316,
+      "srgb_psnr_db": 35.55502029243562,
+      "srgb_ssim": 0.8880704957912152,
+      "negative_pct": 0.715695285467128,
+      "clipped_high_pct": 0.0,
+      "timings_ms": {
+        "normalized": 0.5928999744355679,
+        "raw_denoised": 68.67290008813143,
+        "white_balanced": 0.8903999114409089,
+        "demosaiced": 51.54500005301088,
+        "color_corrected": 2.215299988165498,
+        "rgb_denoised": 0.00500003807246685,
+        "exposed": 1.2794999638572335,
+        "tone_mapped": 6.876999977976084,
+        "sharpened": 184.6641000593081,
+        "output": 20.09609993547201
+      }
+    },
+    {
+      "sample": "siddcc-0070",
+      "scene": "003",
+      "variant": "RAW + sharpen 1.5",
+      "raw_psnr_db": 54.1798306626316,
+      "srgb_psnr_db": 34.59948275889737,
+      "srgb_ssim": 0.8486032317000194,
+      "negative_pct": 0.9998783520761245,
+      "clipped_high_pct": 0.0,
+      "timings_ms": {
+        "normalized": 0.9506000205874443,
+        "raw_denoised": 80.63109999056906,
+        "white_balanced": 0.9339000098407269,
+        "demosaiced": 54.66440005693585,
+        "color_corrected": 2.4010000051930547,
+        "rgb_denoised": 0.0071999384090304375,
+        "exposed": 1.4526000013574958,
+        "tone_mapped": 6.26409996766597,
+        "sharpened": 194.17650008108467,
+        "output": 22.19259995035827
+      }
+    },
+    {
+      "sample": "siddcc-0076",
+      "scene": "004",
+      "variant": "identity",
+      "raw_psnr_db": 27.507991405767473,
+      "srgb_psnr_db": 16.86896693652557,
+      "srgb_ssim": 0.12260352774526402,
+      "negative_pct": 26.489060697808537,
+      "clipped_high_pct": 1.0396392012687428,
+      "timings_ms": {
+        "normalized": 0.7657000096514821,
+        "raw_denoised": 0.493300030939281,
+        "white_balanced": 0.8935999358072877,
+        "demosaiced": 49.610699992626905,
+        "color_corrected": 2.7286000549793243,
+        "rgb_denoised": 0.007999944500625134,
+        "exposed": 1.46980001591146,
+        "tone_mapped": 6.472600041888654,
+        "sharpened": 0.004300032742321491,
+        "output": 19.424799946136773
+      }
+    },
+    {
+      "sample": "siddcc-0076",
+      "scene": "004",
+      "variant": "RAW bilateral",
+      "raw_psnr_db": 30.366940929718513,
+      "srgb_psnr_db": 19.917041896680697,
+      "srgb_ssim": 0.2283926622997605,
+      "negative_pct": 18.959166846885815,
+      "clipped_high_pct": 1.0318672505767013,
+      "timings_ms": {
+        "normalized": 0.46479993034154177,
+        "raw_denoised": 71.34530006442219,
+        "white_balanced": 0.8857999928295612,
+        "demosaiced": 56.11359991598874,
+        "color_corrected": 2.2242000559344888,
+        "rgb_denoised": 0.004300032742321491,
+        "exposed": 1.37339998036623,
+        "tone_mapped": 6.198699935339391,
+        "sharpened": 0.002900022082030773,
+        "output": 18.446800066158175
+      }
+    },
+    {
+      "sample": "siddcc-0076",
+      "scene": "004",
+      "variant": "RGB bilateral",
+      "raw_psnr_db": null,
+      "srgb_psnr_db": 18.273708172358035,
+      "srgb_ssim": 0.17844178976920788,
+      "negative_pct": 21.63305579584775,
+      "clipped_high_pct": 1.0351337226066897,
+      "timings_ms": {
+        "normalized": 0.49729994498193264,
+        "raw_denoised": 0.36860001273453236,
+        "white_balanced": 0.9780999971553683,
+        "demosaiced": 53.58089995570481,
+        "color_corrected": 2.2869000677019358,
+        "rgb_denoised": 413.83229999337345,
+        "exposed": 1.3564999680966139,
+        "tone_mapped": 8.648199960589409,
+        "sharpened": 0.005400041118264198,
+        "output": 18.509199959225953
+      }
+    },
+    {
+      "sample": "siddcc-0076",
+      "scene": "004",
+      "variant": "RAW + sharpen 0.75",
+      "raw_psnr_db": 30.366940929718513,
+      "srgb_psnr_db": 18.13002325514326,
+      "srgb_ssim": 0.1467281194310194,
+      "negative_pct": 22.924438617358707,
+      "clipped_high_pct": 1.1158944276239908,
+      "timings_ms": {
+        "normalized": 0.5889999447390437,
+        "raw_denoised": 91.33580001071095,
+        "white_balanced": 1.0738000273704529,
+        "demosaiced": 58.40939993504435,
+        "color_corrected": 2.482100040651858,
+        "rgb_denoised": 0.005400041118264198,
+        "exposed": 2.4762999964877963,
+        "tone_mapped": 7.469599950127304,
+        "sharpened": 196.1012000683695,
+        "output": 22.202399908564985
+      }
+    },
+    {
+      "sample": "siddcc-0076",
+      "scene": "004",
+      "variant": "RAW + sharpen 1.5",
+      "raw_psnr_db": 30.366940929718513,
+      "srgb_psnr_db": 16.73584906378674,
+      "srgb_ssim": 0.10670376880473499,
+      "negative_pct": 26.656664504036907,
+      "clipped_high_pct": 1.1956413999423299,
+      "timings_ms": {
+        "normalized": 0.7406000513583422,
+        "raw_denoised": 73.28050001524389,
+        "white_balanced": 0.9329000022262335,
+        "demosaiced": 53.001999971456826,
+        "color_corrected": 2.3379999911412597,
+        "rgb_denoised": 0.005400041118264198,
+        "exposed": 1.4405999099835753,
+        "tone_mapped": 7.999900029972196,
+        "sharpened": 212.79330004472286,
+        "output": 22.861599922180176
+      }
+    },
+    {
+      "sample": "siddcc-0087",
+      "scene": "004",
+      "variant": "identity",
+      "raw_psnr_db": 40.716923247060976,
+      "srgb_psnr_db": 25.617571675761898,
+      "srgb_ssim": 0.38189893327226115,
+      "negative_pct": 18.92909277681661,
+      "clipped_high_pct": 0.3267598399653979,
+      "timings_ms": {
+        "normalized": 0.5376000190153718,
+        "raw_denoised": 0.4338000435382128,
+        "white_balanced": 0.9666000260040164,
+        "demosaiced": 54.53309998847544,
+        "color_corrected": 2.5753999361768365,
+        "rgb_denoised": 0.006200047209858894,
+        "exposed": 1.4318999601528049,
+        "tone_mapped": 7.233100011944771,
+        "sharpened": 0.007600057870149612,
+        "output": 21.886799950152636
+      }
+    },
+    {
+      "sample": "siddcc-0087",
+      "scene": "004",
+      "variant": "RAW bilateral",
+      "raw_psnr_db": 42.64245094432909,
+      "srgb_psnr_db": 30.31260543393358,
+      "srgb_ssim": 0.7300817170760188,
+      "negative_pct": 4.584099264705882,
+      "clipped_high_pct": 0.32259227220299885,
+      "timings_ms": {
+        "normalized": 0.5764999659731984,
+        "raw_denoised": 81.65850001387298,
+        "white_balanced": 1.0585000272840261,
+        "demosaiced": 60.29329996090382,
+        "color_corrected": 2.9670000076293945,
+        "rgb_denoised": 0.010199961252510548,
+        "exposed": 2.317700069397688,
+        "tone_mapped": 8.340699947439134,
+        "sharpened": 0.007400056347250938,
+        "output": 24.525099899619818
+      }
+    },
+    {
+      "sample": "siddcc-0087",
+      "scene": "004",
+      "variant": "RGB bilateral",
+      "raw_psnr_db": null,
+      "srgb_psnr_db": 28.42442650052403,
+      "srgb_ssim": 0.6030497077256184,
+      "negative_pct": 9.741408052191465,
+      "clipped_high_pct": 0.3270977508650519,
+      "timings_ms": {
+        "normalized": 0.5807999987155199,
+        "raw_denoised": 0.4455000162124634,
+        "white_balanced": 1.0831999825313687,
+        "demosaiced": 57.86269996315241,
+        "color_corrected": 2.7494000969454646,
+        "rgb_denoised": 521.3008999126032,
+        "exposed": 1.6783000901341438,
+        "tone_mapped": 7.703399984166026,
+        "sharpened": 0.011399970389902592,
+        "output": 23.55569996871054
+      }
+    },
+    {
+      "sample": "siddcc-0087",
+      "scene": "004",
+      "variant": "RAW + sharpen 0.75",
+      "raw_psnr_db": 42.64245094432909,
+      "srgb_psnr_db": 29.233018737763764,
+      "srgb_ssim": 0.6816300537527481,
+      "negative_pct": 5.85430633650519,
+      "clipped_high_pct": 0.3505262399077278,
+      "timings_ms": {
+        "normalized": 0.6121000042185187,
+        "raw_denoised": 88.31810008268803,
+        "white_balanced": 0.9571999544277787,
+        "demosaiced": 59.16459998115897,
+        "color_corrected": 2.5600000517442822,
+        "rgb_denoised": 0.004599918611347675,
+        "exposed": 1.4413000317290425,
+        "tone_mapped": 8.139000041410327,
+        "sharpened": 235.59009993914515,
+        "output": 23.12190004158765
+      }
+    },
+    {
+      "sample": "siddcc-0087",
+      "scene": "004",
+      "variant": "RAW + sharpen 1.5",
+      "raw_psnr_db": 42.64245094432909,
+      "srgb_psnr_db": 27.940526032414997,
+      "srgb_ssim": 0.6274331332669776,
+      "negative_pct": 7.397320141291811,
+      "clipped_high_pct": 0.3809382208765859,
+      "timings_ms": {
+        "normalized": 0.6229000864550471,
+        "raw_denoised": 72.52709998283535,
+        "white_balanced": 0.8135999087244272,
+        "demosaiced": 50.80250010360032,
+        "color_corrected": 2.404599916189909,
+        "rgb_denoised": 0.005800044164061546,
+        "exposed": 1.4592999359592795,
+        "tone_mapped": 7.523400010541081,
+        "sharpened": 187.08619999233633,
+        "output": 18.852800014428794
+      }
+    },
+    {
+      "sample": "siddcc-0090",
+      "scene": "004",
+      "variant": "identity",
+      "raw_psnr_db": 40.813017075876765,
+      "srgb_psnr_db": 27.30475674561591,
+      "srgb_ssim": 0.5069178114245022,
+      "negative_pct": 6.444073493367935,
+      "clipped_high_pct": 0.9916558535178777,
+      "timings_ms": {
+        "normalized": 0.9993999265134335,
+        "raw_denoised": 0.6142000202089548,
+        "white_balanced": 1.1641000164672732,
+        "demosaiced": 53.594599943608046,
+        "color_corrected": 2.326900023035705,
+        "rgb_denoised": 0.006100046448409557,
+        "exposed": 1.4365999959409237,
+        "tone_mapped": 7.997400010935962,
+        "sharpened": 0.01079996582120657,
+        "output": 20.753400051034987
+      }
+    },
+    {
+      "sample": "siddcc-0090",
+      "scene": "004",
+      "variant": "RAW bilateral",
+      "raw_psnr_db": 42.15140442049552,
+      "srgb_psnr_db": 34.01460743200699,
+      "srgb_ssim": 0.8789523432045214,
+      "negative_pct": 0.266048514994233,
+      "clipped_high_pct": 0.9880514705882353,
+      "timings_ms": {
+        "normalized": 0.6305000279098749,
+        "raw_denoised": 99.09250005148351,
+        "white_balanced": 1.155699952505529,
+        "demosaiced": 63.93020006362349,
+        "color_corrected": 2.946699969470501,
+        "rgb_denoised": 0.0068999361246824265,
+        "exposed": 1.6199999954551458,
+        "tone_mapped": 7.779100094921887,
+        "sharpened": 0.008899951353669167,
+        "output": 24.515400058589876
+      }
+    },
+    {
+      "sample": "siddcc-0090",
+      "scene": "004",
+      "variant": "RGB bilateral",
+      "raw_psnr_db": null,
+      "srgb_psnr_db": 31.360076878453604,
+      "srgb_ssim": 0.7565325775991257,
+      "negative_pct": 1.6007965686274508,
+      "clipped_high_pct": 0.9898536620530566,
+      "timings_ms": {
+        "normalized": 0.6129998946562409,
+        "raw_denoised": 0.46980008482933044,
+        "white_balanced": 1.0563000105321407,
+        "demosaiced": 65.07549993693829,
+        "color_corrected": 3.2504000701010227,
+        "rgb_denoised": 641.2838998949155,
+        "exposed": 2.0458000944927335,
+        "tone_mapped": 9.105099947191775,
+        "sharpened": 0.022500054910779,
+        "output": 27.393699972890317
+      }
+    },
+    {
+      "sample": "siddcc-0090",
+      "scene": "004",
+      "variant": "RAW + sharpen 0.75",
+      "raw_psnr_db": 42.15140442049552,
+      "srgb_psnr_db": 32.19225049882899,
+      "srgb_ssim": 0.8408323683074628,
+      "negative_pct": 0.4576439950980392,
+      "clipped_high_pct": 1.0212793757208765,
+      "timings_ms": {
+        "normalized": 0.824799994006753,
+        "raw_denoised": 85.11590003035963,
+        "white_balanced": 0.9528999216854572,
+        "demosaiced": 54.10540010780096,
+        "color_corrected": 2.409699955023825,
+        "rgb_denoised": 0.005700043402612209,
+        "exposed": 1.5072999522089958,
+        "tone_mapped": 8.613200043328106,
+        "sharpened": 204.493899946101,
+        "output": 22.189600043930113
+      }
+    },
+    {
+      "sample": "siddcc-0090",
+      "scene": "004",
+      "variant": "RAW + sharpen 1.5",
+      "raw_psnr_db": 42.15140442049552,
+      "srgb_psnr_db": 29.960220318184774,
+      "srgb_ssim": 0.7906585874912055,
+      "negative_pct": 0.7972444492502885,
+      "clipped_high_pct": 1.0598012182814303,
+      "timings_ms": {
+        "normalized": 0.9652000153437257,
+        "raw_denoised": 113.8988999882713,
+        "white_balanced": 1.3640000252053142,
+        "demosaiced": 77.9766000341624,
+        "color_corrected": 3.0900000128895044,
+        "rgb_denoised": 0.005299923941493034,
+        "exposed": 1.8902000738307834,
+        "tone_mapped": 9.548499947413802,
+        "sharpened": 300.23240006994456,
+        "output": 35.14629998244345
+      }
+    }
+  ],
+  "denoise_summary": [
+    {
+      "variant": "identity",
+      "raw_psnr_db": 35.52355523065005,
+      "srgb_psnr_db": 25.19395431939268,
+      "srgb_ssim": 0.4173741477380213
+    },
+    {
+      "variant": "gaussian",
+      "raw_psnr_db": 39.21412051806796,
+      "srgb_psnr_db": 31.417737939168767,
+      "srgb_ssim": 0.7976414488747993
+    },
+    {
+      "variant": "bilateral",
+      "raw_psnr_db": 39.36165726505636,
+      "srgb_psnr_db": 30.816496888565283,
+      "srgb_ssim": 0.7281039036175052
+    }
+  ],
+  "ablation_summary": [
+    {
+      "variant": "identity",
+      "srgb_psnr_db": 25.19395431939268,
+      "srgb_ssim": 0.4173741477380213
+    },
+    {
+      "variant": "RAW bilateral",
+      "srgb_psnr_db": 30.816496888565283,
+      "srgb_ssim": 0.7281039036175052
+    },
+    {
+      "variant": "RGB bilateral",
+      "srgb_psnr_db": 28.525836984561625,
+      "srgb_ssim": 0.6211280719438201
+    },
+    {
+      "variant": "RAW + sharpen 0.75",
+      "srgb_psnr_db": 28.870854574884007,
+      "srgb_ssim": 0.6523403176078026
+    },
+    {
+      "variant": "RAW + sharpen 1.5",
+      "srgb_psnr_db": 26.99716125246035,
+      "srgb_ssim": 0.5805893859593028
+    }
+  ],
+  "elapsed_s": 131.4785713000456
+}
