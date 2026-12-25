@@ -81,6 +81,8 @@ This is an important deliverable: a list of settings you have evidence to estima
 
 Use **Scene 001 · GP · ISO 800**, a tuning instance (`siddcc-0019`). The button opens this sample with the entire baseline configuration. Every launch link resets the workbench; keep A/B comparisons within one workbench tab.
 
+Use the sliders, or type an exact numeric value and press **Tab** to apply it. Wait for Ready after each change before recording an observation.
+
 <p><a class="button primary" href="https://sungbeen-camera-isp-lab.junsb090.chatgpt.site/?sample=siddcc-0019&config=%7B%22exposure_ev%22%3A0.0%2C%22black_offset%22%3A0.0%2C%22wb_r%22%3A1.0%2C%22wb_g%22%3A1.0%2C%22wb_b%22%3A1.0%2C%22demosaic%22%3A%22mhc%22%2C%22denoise%22%3A%22none%22%2C%22denoise_position%22%3A%22raw%22%2C%22noise_spatial%22%3A1.0%2C%22noise_sigma%22%3A0.025%2C%22tone_strength%22%3A0.0%2C%22sharpen%22%3A0.0%2C%22clip_negative%22%3Afalse%7D" target="_blank" rel="noopener">Open the tuning baseline</a></p>
 
 1. Wait for **Ready · computed from RAW**. Select **Final sRGB**, then **Zoom 100%**. Record the sample and baseline; click **Hold A / compare**.
