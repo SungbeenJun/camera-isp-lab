@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { LabState, parseConfig, formatPixel } from '../web/state.js';
+import { LabState, parseConfig, formatPixel, defaults } from '../web/state.js';
+import * as stateModule from '../web/state.js';
 
 test('only newest request for current sample may commit',()=>{
  const s=new LabState(); s.select('camera-a'); const a=s.request(); const b=s.request();
@@ -38,4 +39,24 @@ test('reselecting the same sample discards older metadata and stale errors',asyn
  resolve({camera:'Old A'});reject(Error('Stale network failure'));
  assert.equal(await old,null);assert.equal(await failed,null);
  await assert.rejects(state.loadMetadata(()=>Promise.reject(Error('Current failure'))),/Current failure/);
+});
+
+test('walkthrough launch selects a known sample and merges a validated recipe with defaults',()=>{
+ assert.equal(typeof stateModule.parseLaunch,'function');
+ const ids=['pixls-2249','siddcc-0019'];
+ assert.deepEqual(stateModule.parseLaunch('',ids),{sample:'pixls-2249',config:defaults});
+ const query=new URLSearchParams({sample:'siddcc-0019',config:JSON.stringify({denoise:'bilateral',noise_sigma:.05})});
+ assert.deepEqual(stateModule.parseLaunch('?'+query,ids),{sample:'siddcc-0019',config:{...defaults,denoise:'bilateral',noise_sigma:.05}});
+});
+
+test('walkthrough launch rejects unknown samples and unsafe settings before any data request',()=>{
+ assert.equal(typeof stateModule.parseLaunch,'function');
+ const ids=['pixls-2249','siddcc-0019'];
+ for(const query of ['?sample=../../private','?sample=unknown','?config=null','?config={bad','?config='+encodeURIComponent('{"sharpen":99}'),'?config='+encodeURIComponent(' '.repeat(20001))])
+  assert.throws(()=>stateModule.parseLaunch(query,ids));
+});
+
+test('settings reject object-prototype names as unknown pipeline parameters',()=>{
+ for(const name of ['__proto__','constructor','toString'])
+  assert.throws(()=>parseConfig('{"'+name+'":{}}'),/Unknown setting/);
 });

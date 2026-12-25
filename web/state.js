@@ -5,12 +5,19 @@ export function parseConfig(text){
  const cfg=JSON.parse(text);
  if(!cfg||Array.isArray(cfg)||typeof cfg!=='object') throw Error('Settings must be a JSON object.');
  for(const [key,v] of Object.entries(cfg)){
-  if(!(key in defaults)) throw Error(`Unknown setting: ${key}`);
+  if(!Object.hasOwn(defaults,key)) throw Error(`Unknown setting: ${key}`);
   if(key in ranges && (typeof v!=='number'||!Number.isFinite(v)||v<ranges[key][0]||v>ranges[key][1])) throw Error(`Invalid value for ${key}.`);
   if(key in choices && !choices[key].includes(v)) throw Error(`Invalid value for ${key}.`);
   if(key==='clip_negative'&&typeof v!=='boolean') throw Error('Early clipping must be true or false.');
  }
  return cfg;
+}
+export function parseLaunch(search,sampleIds){
+ const params=new URLSearchParams(search),sample=params.get('sample')??'pixls-2249';
+ if(!sampleIds.includes(sample))throw Error('Unknown sample in workbench link. Choose a sample to start.');
+ const text=params.get('config');
+ if(text!==null&&text.length>20000)throw Error('Settings in workbench link are too large.');
+ return {sample,config:{...defaults,...(text===null?{}:parseConfig(text))}};
 }
 export class LabState{
  constructor(){this.id=0;this.selection=0;this.sample=null;this.snapshot=null;}
