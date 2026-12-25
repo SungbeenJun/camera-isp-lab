@@ -1,6 +1,6 @@
 {
-  "source_revision": "fc4a222e743a60e9851605b0409e9c5da92fec6d",
-  "source_dirty": true,
+  "source_revision": "32e1177b19fd2e276340cbcb0e782caed1f9da88",
+  "source_dirty": false,
   "implementation_sha256": {
     "scripts/black_level_case.py": "ccc2273e00254d89ef3e4961e0377962b0209ceb58fa390e99153d18c97f8736",
     "src/isp_lab/core.py": "004bf83b4b710c24d48171f06a26cc7dff8f5003c887b26ce6eaf7881e4c06fc",
