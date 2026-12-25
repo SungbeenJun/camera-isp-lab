@@ -36,7 +36,7 @@ function buildControls(){
    input.id=key;input.addEventListener('input',()=>{cfg[key]=input.type==='checkbox'?input.checked:typeof lo==='number'?Number(input.value):input.value;if($(key+'-value'))$(key+'-value').value=cfg[key];requestRender();});
    row.append(top);if(typeof lo==='number')row.append(input);const hint=document.createElement('span');hint.className='control-help';hint.textContent=note;row.append(hint);fs.append(row);
   }
-  if(title==='COLOR & RECONSTRUCTION'){const b=document.createElement('button');b.type='button';b.id='gray-world';b.className='text-button';b.textContent='Try full-scene gray world';b.addEventListener('click',()=>{const g=metadata.gray_world_white_balance;if(!g)return;cfg.wb_r=g[0]/metadata.white_balance[0];cfg.wb_b=g[2]/metadata.white_balance[2];try{parseConfig(JSON.stringify(cfg));syncControls();requestRender();}catch(e){showError(e.message);}});fs.append(b);}
+  if(title==='COLOR & RECONSTRUCTION'){const b=document.createElement('button');b.type='button';b.id='gray-world';b.className='text-button';b.textContent='Try full-scene gray world';b.addEventListener('click',()=>{const g=metadata?.gray_world_white_balance;if(!g)return;cfg.wb_r=g[0]/metadata.white_balance[0];cfg.wb_b=g[2]/metadata.white_balance[2];try{parseConfig(JSON.stringify(cfg));syncControls();requestRender();}catch(e){showError(e.message);}});fs.append(b);}
   $('controls').append(fs);
  }
  syncControls();$('controls').addEventListener('submit',e=>e.preventDefault());
@@ -49,12 +49,13 @@ function requestRender(){
  renderTimer=setTimeout(()=>worker?.postMessage({id,sample:state.sample,config:{...cfg},stage:$('stage').value}),120);
 }
 async function selectSample(id){
- state.select(id);const expected=state.id;metadata=null;currentCanvas=null;result=null;clearComparison();cfg={...defaults};syncControls();busy('Loading real RAW crop…');$('preview-label').hidden=false;$('preview-label').textContent='Stored baseline preview · runtime starting';
+ state.select(id);const expected=state.selection;metadata=null;currentCanvas=null;result=null;clearComparison();cfg={...defaults};syncControls();busy('Loading real RAW crop…');$('preview-label').hidden=false;$('preview-label').textContent='Stored baseline preview · runtime starting';
+ $('gray-world').disabled=true;$('camera-caption').textContent='Loading sample metadata…';$('metadata').replaceChildren();$('overview').hidden=true;$('source-link').removeAttribute('href');$('source-note').textContent='';
  const sample=samples.find(s=>s.id===id);
  try{
-  const r=await fetch(`${sample.path}/metadata.json`);if(!r.ok)throw Error('Could not load sample metadata.');const m=await r.json();
-  if(state.id!==expected)return;metadata=m;
-  const preview=new Image();preview.onload=()=>{if(state.sample===id&&!result){$('image').getContext('2d').drawImage(preview,0,0,512,512);}};preview.src=`${sample.path}/preview.png`;
+  const m=await state.loadMetadata(async()=>{const r=await fetch(`${sample.path}/metadata.json`);if(!r.ok)throw Error('Could not load sample metadata.');return r.json();});
+  if(!m||state.selection!==expected)return;metadata=m;
+  const preview=new Image();preview.onload=()=>{if(state.selection===expected&&!result){$('image').getContext('2d').drawImage(preview,0,0,512,512);}};preview.src=`${sample.path}/preview.png`;
   $('camera-caption').textContent=`${m.camera} · ISO ${m.iso} · ${m.pattern}`;
   const fields={Camera:m.camera,ISO:m.iso,CFA:m.pattern,Domain:m.domain,Origin:m.crop_origin.join(', '),Region:'512 × 512 + 16 px halo',License:m.license,Split:m.split??'Unpaired qualitative study'};
   $('metadata').replaceChildren();for(const [k,v] of Object.entries(fields)){const dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=k;dd.textContent=v;$('metadata').append(dt,dd);}
@@ -62,7 +63,7 @@ async function selectSample(id){
   $('overview').hidden=m.dataset==='SIDD-CC';if(!$('overview').hidden)$('overview').src=`${sample.path}/overview.jpg`;
   $('gray-world').disabled=!m.gray_world_white_balance;
   requestRender();
- }catch(e){showError(e.message);}
+ }catch(e){if(state.selection===expected)showError(e.message);}
 }
 function canvasFromRGB(bytes,w,h){const canvas=document.createElement('canvas');canvas.width=w;canvas.height=h;const pixels=new Uint8ClampedArray(w*h*4);for(let i=0,j=0;i<bytes.length;i+=3,j+=4){pixels[j]=bytes[i];pixels[j+1]=bytes[i+1];pixels[j+2]=bytes[i+2];pixels[j+3]=255;}canvas.getContext('2d').putImageData(new ImageData(pixels,w,h),0,0);return canvas;}
 function draw(){if(!currentCanvas)return;const ctx=$('image').getContext('2d');ctx.drawImage(currentCanvas,0,0);if(state.snapshot&&$('stage').value==='output'){const x=Math.round(512*Number($('wipe').value)/100);ctx.save();ctx.beginPath();ctx.rect(0,0,x,512);ctx.clip();ctx.drawImage(state.snapshot.pixels,0,0);ctx.restore();ctx.strokeStyle='#d6ffe8';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(x+.5,0);ctx.lineTo(x+.5,512);ctx.stroke();}}

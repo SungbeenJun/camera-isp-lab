@@ -85,3 +85,9 @@ def test_bad_layout_and_white_levels_rejected():
 def test_no_wrapped_edge_contamination():
     raw=np.zeros((12,12)); raw[-2,-2]=100
     assert not np.any(demosaic(raw,"RGGB","mhc")[:3,:3])
+
+
+def test_missing_as_shot_gains_are_not_silently_assumed_neutral():
+    m=metadata(); del m['white_balance']
+    with pytest.raises(ValueError,match='white_balance'):
+        process(np.ones((8,8)),m)

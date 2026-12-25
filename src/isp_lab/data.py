@@ -4,7 +4,7 @@ import hashlib
 import json
 from pathlib import Path
 import numpy as np
-from .core import validate_raw, validate_metadata
+from .core import validate_raw, validate_metadata, valid_region
 
 DTYPES={"uint16":"<u2","float32":"<f4","float64":"<f8"}
 RGB_TO_XYZ=np.array([[.4124564,.3575761,.1804375],[.2126729,.7151522,.0721750],[.0193339,.1191920,.9503041]])
@@ -46,6 +46,7 @@ def write_bundle(path,raw,metadata,reference=None):
     if path.exists() and any(path.iterdir()): raise FileExistsError(f"Output already exists: {path}")
     validate_raw(raw,metadata.get("pattern"))
     validate_metadata(metadata)
+    valid_region(metadata,raw.shape)
     dtype=np.dtype(raw.dtype).name
     if dtype not in DTYPES: raise ValueError("Supported bundle dtypes: uint16, float32, float64")
     m=copy.deepcopy(metadata)
@@ -76,6 +77,7 @@ def read_bundle(path,reference=False):
     a=np.frombuffer(payload,dtype=DTYPES[dtype]).reshape(shape).copy()
     validate_raw(a,m.get("pattern"))
     validate_metadata(m)
+    valid_region(m,a.shape)
     return a,m
 
 

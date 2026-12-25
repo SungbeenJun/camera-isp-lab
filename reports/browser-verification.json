@@ -7,5 +7,6 @@
     {"sample":"siddcc-0019","config":{"demosaic":"bilinear","denoise":"bilateral","noise_spatial":1,"noise_sigma":0.025,"exposure_ev":1,"sharpen":0.75},"max_stage_difference":2.220446049250313e-16,"max_output_code_difference":0,"warm_compute_ms":382.1}
   ],
   "native_full_frame":{"source":"pixls-2249.NEF","shape":[2844,4284],"tile":512,"halo":16,"render_seconds":6.658506100066006},
+  "loading_regression":{"metadata_delay_ms":1200,"sample":"pixls-131","control_change":{"exposure_ev":1},"before_fix":"Canon image with previous GP camera caption","after_fix":"Canon EOS 7D / ISO 1250 / GBRG caption, matching source URL and rendered sample; gray-world enabled; no UI error"},
   "timing_limit":"Single-run local observations; excludes first runtime download. Not a device benchmark or throughput guarantee."
 }

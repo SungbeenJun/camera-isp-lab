@@ -123,16 +123,32 @@ def validate_metadata(metadata):
     if metadata['domain']=='sensor_dn':
         black=_vector(metadata,'black_level',4);white=_vector(metadata,'white_level',4)
         if np.any(white<=black):raise ValueError('White level must exceed black level at every CFA site')
-    wb=_vector(metadata,'white_balance',3,[1,1,1])
+    wb=_vector(metadata,'white_balance',3)
     if np.any(wb<=0):raise ValueError('White balance gains must be positive')
     matrix=np.asarray(metadata.get('camera_to_srgb'),dtype=float)
     if matrix.shape!=(3,3) or not np.isfinite(matrix).all() or np.linalg.cond(matrix)>1e5:
         raise ValueError('A finite, nonsingular camera-to-sRGB matrix is required')
 
 
+def valid_region(metadata,shape):
+    """Return a bounded, phase-preserving Bayer ROI; never truncate silently."""
+    if not isinstance(shape,(list,tuple)) or len(shape)!=2 or any(
+        isinstance(v,bool) or not isinstance(v,(int,np.integer)) or v<2 or v%2 for v in shape):
+        raise ValueError('valid_region requires the actual even Bayer shape')
+    region=metadata.get('valid_region',[0,0,*shape])
+    if not isinstance(region,(list,tuple)) or len(region)!=4 or any(
+        isinstance(v,bool) or not isinstance(v,(int,np.integer)) for v in region):
+        raise ValueError('valid_region must contain four integers: y, x, height, width')
+    y,x,h,w=region
+    if min(y,x)<0 or min(h,w)<2 or any(v%2 for v in region) or y+h>shape[0] or x+w>shape[1]:
+        raise ValueError('valid_region must be positive, bounded, and preserve Bayer phase')
+    return tuple(region)
+
+
 def process(raw, metadata, config=None):
     validate_metadata(metadata)
     cfg=validate_config(config); a=validate_raw(raw,metadata.get("pattern"))
+    valid_region(metadata,a.shape)
     domain=metadata.get("domain")
     if domain not in ("sensor_dn","normalized_bayer","normalized_unclipped_bayer"):
         raise ValueError("Input domain must explicitly describe Bayer normalization")
@@ -154,7 +170,7 @@ def process(raw, metadata, config=None):
         for y in range(2):
             for x in range(2): filtered[y::2,x::2]=spatial_filter(normalized[y::2,x::2],cfg["denoise"],cfg["noise_spatial"],cfg["noise_sigma"])
     save("raw_denoised",filtered)
-    wb=_vector(metadata,"white_balance",3,[1,1,1])*[cfg["wb_r"],cfg["wb_g"],cfg["wb_b"]]
+    wb=_vector(metadata,"white_balance",3)*[cfg["wb_r"],cfg["wb_g"],cfg["wb_b"]]
     if np.any(wb<=0): raise ValueError("White balance gains must be positive")
     balanced=filtered.copy()
     for i,c in enumerate(metadata["pattern"]): balanced[i//2::2,i%2::2]*=wb["RGB".index(c)]

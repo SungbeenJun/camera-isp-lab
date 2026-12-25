@@ -61,7 +61,7 @@ Results are initial builder-generated measurements, with reflection prompts for 
 
 ## Design decisions
 
-`sensor_dn` and already normalized research arrays are explicit different domains. The core retains signed linear values until display. Crop origins update CFA phase. Every curated payload has a checksum. Worker request IDs prevent old settings from overwriting a newer request. Full-frame tiles and public crops include a 16-pixel halo.
+`sensor_dn` and already normalized research arrays are explicit different domains. The core retains signed linear values until display. Crop origins update CFA phase. Every curated payload has a checksum and explicit white-balance gains. Evaluation regions must fit the actual array and preserve Bayer phase. Worker request IDs prevent old settings from overwriting a newer request; independent selection IDs keep sample metadata current during slider changes. Full-frame tiles and public crops include a 16-pixel halo.
 
 The original SIDD server was unavailable during acquisition; the project uses the authors' maintained **SIDD-CC** release with corrected estimated references and signed normalized values. It is explicitly versioned and uses a custom scene split of the upstream training pool. This is not an official benchmark score.
 

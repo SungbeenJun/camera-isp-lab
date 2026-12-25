@@ -9,7 +9,7 @@ import time
 import numpy as np
 from PIL import Image
 from . import __version__
-from .core import process, validate_config
+from .core import process, validate_config, validate_metadata, valid_region
 from .data import read_bundle, write_bundle, read_raw, crop_bayer
 
 
@@ -26,6 +26,8 @@ def render_tiled(raw, metadata, config=None, tile=512):
     if not isinstance(tile,int) or tile < 2 or tile % 2:
         raise ValueError("Tile size must be a positive even integer")
     validate_config(config)
+    validate_metadata(metadata)
+    valid_region(metadata,raw.shape)
     h,w=raw.shape
     output=np.empty((h,w,3),dtype=np.uint8)
     for y in range(0,h,tile):
@@ -33,6 +35,8 @@ def render_tiled(raw, metadata, config=None, tile=512):
             y0,x0=max(0,y-16),max(0,x-16)
             y1,x1=min(h,y+tile+16),min(w,x+tile+16)
             a,m=crop_bayer(raw,metadata,y0,x0,y1-y0,x1-x0)
+            # Evaluation ROI belongs to the complete input, not these work tiles.
+            m.pop('valid_region',None)
             result=process(a,m,config)['rgb']
             oh,ow=min(tile,h-y),min(tile,w-x)
             output[y:y+oh,x:x+ow]=result[y-y0:y-y0+oh,x-x0:x-x0+ow]

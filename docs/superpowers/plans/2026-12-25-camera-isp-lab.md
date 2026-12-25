@@ -71,8 +71,8 @@
 ### Task 5: Validation, review and publication
 
 **Files:** `.github/workflows/test.yml`, `.github/workflows/pages.yml`, `LICENSE`, `THIRD_PARTY.md`, `.openai/site.json`.
-- [ ] Run full tests and build; scan tracked files for unintended dataset/cache/credential content; check internal links and representative browser layouts.
-- [ ] Obtain one independent whole-project code review and fix material findings with regression tests.
+- [x] Run full tests and build; scan tracked files for unintended dataset/cache/credential content; check internal links and representative browser layouts.
+- [x] Obtain one independent whole-project code review and fix material findings with regression tests.
 - [ ] Commit verified work and create/push the intended public GitHub repository using available authorized tooling.
 - [ ] Publish the static demo with Sites, enable public access as requested, and verify the returned deployment plus user-facing URL.
 - [ ] Report tested capabilities, actual URLs, remaining limitations and any blocked external step accurately.

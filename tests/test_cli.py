@@ -26,3 +26,7 @@ def test_tiling_matches_whole_frame_with_filter_context():
     expected=process(a,metadata(),config)['rgb']
     actual=render_tiled(a,metadata(),config,tile=48)
     np.testing.assert_array_equal(expected,actual)
+
+    # A full-frame evaluation ROI must not be interpreted in each work tile.
+    m=metadata();m['valid_region']=[16,16,88,102]
+    np.testing.assert_array_equal(render_tiled(a,m,config,tile=48),expected)

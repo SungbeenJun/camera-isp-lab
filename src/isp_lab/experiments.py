@@ -1,6 +1,6 @@
 """Frozen-reference evaluation on scene-separated real paired RAW crops."""
 import numpy as np
-from .core import process, default_config
+from .core import process, default_config, valid_region
 from .metrics import psnr, ssim
 
 
@@ -14,20 +14,20 @@ def validate_split(samples):
     if set(seen.values())!={'tune','evaluation'}: raise ValueError('Both tuning and evaluation scenes are required')
 
 
-def roi(metadata):
-    y,x,h,w=metadata.get('valid_region',[0,0,*metadata.get('shape',[32,32])])
+def roi(metadata,shape=None):
+    y,x,h,w=valid_region(metadata,shape if shape is not None else metadata.get('shape'))
     return np.s_[y:y+h,x:x+w]
 
 
 def fixed_reference(reference,metadata):
     """Reference color/tone path is invariant to every candidate setting."""
-    return process(reference,metadata,default_config())['stages']['output'][roi(metadata)].copy()
+    return process(reference,metadata,default_config())['stages']['output'][roi(metadata,reference.shape)].copy()
 
 
 def paired_scores(noisy,reference,metadata,config,include_ssim=True):
     if noisy.shape!=reference.shape or metadata.get('domain') not in ('normalized_bayer','normalized_unclipped_bayer'):
         raise ValueError('Require registered, normalized Bayer pairs')
-    result=process(noisy,metadata,config); region=roi(metadata)
+    result=process(noisy,metadata,config); region=roi(metadata,noisy.shape)
     rendered=fixed_reference(reference,metadata)
     candidate=result['stages']['output'][region]
     # RAW scores describe RAW placement only, never a post-demosaic RGB filter.

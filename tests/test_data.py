@@ -41,7 +41,7 @@ def test_color_transform_maps_neutral_to_neutral():
     with pytest.raises(ValueError): camera_to_srgb(np.zeros((3,3)))
 
 
-@pytest.mark.parametrize('field',['domain','camera_to_srgb','black_level'])
+@pytest.mark.parametrize('field',['domain','camera_to_srgb','black_level','white_balance'])
 def test_bundle_rejects_missing_critical_metadata(tmp_path,field):
     m=metadata();del m[field]
     with pytest.raises(ValueError):write_bundle(tmp_path/'invalid',np.ones((8,8),dtype=np.uint16),m)
@@ -55,3 +55,17 @@ def test_real_camera_bundle_end_to_end():
     assert m['source_sha256']=='00c3314f2ccf92aff17644943e6149e8793b517c24bb2c38a15ec41f3af109cb'
     assert r['rgb'].shape==(544,544,3)
     assert r['stages']['output'].mean()==pytest.approx(.43743667531000613,abs=1e-12)
+
+
+def test_bundles_reject_out_of_bounds_regions_on_write_and_read(tmp_path):
+    a=np.ones((8,8),dtype=np.uint16);m=metadata()
+    m['valid_region']=[4,4,8,8]
+    with pytest.raises(ValueError,match='valid_region'):
+        write_bundle(tmp_path/'invalid',a,m)
+    m['valid_region']=[2,2,4,4]
+    write_bundle(tmp_path/'sample',a,m)
+    path=tmp_path/'sample'/'metadata.json'
+    changed=json.loads(path.read_text());changed['valid_region']=[4,4,8,8]
+    path.write_text(json.dumps(changed))
+    with pytest.raises(ValueError,match='valid_region'):
+        read_bundle(tmp_path/'sample')

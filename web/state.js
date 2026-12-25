@@ -13,8 +13,13 @@ export function parseConfig(text){
  return cfg;
 }
 export class LabState{
- constructor(){this.id=0;this.sample=null;this.snapshot=null;}
- select(sample){this.sample=sample;this.snapshot=null;this.id++;}
+ constructor(){this.id=0;this.selection=0;this.sample=null;this.snapshot=null;}
+ select(sample){this.sample=sample;this.snapshot=null;this.id++;this.selection++;}
+ async loadMetadata(load){
+  const selection=this.selection;
+  try{const metadata=await load();return selection===this.selection?metadata:null;}
+  catch(error){if(selection===this.selection)throw error;return null;}
+ }
  request(){return ++this.id;}
  accept(id,sample){return id===this.id&&sample===this.sample;}
  hold(config,pixels){this.snapshot={sample:this.sample,config:structuredClone(config),pixels};}
