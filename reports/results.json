@@ -1,7 +1,7 @@
 {
   "protocol_version": 1,
-  "source_revision": "8ec3426f1d8005af269faa0d651e3919886870d2",
-  "source_dirty": true,
+  "source_revision": "b849a0da63b97f8fca886e959e71e5880d4c6478",
+  "source_dirty": false,
   "python": "3.12.4",
   "numpy": "2.5.5",
   "platform": "Windows-11-10.0.26300-SP0",
@@ -9,6 +9,16 @@
   "dataset_revision": "5eb2ab6375d7f99f36b59bb5aacb46af18409412",
   "crop": "512x512 interior of 544x544; 16px real context",
   "metrics": "RAW signed normalized Bayer; rendered piecewise encoded sRGB float before uint8 quantization. Data range 1 for both. Fixed clean renderer; no reference filtering.",
+  "implementation_sha256": {
+    "scripts/run_studies.py": "a810d2e63885a706b018a1b3800dd187bdd2fd94b0a2b3635a5681f14695f68d",
+    "src/isp_lab/__init__.py": "9c73dfece23aaa2242ea675173ba19f7e87afb83a0d176d102be2dd7fa14b528",
+    "src/isp_lab/cli.py": "c3686c9de0c430cc2d210555c8bba4628d84d360967d08544a7599ce1ebf6db1",
+    "src/isp_lab/core.py": "21a5127812f47e344be8740798480cd2b3a7b48e8b6a4b091dc9c4489bbc8123",
+    "src/isp_lab/data.py": "a1924394dd9cb147674384aaee2aeb1c07b549874c360fb659c4a1fa4cc8a367",
+    "src/isp_lab/experiments.py": "18e3c9f589ae87eb3b2233424f6a469d2dc148d0c636c95a0d033bae6e40b2a5",
+    "src/isp_lab/metrics.py": "0b0490a251f2dfbb38073e586c44161fc019260db50ac4f08e16cce438d0ceb1",
+    "src/isp_lab/sidd.py": "91654fce12ea2cca44f6ec2c0b7db0477fd105fb8e69a3cdc013544c24c724d0"
+  },
   "shadow": [
     {
       "sample": "pixls-131",
@@ -376,43 +386,43 @@
       "sample": "pixls-131",
       "srgb_rms_difference": 0.024976264409424673,
       "max_abs_difference": 0.29366090749782137,
-      "bilinear_ms": 67.04550003632903,
-      "mhc_ms": 55.28650002088398
+      "bilinear_ms": 62.11609998717904,
+      "mhc_ms": 54.8978999722749
     },
     {
       "sample": "pixls-830",
       "srgb_rms_difference": 0.011017276507039729,
       "max_abs_difference": 0.12335552359809437,
-      "bilinear_ms": 66.77839998155832,
-      "mhc_ms": 56.26219999976456
+      "bilinear_ms": 73.15219996962696,
+      "mhc_ms": 101.28309996798635
     },
     {
       "sample": "pixls-880",
       "srgb_rms_difference": 0.0066127520864519606,
       "max_abs_difference": 0.16474992716115652,
-      "bilinear_ms": 67.15469993650913,
-      "mhc_ms": 52.54629999399185
+      "bilinear_ms": 76.53939991723746,
+      "mhc_ms": 61.153499991633
     },
     {
       "sample": "pixls-1035",
       "srgb_rms_difference": 0.009827280287144583,
       "max_abs_difference": 0.2381908464952802,
-      "bilinear_ms": 73.02409992553294,
-      "mhc_ms": 57.83559998963028
+      "bilinear_ms": 284.4804000342265,
+      "mhc_ms": 91.88750002067536
     },
     {
       "sample": "pixls-1325",
       "srgb_rms_difference": 0.022672859322968357,
       "max_abs_difference": 0.2791985912917336,
-      "bilinear_ms": 57.204099954105914,
-      "mhc_ms": 51.35349999181926
+      "bilinear_ms": 59.37130004167557,
+      "mhc_ms": 52.10049997549504
     },
     {
       "sample": "pixls-2249",
       "srgb_rms_difference": 0.03612996860551155,
       "max_abs_difference": 0.48510924617917056,
-      "bilinear_ms": 56.55450001358986,
-      "mhc_ms": 48.12669998500496
+      "bilinear_ms": 60.23019994609058,
+      "mhc_ms": 48.7864000024274
     }
   ],
   "tuning": [
@@ -757,16 +767,16 @@
       "negative_pct": 0.06431570790080739,
       "clipped_high_pct": 0.0,
       "timings_ms": {
-        "normalized": 0.48120005521923304,
-        "raw_denoised": 0.4012999124825001,
-        "white_balanced": 2.1064000902697444,
-        "demosaiced": 87.13459991849959,
-        "color_corrected": 3.698199987411499,
-        "rgb_denoised": 0.010800082236528397,
-        "exposed": 2.2358999121934175,
-        "tone_mapped": 10.201100027188659,
-        "sharpened": 0.012399978004395962,
-        "output": 27.9760000994429
+        "normalized": 0.7901000790297985,
+        "raw_denoised": 0.41969993617385626,
+        "white_balanced": 2.0797000033780932,
+        "demosaiced": 77.98269996419549,
+        "color_corrected": 3.086100099608302,
+        "rgb_denoised": 0.005799927748739719,
+        "exposed": 2.6880999794229865,
+        "tone_mapped": 9.09280008636415,
+        "sharpened": 0.005799927748739719,
+        "output": 28.29010004643351
       }
     },
     {
@@ -779,16 +789,16 @@
       "negative_pct": 0.0,
       "clipped_high_pct": 0.0,
       "timings_ms": {
-        "normalized": 0.8411000017076731,
-        "raw_denoised": 16.1464000120759,
-        "white_balanced": 1.5273999888449907,
-        "demosaiced": 70.81649999599904,
-        "color_corrected": 2.821700065396726,
-        "rgb_denoised": 0.010399962775409222,
-        "exposed": 1.7632000381127,
-        "tone_mapped": 9.53849998768419,
-        "sharpened": 0.012299977242946625,
-        "output": 22.389399935491383
+        "normalized": 0.5077999085187912,
+        "raw_denoised": 31.766600091941655,
+        "white_balanced": 1.3238999526947737,
+        "demosaiced": 55.48500001896173,
+        "color_corrected": 2.980099990963936,
+        "rgb_denoised": 0.009199953638017178,
+        "exposed": 1.8042000010609627,
+        "tone_mapped": 12.302400078624487,
+        "sharpened": 0.022499938495457172,
+        "output": 31.345200026407838
       }
     },
     {
@@ -801,16 +811,16 @@
       "negative_pct": 0.001351643598615917,
       "clipped_high_pct": 0.0,
       "timings_ms": {
-        "normalized": 0.7353000110015273,
-        "raw_denoised": 73.20389989763498,
-        "white_balanced": 0.9160999907180667,
-        "demosaiced": 52.12460004258901,
-        "color_corrected": 2.250300021842122,
-        "rgb_denoised": 0.008899951353669167,
-        "exposed": 1.4720000326633453,
-        "tone_mapped": 7.681000046432018,
-        "sharpened": 0.014699995517730713,
-        "output": 20.342799951322377
+        "normalized": 0.9862000588327646,
+        "raw_denoised": 82.17700000386685,
+        "white_balanced": 1.2086998904123902,
+        "demosaiced": 55.81270006950945,
+        "color_corrected": 2.04299995675683,
+        "rgb_denoised": 0.004500034265220165,
+        "exposed": 1.307699945755303,
+        "tone_mapped": 9.519000072032213,
+        "sharpened": 0.0067999353632330894,
+        "output": 18.91410001553595
       }
     },
     {
@@ -823,16 +833,16 @@
       "negative_pct": 0.815041089965398,
       "clipped_high_pct": 0.05012345011534026,
       "timings_ms": {
-        "normalized": 0.45330007560551167,
-        "raw_denoised": 0.35260000731796026,
-        "white_balanced": 0.9314999915659428,
-        "demosaiced": 54.588899947702885,
-        "color_corrected": 2.2490000119432807,
-        "rgb_denoised": 0.006200047209858894,
-        "exposed": 1.4386000111699104,
-        "tone_mapped": 6.6896999487653375,
-        "sharpened": 0.006900052540004253,
-        "output": 20.93159989453852
+        "normalized": 0.6839000852778554,
+        "raw_denoised": 0.39409997407346964,
+        "white_balanced": 1.4353999868035316,
+        "demosaiced": 61.70920003205538,
+        "color_corrected": 2.265899907797575,
+        "rgb_denoised": 0.005200039595365524,
+        "exposed": 1.4332999708130956,
+        "tone_mapped": 7.094800006598234,
+        "sharpened": 0.006800051778554916,
+        "output": 22.378799971193075
       }
     },
     {
@@ -845,16 +855,16 @@
       "negative_pct": 0.0,
       "clipped_high_pct": 0.0,
       "timings_ms": {
-        "normalized": 0.49460004083812237,
-        "raw_denoised": 16.190700000151992,
-        "white_balanced": 0.8832999737933278,
-        "demosaiced": 48.45700005535036,
-        "color_corrected": 2.1924999309703708,
+        "normalized": 0.49679994117468596,
+        "raw_denoised": 27.084700064733624,
+        "white_balanced": 1.4953999780118465,
+        "demosaiced": 54.10810001194477,
+        "color_corrected": 2.161799930036068,
         "rgb_denoised": 0.004500034265220165,
-        "exposed": 1.2604000512510538,
-        "tone_mapped": 6.580799934454262,
-        "sharpened": 0.005600042641162872,
-        "output": 18.072000006213784
+        "exposed": 1.3638000236824155,
+        "tone_mapped": 7.41089996881783,
+        "sharpened": 0.005700043402612209,
+        "output": 19.57639993634075
       }
     },
     {
@@ -867,16 +877,16 @@
       "negative_pct": 0.00033791089965397927,
       "clipped_high_pct": 0.006645581026528259,
       "timings_ms": {
-        "normalized": 0.47209998592734337,
-        "raw_denoised": 65.36380003672093,
-        "white_balanced": 0.8656999561935663,
-        "demosaiced": 53.65300003904849,
-        "color_corrected": 3.052299958653748,
-        "rgb_denoised": 0.0067999353632330894,
-        "exposed": 1.3222000561654568,
-        "tone_mapped": 7.578599965199828,
-        "sharpened": 0.014899997040629387,
-        "output": 18.986399983987212
+        "normalized": 0.5105999298393726,
+        "raw_denoised": 123.49630007520318,
+        "white_balanced": 1.3698999537155032,
+        "demosaiced": 61.72110000625253,
+        "color_corrected": 2.3932999465614557,
+        "rgb_denoised": 0.006100046448409557,
+        "exposed": 1.3792000245302916,
+        "tone_mapped": 7.075099973008037,
+        "sharpened": 0.007900060154497623,
+        "output": 20.794599899090827
       }
     },
     {
@@ -889,16 +899,16 @@
       "negative_pct": 4.3320177335640135,
       "clipped_high_pct": 0.0,
       "timings_ms": {
-        "normalized": 0.7878999458625913,
-        "raw_denoised": 0.49720006063580513,
-        "white_balanced": 1.1191999074071646,
-        "demosaiced": 63.25000000651926,
-        "color_corrected": 2.5757000548765063,
-        "rgb_denoised": 0.005499925464391708,
-        "exposed": 1.712100114673376,
-        "tone_mapped": 8.642899920232594,
-        "sharpened": 0.011699972674250603,
-        "output": 23.05110008455813
+        "normalized": 0.8147000335156918,
+        "raw_denoised": 0.5714999279007316,
+        "white_balanced": 2.002399996854365,
+        "demosaiced": 103.35950006265193,
+        "color_corrected": 4.167799954302609,
+        "rgb_denoised": 0.012299977242946625,
+        "exposed": 2.3856000043451786,
+        "tone_mapped": 12.800500029698014,
+        "sharpened": 0.010499963536858559,
+        "output": 40.042700013145804
       }
     },
     {
@@ -911,16 +921,16 @@
       "negative_pct": 0.5002207684544406,
       "clipped_high_pct": 0.0,
       "timings_ms": {
-        "normalized": 0.6683999672532082,
-        "raw_denoised": 20.573000074364245,
-        "white_balanced": 1.0849999962374568,
-        "demosaiced": 66.42649997957051,
-        "color_corrected": 2.557800034992397,
-        "rgb_denoised": 0.0071999384090304375,
-        "exposed": 1.574199995957315,
-        "tone_mapped": 7.797099999152124,
-        "sharpened": 0.012500095181167126,
-        "output": 21.122499951161444
+        "normalized": 0.5183999892324209,
+        "raw_denoised": 22.23590004723519,
+        "white_balanced": 1.389399985782802,
+        "demosaiced": 75.60639991424978,
+        "color_corrected": 5.359900067560375,
+        "rgb_denoised": 0.008899951353669167,
+        "exposed": 1.7658000579103827,
+        "tone_mapped": 8.24799994006753,
+        "sharpened": 0.006400048732757568,
+        "output": 23.077699937857687
       }
     },
     {
@@ -933,16 +943,16 @@
       "negative_pct": 0.5049515210495963,
       "clipped_high_pct": 0.0,
       "timings_ms": {
-        "normalized": 0.562199973501265,
-        "raw_denoised": 84.00039991829544,
-        "white_balanced": 0.9542000479996204,
-        "demosaiced": 56.315200054086745,
-        "color_corrected": 2.321299980394542,
-        "rgb_denoised": 0.0065999338403344154,
-        "exposed": 1.5312000177800655,
-        "tone_mapped": 7.413499988615513,
-        "sharpened": 0.008200062438845634,
-        "output": 19.917799974791706
+        "normalized": 0.6070999661460519,
+        "raw_denoised": 124.50919998809695,
+        "white_balanced": 1.3052000431343913,
+        "demosaiced": 59.645900037139654,
+        "color_corrected": 2.1747000282630324,
+        "rgb_denoised": 0.004299916326999664,
+        "exposed": 1.2658999767154455,
+        "tone_mapped": 5.731400102376938,
+        "sharpened": 0.00409991480410099,
+        "output": 24.85689998138696
       }
     },
     {
@@ -955,16 +965,16 @@
       "negative_pct": 26.489060697808537,
       "clipped_high_pct": 1.0396392012687428,
       "timings_ms": {
-        "normalized": 0.5479000974446535,
-        "raw_denoised": 0.457199988886714,
-        "white_balanced": 1.7079999670386314,
-        "demosaiced": 59.62539999745786,
-        "color_corrected": 2.540400018915534,
-        "rgb_denoised": 0.0071999384090304375,
-        "exposed": 1.726499991491437,
-        "tone_mapped": 8.195100002922118,
-        "sharpened": 0.014200108125805855,
-        "output": 20.45799989718944
+        "normalized": 0.4829999525099993,
+        "raw_denoised": 0.358999939635396,
+        "white_balanced": 0.9273000760003924,
+        "demosaiced": 63.84339998476207,
+        "color_corrected": 3.0616000294685364,
+        "rgb_denoised": 0.007899943739175797,
+        "exposed": 1.7766000237315893,
+        "tone_mapped": 9.516699938103557,
+        "sharpened": 0.00600004568696022,
+        "output": 21.185899968259037
       }
     },
     {
@@ -977,16 +987,16 @@
       "negative_pct": 14.457968389561707,
       "clipped_high_pct": 1.0015679065743945,
       "timings_ms": {
-        "normalized": 0.5137999542057514,
-        "raw_denoised": 20.5101000610739,
-        "white_balanced": 2.4652000283822417,
-        "demosaiced": 58.58149996493012,
-        "color_corrected": 2.262099995277822,
-        "rgb_denoised": 0.005100038833916187,
-        "exposed": 1.4885999262332916,
-        "tone_mapped": 9.150200057774782,
-        "sharpened": 0.0071999384090304375,
-        "output": 22.183699999004602
+        "normalized": 0.4909000126644969,
+        "raw_denoised": 17.42529997136444,
+        "white_balanced": 0.9403999429196119,
+        "demosaiced": 49.73289999179542,
+        "color_corrected": 2.2409000666812062,
+        "rgb_denoised": 0.00500003807246685,
+        "exposed": 1.3370999367907643,
+        "tone_mapped": 6.186799961142242,
+        "sharpened": 0.003400025889277458,
+        "output": 18.6845000134781
       }
     },
     {
@@ -999,16 +1009,16 @@
       "negative_pct": 18.959166846885815,
       "clipped_high_pct": 1.0318672505767013,
       "timings_ms": {
-        "normalized": 0.5054000066593289,
-        "raw_denoised": 70.13939996249974,
-        "white_balanced": 1.8086000345647335,
-        "demosaiced": 49.945699982345104,
-        "color_corrected": 2.9272999381646514,
-        "rgb_denoised": 0.005500041879713535,
-        "exposed": 1.4625999610871077,
-        "tone_mapped": 6.488700048066676,
-        "sharpened": 0.003600027412176132,
-        "output": 17.840399988926947
+        "normalized": 0.5451999604701996,
+        "raw_denoised": 71.40749995596707,
+        "white_balanced": 0.8375000907108188,
+        "demosaiced": 49.19229994993657,
+        "color_corrected": 2.182799973525107,
+        "rgb_denoised": 0.004300032742321491,
+        "exposed": 1.3065000530332327,
+        "tone_mapped": 7.238099933601916,
+        "sharpened": 0.005800044164061546,
+        "output": 19.116299925372005
       }
     },
     {
@@ -1021,16 +1031,16 @@
       "negative_pct": 18.92909277681661,
       "clipped_high_pct": 0.3267598399653979,
       "timings_ms": {
-        "normalized": 0.6978999590501189,
-        "raw_denoised": 0.6942000472918153,
-        "white_balanced": 1.1490000179037452,
-        "demosaiced": 71.2233999511227,
-        "color_corrected": 4.04769997112453,
-        "rgb_denoised": 0.008900067768990993,
-        "exposed": 2.4076999397948384,
-        "tone_mapped": 8.334600017406046,
-        "sharpened": 0.004500034265220165,
-        "output": 25.518700014799833
+        "normalized": 1.2596000451594591,
+        "raw_denoised": 0.8034000638872385,
+        "white_balanced": 2.6723999762907624,
+        "demosaiced": 98.00270001869649,
+        "color_corrected": 2.4446999887004495,
+        "rgb_denoised": 0.005799927748739719,
+        "exposed": 1.6991000156849623,
+        "tone_mapped": 13.91690003219992,
+        "sharpened": 0.007899943739175797,
+        "output": 26.88250003848225
       }
     },
     {
@@ -1043,16 +1053,16 @@
       "negative_pct": 4.501649005190311,
       "clipped_high_pct": 0.20150753316032297,
       "timings_ms": {
-        "normalized": 0.6279000081121922,
-        "raw_denoised": 24.643799988552928,
-        "white_balanced": 1.1974000371992588,
-        "demosaiced": 70.0275000417605,
-        "color_corrected": 2.7891999343410134,
-        "rgb_denoised": 0.006200047209858894,
-        "exposed": 1.7468000296503305,
-        "tone_mapped": 9.818999911658466,
-        "sharpened": 0.004800036549568176,
-        "output": 25.13389999512583
+        "normalized": 0.685799983330071,
+        "raw_denoised": 19.688599975779653,
+        "white_balanced": 0.8668999653309584,
+        "demosaiced": 57.85120010841638,
+        "color_corrected": 4.084699903614819,
+        "rgb_denoised": 0.009300070814788342,
+        "exposed": 2.421699929982424,
+        "tone_mapped": 12.737100012600422,
+        "sharpened": 0.008100061677396297,
+        "output": 35.22939991671592
       }
     },
     {
@@ -1065,16 +1075,16 @@
       "negative_pct": 4.584099264705882,
       "clipped_high_pct": 0.32259227220299885,
       "timings_ms": {
-        "normalized": 0.5070000188425183,
-        "raw_denoised": 86.08029992319643,
-        "white_balanced": 0.916199991479516,
-        "demosaiced": 60.57890004012734,
-        "color_corrected": 2.48030002694577,
-        "rgb_denoised": 0.005799927748739719,
-        "exposed": 1.5522000612691045,
-        "tone_mapped": 9.547000052407384,
-        "sharpened": 0.0066999346017837524,
-        "output": 24.699400062672794
+        "normalized": 0.47019997145980597,
+        "raw_denoised": 69.24340000841767,
+        "white_balanced": 1.02980004157871,
+        "demosaiced": 56.65599997155368,
+        "color_corrected": 2.5179999647662044,
+        "rgb_denoised": 0.012599979527294636,
+        "exposed": 1.9838000880554318,
+        "tone_mapped": 7.819399936124682,
+        "sharpened": 0.005400041118264198,
+        "output": 21.81209996342659
       }
     },
     {
@@ -1087,16 +1097,16 @@
       "negative_pct": 6.444073493367935,
       "clipped_high_pct": 0.9916558535178777,
       "timings_ms": {
-        "normalized": 0.5534000229090452,
-        "raw_denoised": 0.4422999918460846,
-        "white_balanced": 1.0287000332027674,
-        "demosaiced": 56.150299962610006,
-        "color_corrected": 2.989299944601953,
-        "rgb_denoised": 0.00600004568696022,
-        "exposed": 1.442000037059188,
-        "tone_mapped": 6.548699922859669,
-        "sharpened": 0.005600042641162872,
-        "output": 19.895400037057698
+        "normalized": 0.6972000701352954,
+        "raw_denoised": 0.5432999460026622,
+        "white_balanced": 0.9820000268518925,
+        "demosaiced": 80.83989995066077,
+        "color_corrected": 3.4018000587821007,
+        "rgb_denoised": 0.008999952115118504,
+        "exposed": 1.8723000539466739,
+        "tone_mapped": 8.674299926497042,
+        "sharpened": 0.006200047209858894,
+        "output": 21.72329998575151
       }
     },
     {
@@ -1109,16 +1119,16 @@
       "negative_pct": 0.2588397491349481,
       "clipped_high_pct": 1.0373864619377162,
       "timings_ms": {
-        "normalized": 0.6683000829070807,
-        "raw_denoised": 18.627099925652146,
-        "white_balanced": 0.9142000926658511,
-        "demosaiced": 55.111799971200526,
-        "color_corrected": 2.622899948619306,
-        "rgb_denoised": 0.007400056347250938,
-        "exposed": 1.7016000347211957,
-        "tone_mapped": 7.7850999077782035,
-        "sharpened": 0.010400079190731049,
-        "output": 22.928299964405596
+        "normalized": 0.5728999385610223,
+        "raw_denoised": 31.422500032931566,
+        "white_balanced": 1.393200014717877,
+        "demosaiced": 108.76620002090931,
+        "color_corrected": 3.485499997623265,
+        "rgb_denoised": 0.01009996049106121,
+        "exposed": 2.4500000290572643,
+        "tone_mapped": 8.503300021402538,
+        "sharpened": 0.0072999391704797745,
+        "output": 22.57819997612387
       }
     },
     {
@@ -1131,16 +1141,16 @@
       "negative_pct": 0.266048514994233,
       "clipped_high_pct": 0.9880514705882353,
       "timings_ms": {
-        "normalized": 0.8919000392779708,
-        "raw_denoised": 74.87759995274246,
-        "white_balanced": 1.2576000299304724,
-        "demosaiced": 53.567999973893166,
-        "color_corrected": 2.981600002385676,
-        "rgb_denoised": 0.008699949830770493,
-        "exposed": 1.5543000772595406,
-        "tone_mapped": 6.601199973374605,
-        "sharpened": 0.006299931555986404,
-        "output": 19.529800047166646
+        "normalized": 0.7567000575363636,
+        "raw_denoised": 91.3295999635011,
+        "white_balanced": 2.103299950249493,
+        "demosaiced": 76.51600008830428,
+        "color_corrected": 4.754699999466538,
+        "rgb_denoised": 0.0071999384090304375,
+        "exposed": 2.5633000768721104,
+        "tone_mapped": 11.526299989782274,
+        "sharpened": 0.03200001083314419,
+        "output": 20.01029998064041
       }
     }
   ],
@@ -1155,16 +1165,16 @@
       "negative_pct": 0.06431570790080739,
       "clipped_high_pct": 0.0,
       "timings_ms": {
-        "normalized": 0.5001999670639634,
-        "raw_denoised": 0.35500002559274435,
-        "white_balanced": 0.9094999404624104,
-        "demosaiced": 50.14940002001822,
-        "color_corrected": 2.1936000557616353,
-        "rgb_denoised": 0.004599918611347675,
-        "exposed": 1.4860000228509307,
-        "tone_mapped": 7.959700073115528,
-        "sharpened": 0.0067999353632330894,
-        "output": 18.563600024208426
+        "normalized": 0.7247000467032194,
+        "raw_denoised": 0.5552999209612608,
+        "white_balanced": 0.9859000565484166,
+        "demosaiced": 82.48009998351336,
+        "color_corrected": 4.5050999615341425,
+        "rgb_denoised": 0.035100034438073635,
+        "exposed": 2.4085999466478825,
+        "tone_mapped": 10.643300018273294,
+        "sharpened": 0.02480007242411375,
+        "output": 27.61529991403222
       }
     },
     {
@@ -1177,16 +1187,16 @@
       "negative_pct": 0.001351643598615917,
       "clipped_high_pct": 0.0,
       "timings_ms": {
-        "normalized": 0.4906000103801489,
-        "raw_denoised": 70.60670002829283,
-        "white_balanced": 0.9575999574735761,
-        "demosaiced": 53.05380001664162,
-        "color_corrected": 2.893499913625419,
-        "rgb_denoised": 0.007400056347250938,
-        "exposed": 1.376100000925362,
-        "tone_mapped": 6.186999962665141,
-        "sharpened": 0.008300063200294971,
-        "output": 20.470599993132055
+        "normalized": 0.4292000085115433,
+        "raw_denoised": 79.5507999137044,
+        "white_balanced": 1.483400003053248,
+        "demosaiced": 55.05640001501888,
+        "color_corrected": 3.3875000663101673,
+        "rgb_denoised": 0.008399947546422482,
+        "exposed": 1.3517000479623675,
+        "tone_mapped": 6.048199953511357,
+        "sharpened": 0.003800028935074806,
+        "output": 24.48799996636808
       }
     },
     {
@@ -1199,16 +1209,16 @@
       "negative_pct": 0.0012390066320645905,
       "clipped_high_pct": 0.0,
       "timings_ms": {
-        "normalized": 0.6618000334128737,
-        "raw_denoised": 0.38240000139921904,
-        "white_balanced": 1.290000043809414,
-        "demosaiced": 49.20239991042763,
-        "color_corrected": 3.640600014477968,
-        "rgb_denoised": 429.0713999653235,
-        "exposed": 1.4295000582933426,
-        "tone_mapped": 6.136100040748715,
-        "sharpened": 0.0036999117583036423,
-        "output": 18.1315999943763
+        "normalized": 0.49810006748884916,
+        "raw_denoised": 0.4013999132439494,
+        "white_balanced": 0.951400026679039,
+        "demosaiced": 77.0498999627307,
+        "color_corrected": 2.423900063149631,
+        "rgb_denoised": 673.5889000119641,
+        "exposed": 2.1941999439150095,
+        "tone_mapped": 9.18749999254942,
+        "sharpened": 0.007200054824352264,
+        "output": 35.07089999038726
       }
     },
     {
@@ -1221,16 +1231,16 @@
       "negative_pct": 0.08943375144175317,
       "clipped_high_pct": 0.00011263696655132641,
       "timings_ms": {
-        "normalized": 0.6502999458462,
-        "raw_denoised": 75.08700003381819,
-        "white_balanced": 0.8834999753162265,
-        "demosaiced": 52.95889999251813,
-        "color_corrected": 3.337700036354363,
-        "rgb_denoised": 0.007600057870149612,
-        "exposed": 1.4175999676808715,
-        "tone_mapped": 6.238800007849932,
-        "sharpened": 190.43870002496988,
-        "output": 20.90099989436567
+        "normalized": 0.6642000516876578,
+        "raw_denoised": 72.48740002978593,
+        "white_balanced": 0.9486000053584576,
+        "demosaiced": 53.329199901781976,
+        "color_corrected": 2.09950003772974,
+        "rgb_denoised": 0.00500003807246685,
+        "exposed": 1.372499973513186,
+        "tone_mapped": 7.760899956338108,
+        "sharpened": 185.29270007275045,
+        "output": 19.352199975401163
       }
     },
     {
@@ -1243,16 +1253,16 @@
       "negative_pct": 0.4411989979815455,
       "clipped_high_pct": 0.001351643598615917,
       "timings_ms": {
-        "normalized": 0.5152999656274915,
-        "raw_denoised": 71.46310003008693,
-        "white_balanced": 0.8550999918952584,
-        "demosaiced": 52.76029999367893,
-        "color_corrected": 2.290799980983138,
-        "rgb_denoised": 0.007200054824352264,
-        "exposed": 1.3913000002503395,
-        "tone_mapped": 8.134599891491234,
-        "sharpened": 184.64590003713965,
-        "output": 17.369900015182793
+        "normalized": 0.5210000090301037,
+        "raw_denoised": 87.51780004240572,
+        "white_balanced": 1.153400051407516,
+        "demosaiced": 49.991499981842935,
+        "color_corrected": 2.240499947220087,
+        "rgb_denoised": 0.004700035788118839,
+        "exposed": 1.3223999412730336,
+        "tone_mapped": 6.664399988949299,
+        "sharpened": 197.92020006570965,
+        "output": 20.99839993752539
       }
     },
     {
@@ -1265,16 +1275,16 @@
       "negative_pct": 0.815041089965398,
       "clipped_high_pct": 0.05012345011534026,
       "timings_ms": {
-        "normalized": 0.761799979954958,
-        "raw_denoised": 0.5990000208839774,
-        "white_balanced": 1.2836999958381057,
-        "demosaiced": 69.14979999419302,
-        "color_corrected": 2.8821000596508384,
-        "rgb_denoised": 0.00609993003308773,
-        "exposed": 1.8334999913349748,
-        "tone_mapped": 8.825800032354891,
-        "sharpened": 0.01070008147507906,
-        "output": 25.095699937082827
+        "normalized": 0.5007999716326594,
+        "raw_denoised": 0.395099981687963,
+        "white_balanced": 0.8759000338613987,
+        "demosaiced": 63.23049997445196,
+        "color_corrected": 2.215399988926947,
+        "rgb_denoised": 0.004400033503770828,
+        "exposed": 1.389099983498454,
+        "tone_mapped": 10.762699996121228,
+        "sharpened": 0.007300055585801601,
+        "output": 22.716499981470406
       }
     },
     {
@@ -1287,16 +1297,16 @@
       "negative_pct": 0.00033791089965397927,
       "clipped_high_pct": 0.006645581026528259,
       "timings_ms": {
-        "normalized": 0.5673000123351812,
-        "raw_denoised": 85.31270001549274,
-        "white_balanced": 1.0652999626472592,
-        "demosaiced": 53.16260003019124,
-        "color_corrected": 2.3870000150054693,
-        "rgb_denoised": 0.005299923941493034,
-        "exposed": 1.4763000654056668,
-        "tone_mapped": 6.654299912042916,
-        "sharpened": 0.005600042641162872,
-        "output": 22.698399960063398
+        "normalized": 0.9956000139936805,
+        "raw_denoised": 215.30390006955713,
+        "white_balanced": 2.333299955353141,
+        "demosaiced": 117.94819997157902,
+        "color_corrected": 4.542300011962652,
+        "rgb_denoised": 0.0097999582067132,
+        "exposed": 2.5764000602066517,
+        "tone_mapped": 13.25129996985197,
+        "sharpened": 0.00800006091594696,
+        "output": 38.70349994394928
       }
     },
     {
@@ -1309,16 +1319,16 @@
       "negative_pct": 0.03367845299884659,
       "clipped_high_pct": 0.024554858708189155,
       "timings_ms": {
-        "normalized": 0.7158999796956778,
-        "raw_denoised": 0.46220002695918083,
-        "white_balanced": 1.196600031107664,
-        "demosaiced": 56.30419997032732,
-        "color_corrected": 2.661300008185208,
-        "rgb_denoised": 486.59690003842115,
-        "exposed": 1.7432000022381544,
-        "tone_mapped": 8.120699902065098,
-        "sharpened": 0.006500049494206905,
-        "output": 18.638000008650124
+        "normalized": 0.8070999756455421,
+        "raw_denoised": 0.443900004029274,
+        "white_balanced": 2.189100021496415,
+        "demosaiced": 72.7887999964878,
+        "color_corrected": 5.103199975565076,
+        "rgb_denoised": 573.5261000227183,
+        "exposed": 2.053900039754808,
+        "tone_mapped": 11.129399994388223,
+        "sharpened": 0.004699919372797012,
+        "output": 21.32330008316785
       }
     },
     {
@@ -1331,16 +1341,16 @@
       "negative_pct": 0.013741709919261824,
       "clipped_high_pct": 0.047983347750865046,
       "timings_ms": {
-        "normalized": 0.991599983535707,
-        "raw_denoised": 74.00329993106425,
-        "white_balanced": 0.9351000189781189,
-        "demosaiced": 52.22239997237921,
-        "color_corrected": 2.2646000143140554,
-        "rgb_denoised": 0.004200031980872154,
-        "exposed": 1.4874000335112214,
-        "tone_mapped": 8.029899909161031,
-        "sharpened": 191.0398000618443,
-        "output": 19.972700043581426
+        "normalized": 0.7175999926403165,
+        "raw_denoised": 142.4091000808403,
+        "white_balanced": 1.0685999877750874,
+        "demosaiced": 64.09449991770089,
+        "color_corrected": 2.7781000826507807,
+        "rgb_denoised": 0.006399932317435741,
+        "exposed": 2.6738999877125025,
+        "tone_mapped": 11.662600096315145,
+        "sharpened": 257.085399935022,
+        "output": 23.63010006956756
       }
     },
     {
@@ -1353,16 +1363,16 @@
       "negative_pct": 0.10599138552479816,
       "clipped_high_pct": 0.1578043901384083,
       "timings_ms": {
-        "normalized": 0.4904000088572502,
-        "raw_denoised": 72.7774000260979,
-        "white_balanced": 0.8932999335229397,
-        "demosaiced": 51.31390003953129,
-        "color_corrected": 2.6771000120788813,
-        "rgb_denoised": 0.00700005330145359,
-        "exposed": 1.3506999239325523,
-        "tone_mapped": 6.095699965953827,
-        "sharpened": 179.73700002767146,
-        "output": 18.476700061000884
+        "normalized": 0.553299905732274,
+        "raw_denoised": 125.7279000710696,
+        "white_balanced": 1.3867999659851193,
+        "demosaiced": 60.161300003528595,
+        "color_corrected": 4.532900056801736,
+        "rgb_denoised": 0.010299962013959885,
+        "exposed": 2.0140999695286155,
+        "tone_mapped": 10.303199989721179,
+        "sharpened": 329.5935000060126,
+        "output": 34.07689998857677
       }
     },
     {
@@ -1375,16 +1385,16 @@
       "negative_pct": 4.3320177335640135,
       "clipped_high_pct": 0.0,
       "timings_ms": {
-        "normalized": 0.5358000053092837,
-        "raw_denoised": 0.4287000047042966,
-        "white_balanced": 1.0359999723732471,
-        "demosaiced": 60.023300000466406,
-        "color_corrected": 2.6473000179976225,
-        "rgb_denoised": 0.004100031219422817,
-        "exposed": 1.5080999583005905,
-        "tone_mapped": 7.214099983684719,
-        "sharpened": 0.005200039595365524,
-        "output": 22.55460002925247
+        "normalized": 1.1106999590992928,
+        "raw_denoised": 0.5172999808564782,
+        "white_balanced": 1.6419000457972288,
+        "demosaiced": 83.40820006560534,
+        "color_corrected": 3.505899920128286,
+        "rgb_denoised": 0.009500072337687016,
+        "exposed": 2.186700003221631,
+        "tone_mapped": 9.690799983218312,
+        "sharpened": 0.0069999368861317635,
+        "output": 22.4762000143528
       }
     },
     {
@@ -1397,16 +1407,16 @@
       "negative_pct": 0.5049515210495963,
       "clipped_high_pct": 0.0,
       "timings_ms": {
-        "normalized": 1.0230999905616045,
-        "raw_denoised": 84.63060006033629,
-        "white_balanced": 1.2259000213816762,
-        "demosaiced": 58.65379993338138,
-        "color_corrected": 2.594499965198338,
-        "rgb_denoised": 0.005600042641162872,
-        "exposed": 1.9756000256165862,
-        "tone_mapped": 7.36039993353188,
-        "sharpened": 0.007600057870149612,
-        "output": 21.65550005156547
+        "normalized": 0.7094000466167927,
+        "raw_denoised": 115.11899996548891,
+        "white_balanced": 1.0260000126436353,
+        "demosaiced": 62.13420000858605,
+        "color_corrected": 2.537099993787706,
+        "rgb_denoised": 0.005300040356814861,
+        "exposed": 1.5556999715045094,
+        "tone_mapped": 8.372099953703582,
+        "sharpened": 0.011100084520876408,
+        "output": 21.474999957717955
       }
     },
     {
@@ -1419,16 +1429,16 @@
       "negative_pct": 1.7583756848327567,
       "clipped_high_pct": 0.0,
       "timings_ms": {
-        "normalized": 0.6210000719875097,
-        "raw_denoised": 0.698499963618815,
-        "white_balanced": 1.7065999563783407,
-        "demosaiced": 60.04490004852414,
-        "color_corrected": 2.6627000188454986,
-        "rgb_denoised": 485.0677999202162,
-        "exposed": 1.8690000288188457,
-        "tone_mapped": 7.595899980515242,
-        "sharpened": 0.008200062438845634,
-        "output": 23.45249999780208
+        "normalized": 0.521700014360249,
+        "raw_denoised": 0.3899000585079193,
+        "white_balanced": 0.9680999210104346,
+        "demosaiced": 71.7716000508517,
+        "color_corrected": 3.9705999661237,
+        "rgb_denoised": 473.21019996888936,
+        "exposed": 1.3098000781610608,
+        "tone_mapped": 7.884399965405464,
+        "sharpened": 0.010999967344105244,
+        "output": 19.25480004865676
       }
     },
     {
@@ -1441,16 +1451,16 @@
       "negative_pct": 0.715695285467128,
       "clipped_high_pct": 0.0,
       "timings_ms": {
-        "normalized": 0.5928999744355679,
-        "raw_denoised": 68.67290008813143,
-        "white_balanced": 0.8903999114409089,
-        "demosaiced": 51.54500005301088,
-        "color_corrected": 2.215299988165498,
-        "rgb_denoised": 0.00500003807246685,
-        "exposed": 1.2794999638572335,
-        "tone_mapped": 6.876999977976084,
-        "sharpened": 184.6641000593081,
-        "output": 20.09609993547201
+        "normalized": 0.5149999633431435,
+        "raw_denoised": 72.24040001165122,
+        "white_balanced": 0.8873000042513013,
+        "demosaiced": 50.75950000900775,
+        "color_corrected": 2.4006000021472573,
+        "rgb_denoised": 0.01610000617802143,
+        "exposed": 2.310000010766089,
+        "tone_mapped": 6.425000028684735,
+        "sharpened": 187.7341999206692,
+        "output": 19.05950007494539
       }
     },
     {
@@ -1463,16 +1473,16 @@
       "negative_pct": 0.9998783520761245,
       "clipped_high_pct": 0.0,
       "timings_ms": {
-        "normalized": 0.9506000205874443,
-        "raw_denoised": 80.63109999056906,
-        "white_balanced": 0.9339000098407269,
-        "demosaiced": 54.66440005693585,
-        "color_corrected": 2.4010000051930547,
-        "rgb_denoised": 0.0071999384090304375,
-        "exposed": 1.4526000013574958,
-        "tone_mapped": 6.26409996766597,
-        "sharpened": 194.17650008108467,
-        "output": 22.19259995035827
+        "normalized": 0.5027999868616462,
+        "raw_denoised": 69.77609999012202,
+        "white_balanced": 0.8402999956160784,
+        "demosaiced": 50.07360002491623,
+        "color_corrected": 2.2782000014558434,
+        "rgb_denoised": 0.004799920134246349,
+        "exposed": 1.2768000597134233,
+        "tone_mapped": 6.26269995700568,
+        "sharpened": 195.56959997862577,
+        "output": 17.939000041224062
       }
     },
     {
@@ -1485,16 +1495,16 @@
       "negative_pct": 26.489060697808537,
       "clipped_high_pct": 1.0396392012687428,
       "timings_ms": {
-        "normalized": 0.7657000096514821,
-        "raw_denoised": 0.493300030939281,
-        "white_balanced": 0.8935999358072877,
-        "demosaiced": 49.610699992626905,
-        "color_corrected": 2.7286000549793243,
-        "rgb_denoised": 0.007999944500625134,
-        "exposed": 1.46980001591146,
-        "tone_mapped": 6.472600041888654,
-        "sharpened": 0.004300032742321491,
-        "output": 19.424799946136773
+        "normalized": 0.4909998970106244,
+        "raw_denoised": 0.3690000157803297,
+        "white_balanced": 0.889300019480288,
+        "demosaiced": 49.38690003473312,
+        "color_corrected": 3.767899936065078,
+        "rgb_denoised": 0.009400071576237679,
+        "exposed": 1.4926999574527144,
+        "tone_mapped": 6.301200017333031,
+        "sharpened": 0.005100038833916187,
+        "output": 18.68480001576245
       }
     },
     {
@@ -1507,16 +1517,16 @@
       "negative_pct": 18.959166846885815,
       "clipped_high_pct": 1.0318672505767013,
       "timings_ms": {
-        "normalized": 0.46479993034154177,
-        "raw_denoised": 71.34530006442219,
-        "white_balanced": 0.8857999928295612,
-        "demosaiced": 56.11359991598874,
-        "color_corrected": 2.2242000559344888,
-        "rgb_denoised": 0.004300032742321491,
-        "exposed": 1.37339998036623,
-        "tone_mapped": 6.198699935339391,
-        "sharpened": 0.002900022082030773,
-        "output": 18.446800066158175
+        "normalized": 0.4607000155374408,
+        "raw_denoised": 72.97149999067187,
+        "white_balanced": 0.8996999822556973,
+        "demosaiced": 51.25859996769577,
+        "color_corrected": 2.230800106190145,
+        "rgb_denoised": 0.004699919372797012,
+        "exposed": 1.355100073851645,
+        "tone_mapped": 7.323099998757243,
+        "sharpened": 0.006199930794537067,
+        "output": 18.96590006072074
       }
     },
     {
@@ -1529,16 +1539,16 @@
       "negative_pct": 21.63305579584775,
       "clipped_high_pct": 1.0351337226066897,
       "timings_ms": {
-        "normalized": 0.49729994498193264,
-        "raw_denoised": 0.36860001273453236,
-        "white_balanced": 0.9780999971553683,
-        "demosaiced": 53.58089995570481,
-        "color_corrected": 2.2869000677019358,
-        "rgb_denoised": 413.83229999337345,
-        "exposed": 1.3564999680966139,
-        "tone_mapped": 8.648199960589409,
-        "sharpened": 0.005400041118264198,
-        "output": 18.509199959225953
+        "normalized": 0.5446000723168254,
+        "raw_denoised": 0.3806999884545803,
+        "white_balanced": 0.9525000350549817,
+        "demosaiced": 48.23690000921488,
+        "color_corrected": 2.6052999310195446,
+        "rgb_denoised": 414.04100006911904,
+        "exposed": 1.8900999566540122,
+        "tone_mapped": 6.4836000092327595,
+        "sharpened": 0.0069999368861317635,
+        "output": 18.397900043055415
       }
     },
     {
@@ -1551,16 +1561,16 @@
       "negative_pct": 22.924438617358707,
       "clipped_high_pct": 1.1158944276239908,
       "timings_ms": {
-        "normalized": 0.5889999447390437,
-        "raw_denoised": 91.33580001071095,
-        "white_balanced": 1.0738000273704529,
-        "demosaiced": 58.40939993504435,
-        "color_corrected": 2.482100040651858,
-        "rgb_denoised": 0.005400041118264198,
-        "exposed": 2.4762999964877963,
-        "tone_mapped": 7.469599950127304,
-        "sharpened": 196.1012000683695,
-        "output": 22.202399908564985
+        "normalized": 0.4711000947281718,
+        "raw_denoised": 72.43949989788234,
+        "white_balanced": 0.8548999903723598,
+        "demosaiced": 47.81560006085783,
+        "color_corrected": 2.1298000356182456,
+        "rgb_denoised": 0.005199923180043697,
+        "exposed": 1.3747999910265207,
+        "tone_mapped": 7.714100065641105,
+        "sharpened": 186.93219998385757,
+        "output": 18.689400050789118
       }
     },
     {
@@ -1573,16 +1583,16 @@
       "negative_pct": 26.656664504036907,
       "clipped_high_pct": 1.1956413999423299,
       "timings_ms": {
-        "normalized": 0.7406000513583422,
-        "raw_denoised": 73.28050001524389,
-        "white_balanced": 0.9329000022262335,
-        "demosaiced": 53.001999971456826,
-        "color_corrected": 2.3379999911412597,
-        "rgb_denoised": 0.005400041118264198,
-        "exposed": 1.4405999099835753,
-        "tone_mapped": 7.999900029972196,
-        "sharpened": 212.79330004472286,
-        "output": 22.861599922180176
+        "normalized": 2.0946000004187226,
+        "raw_denoised": 121.47559993900359,
+        "white_balanced": 1.3534000609070063,
+        "demosaiced": 82.60279998648912,
+        "color_corrected": 3.9786999113857746,
+        "rgb_denoised": 0.008400063961744308,
+        "exposed": 2.1947999484837055,
+        "tone_mapped": 10.632600053213537,
+        "sharpened": 268.5830999398604,
+        "output": 26.80540003348142
       }
     },
     {
@@ -1595,16 +1605,16 @@
       "negative_pct": 18.92909277681661,
       "clipped_high_pct": 0.3267598399653979,
       "timings_ms": {
-        "normalized": 0.5376000190153718,
-        "raw_denoised": 0.4338000435382128,
-        "white_balanced": 0.9666000260040164,
-        "demosaiced": 54.53309998847544,
-        "color_corrected": 2.5753999361768365,
-        "rgb_denoised": 0.006200047209858894,
-        "exposed": 1.4318999601528049,
-        "tone_mapped": 7.233100011944771,
-        "sharpened": 0.007600057870149612,
-        "output": 21.886799950152636
+        "normalized": 0.47339999582618475,
+        "raw_denoised": 0.35200000274926424,
+        "white_balanced": 0.8840999798849225,
+        "demosaiced": 77.65470002777874,
+        "color_corrected": 3.7177999038249254,
+        "rgb_denoised": 0.013400102034211159,
+        "exposed": 1.4482999686151743,
+        "tone_mapped": 6.714100018143654,
+        "sharpened": 0.004499917849898338,
+        "output": 28.716000029817224
       }
     },
     {
@@ -1617,16 +1627,16 @@
       "negative_pct": 4.584099264705882,
       "clipped_high_pct": 0.32259227220299885,
       "timings_ms": {
-        "normalized": 0.5764999659731984,
-        "raw_denoised": 81.65850001387298,
-        "white_balanced": 1.0585000272840261,
-        "demosaiced": 60.29329996090382,
-        "color_corrected": 2.9670000076293945,
-        "rgb_denoised": 0.010199961252510548,
-        "exposed": 2.317700069397688,
-        "tone_mapped": 8.340699947439134,
-        "sharpened": 0.007400056347250938,
-        "output": 24.525099899619818
+        "normalized": 1.070300000719726,
+        "raw_denoised": 122.96279997099191,
+        "white_balanced": 1.3310000067576766,
+        "demosaiced": 67.81529996078461,
+        "color_corrected": 2.3614000529050827,
+        "rgb_denoised": 0.005900044925510883,
+        "exposed": 1.4423999236896634,
+        "tone_mapped": 11.817599995993078,
+        "sharpened": 0.007100054062902927,
+        "output": 29.8602000111714
       }
     },
     {
@@ -1639,16 +1649,16 @@
       "negative_pct": 9.741408052191465,
       "clipped_high_pct": 0.3270977508650519,
       "timings_ms": {
-        "normalized": 0.5807999987155199,
-        "raw_denoised": 0.4455000162124634,
-        "white_balanced": 1.0831999825313687,
-        "demosaiced": 57.86269996315241,
-        "color_corrected": 2.7494000969454646,
-        "rgb_denoised": 521.3008999126032,
-        "exposed": 1.6783000901341438,
-        "tone_mapped": 7.703399984166026,
-        "sharpened": 0.011399970389902592,
-        "output": 23.55569996871054
+        "normalized": 0.4556999774649739,
+        "raw_denoised": 0.3461999585852027,
+        "white_balanced": 0.8588000200688839,
+        "demosaiced": 53.13630006276071,
+        "color_corrected": 3.032399923540652,
+        "rgb_denoised": 474.16640003211796,
+        "exposed": 5.585100036114454,
+        "tone_mapped": 12.361099943518639,
+        "sharpened": 0.006300047971308231,
+        "output": 19.188600010238588
       }
     },
     {
@@ -1661,16 +1671,16 @@
       "negative_pct": 5.85430633650519,
       "clipped_high_pct": 0.3505262399077278,
       "timings_ms": {
-        "normalized": 0.6121000042185187,
-        "raw_denoised": 88.31810008268803,
-        "white_balanced": 0.9571999544277787,
-        "demosaiced": 59.16459998115897,
-        "color_corrected": 2.5600000517442822,
-        "rgb_denoised": 0.004599918611347675,
-        "exposed": 1.4413000317290425,
-        "tone_mapped": 8.139000041410327,
-        "sharpened": 235.59009993914515,
-        "output": 23.12190004158765
+        "normalized": 0.6348000606521964,
+        "raw_denoised": 88.61760003492236,
+        "white_balanced": 0.8544999873265624,
+        "demosaiced": 56.729799951426685,
+        "color_corrected": 2.215299988165498,
+        "rgb_denoised": 0.004500034265220165,
+        "exposed": 1.3321000151336193,
+        "tone_mapped": 7.836199947632849,
+        "sharpened": 234.26190007012337,
+        "output": 21.070699905976653
       }
     },
     {
@@ -1683,16 +1693,16 @@
       "negative_pct": 7.397320141291811,
       "clipped_high_pct": 0.3809382208765859,
       "timings_ms": {
-        "normalized": 0.6229000864550471,
-        "raw_denoised": 72.52709998283535,
-        "white_balanced": 0.8135999087244272,
-        "demosaiced": 50.80250010360032,
-        "color_corrected": 2.404599916189909,
-        "rgb_denoised": 0.005800044164061546,
-        "exposed": 1.4592999359592795,
-        "tone_mapped": 7.523400010541081,
-        "sharpened": 187.08619999233633,
-        "output": 18.852800014428794
+        "normalized": 0.767699908465147,
+        "raw_denoised": 94.5208000484854,
+        "white_balanced": 1.06669997330755,
+        "demosaiced": 47.30450001079589,
+        "color_corrected": 4.014200065284967,
+        "rgb_denoised": 0.009699957445263863,
+        "exposed": 2.24459997843951,
+        "tone_mapped": 9.691799990832806,
+        "sharpened": 250.45090005733073,
+        "output": 29.803499928675592
       }
     },
     {
@@ -1705,16 +1715,16 @@
       "negative_pct": 6.444073493367935,
       "clipped_high_pct": 0.9916558535178777,
       "timings_ms": {
-        "normalized": 0.9993999265134335,
-        "raw_denoised": 0.6142000202089548,
-        "white_balanced": 1.1641000164672732,
-        "demosaiced": 53.594599943608046,
-        "color_corrected": 2.326900023035705,
-        "rgb_denoised": 0.006100046448409557,
-        "exposed": 1.4365999959409237,
-        "tone_mapped": 7.997400010935962,
-        "sharpened": 0.01079996582120657,
-        "output": 20.753400051034987
+        "normalized": 0.49359991680830717,
+        "raw_denoised": 0.37240004166960716,
+        "white_balanced": 0.939000048674643,
+        "demosaiced": 59.52829995658249,
+        "color_corrected": 3.639000002294779,
+        "rgb_denoised": 0.021600048057734966,
+        "exposed": 2.4776000063866377,
+        "tone_mapped": 11.581199942156672,
+        "sharpened": 0.007900060154497623,
+        "output": 23.445399943739176
       }
     },
     {
@@ -1727,16 +1737,16 @@
       "negative_pct": 0.266048514994233,
       "clipped_high_pct": 0.9880514705882353,
       "timings_ms": {
-        "normalized": 0.6305000279098749,
-        "raw_denoised": 99.09250005148351,
-        "white_balanced": 1.155699952505529,
-        "demosaiced": 63.93020006362349,
-        "color_corrected": 2.946699969470501,
-        "rgb_denoised": 0.0068999361246824265,
-        "exposed": 1.6199999954551458,
-        "tone_mapped": 7.779100094921887,
-        "sharpened": 0.008899951353669167,
-        "output": 24.515400058589876
+        "normalized": 0.6174999289214611,
+        "raw_denoised": 74.66260006185621,
+        "white_balanced": 0.8093999931588769,
+        "demosaiced": 47.21739992965013,
+        "color_corrected": 2.1913000382483006,
+        "rgb_denoised": 0.004500034265220165,
+        "exposed": 1.3105999678373337,
+        "tone_mapped": 7.931099971756339,
+        "sharpened": 0.005700043402612209,
+        "output": 18.15369992982596
       }
     },
     {
@@ -1749,16 +1759,16 @@
       "negative_pct": 1.6007965686274508,
       "clipped_high_pct": 0.9898536620530566,
       "timings_ms": {
-        "normalized": 0.6129998946562409,
-        "raw_denoised": 0.46980008482933044,
-        "white_balanced": 1.0563000105321407,
-        "demosaiced": 65.07549993693829,
-        "color_corrected": 3.2504000701010227,
-        "rgb_denoised": 641.2838998949155,
-        "exposed": 2.0458000944927335,
-        "tone_mapped": 9.105099947191775,
-        "sharpened": 0.022500054910779,
-        "output": 27.393699972890317
+        "normalized": 0.4705999745056033,
+        "raw_denoised": 0.3629999700933695,
+        "white_balanced": 0.949900015257299,
+        "demosaiced": 65.11019996833056,
+        "color_corrected": 3.4446000354364514,
+        "rgb_denoised": 447.17810000292957,
+        "exposed": 1.5028000343590975,
+        "tone_mapped": 6.0538999969139695,
+        "sharpened": 0.003400025889277458,
+        "output": 20.256099989637733
       }
     },
     {
@@ -1771,16 +1781,16 @@
       "negative_pct": 0.4576439950980392,
       "clipped_high_pct": 1.0212793757208765,
       "timings_ms": {
-        "normalized": 0.824799994006753,
-        "raw_denoised": 85.11590003035963,
-        "white_balanced": 0.9528999216854572,
-        "demosaiced": 54.10540010780096,
-        "color_corrected": 2.409699955023825,
-        "rgb_denoised": 0.005700043402612209,
-        "exposed": 1.5072999522089958,
-        "tone_mapped": 8.613200043328106,
-        "sharpened": 204.493899946101,
-        "output": 22.189600043930113
+        "normalized": 0.5869000451639295,
+        "raw_denoised": 96.37479996308684,
+        "white_balanced": 1.06969999615103,
+        "demosaiced": 54.15610002819449,
+        "color_corrected": 2.211199956946075,
+        "rgb_denoised": 0.006900052540004253,
+        "exposed": 1.3844999484717846,
+        "tone_mapped": 8.521300042048097,
+        "sharpened": 204.59129998926073,
+        "output": 18.747700029052794
       }
     },
     {
@@ -1793,16 +1803,16 @@
       "negative_pct": 0.7972444492502885,
       "clipped_high_pct": 1.0598012182814303,
       "timings_ms": {
-        "normalized": 0.9652000153437257,
-        "raw_denoised": 113.8988999882713,
-        "white_balanced": 1.3640000252053142,
-        "demosaiced": 77.9766000341624,
-        "color_corrected": 3.0900000128895044,
-        "rgb_denoised": 0.005299923941493034,
-        "exposed": 1.8902000738307834,
-        "tone_mapped": 9.548499947413802,
-        "sharpened": 300.23240006994456,
-        "output": 35.14629998244345
+        "normalized": 0.4852000856772065,
+        "raw_denoised": 66.52659992687404,
+        "white_balanced": 0.9843000443652272,
+        "demosaiced": 48.98229998070747,
+        "color_corrected": 2.183099975809455,
+        "rgb_denoised": 0.005100038833916187,
+        "exposed": 1.3134999899193645,
+        "tone_mapped": 7.32810003682971,
+        "sharpened": 187.48949992004782,
+        "output": 20.73380001820624
       }
     }
   ],
@@ -1853,5 +1863,5 @@
       "srgb_ssim": 0.5805893859593028
     }
   ],
-  "elapsed_s": 131.4785713000456
+  "elapsed_s": 142.89589360007085
 }

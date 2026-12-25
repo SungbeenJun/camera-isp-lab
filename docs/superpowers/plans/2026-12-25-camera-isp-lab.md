@@ -32,41 +32,41 @@
 
 **Files:** `pyproject.toml`, `src/isp_lab/core.py`, `src/isp_lab/metrics.py`, `tests/test_core.py`, `tests/test_metrics.py`.
 **Interfaces:** `default_config() -> dict`; `process(raw, metadata, config=None) -> dict` with `stages`, `rgb`, `stats`, `timings`; `demosaic(raw, pattern, method)`; `psnr(candidate, reference, data_range=1.0)`.
-- [ ] Write analytical tests: all CFA patterns, sampled values preserved, constant reconstruction, signed black subtraction, normalized bypass, identity CCM, transfer endpoints, filter invariants, bad configuration, identical PSNR represented without JSON infinity.
-- [ ] Run `python -m pytest tests/test_core.py tests/test_metrics.py -q`; confirm missing module failure.
-- [ ] Implement Bayer indexing, bilinear/MHC, same-site RAW denoise and RGB placement, white balance, CCM, rendering, sharpening, validated configuration, metrics.
-- [ ] Run the same tests; require all pass and no unexplained warnings.
-- [ ] Commit numerical core and its tests.
+- [x] Write analytical tests: all CFA patterns, sampled values preserved, constant reconstruction, signed black subtraction, normalized bypass, identity CCM, transfer endpoints, filter invariants, bad configuration, identical PSNR represented without JSON infinity.
+- [x] Run `python -m pytest tests/test_core.py tests/test_metrics.py -q`; confirm missing module failure.
+- [x] Implement Bayer indexing, bilinear/MHC, same-site RAW denoise and RGB placement, white balance, CCM, rendering, sharpening, validated configuration, metrics.
+- [x] Run the same tests; require all pass and no unexplained warnings.
+- [x] Commit numerical core and its tests.
 
 ### Task 2: Real data and reproducible native interface
 
 **Files:** `src/isp_lab/data.py`, `src/isp_lab/cli.py`, `scripts/acquire_data.py`, `data/manifest.json`, `tests/test_data.py`, `tests/test_cli.py`.
 **Interfaces:** `read_bundle(path) -> (array, metadata)`; `write_bundle(path, array, metadata)`; native `prepare`, `run`, `data fetch` commands; JSON metadata plus little-endian raw array payload.
-- [ ] Write tests for lossless round-trip, dtype/domain validation, crop-phase handling, missing metadata, output collision and CLI artifacts; confirm failure before implementation.
-- [ ] Acquire rawpy in a local environment and bounded licensed real camera samples; inspect decoded dimensions, CFA and color metadata. Fetch a bounded paired SIDD subset with actual notices.
-- [ ] Prepare representative 512-pixel crops with filtering context and source attribution; retain originals outside Git. Derive documented camera-to-output matrices and inspect actual rendered previews.
-- [ ] Implement native adapters, manifest-driven downloads/checksums, bundle I/O, CLI validation and output artifacts.
-- [ ] Run data/CLI tests and a full real-data CLI run; commit code/manifests/permitted small bundles.
+- [x] Write tests for lossless round-trip, dtype/domain validation, crop-phase handling, missing metadata, output collision and CLI artifacts; confirm failure before implementation.
+- [x] Acquire rawpy in a local environment and bounded licensed real camera samples; inspect decoded dimensions, CFA and color metadata. Fetch a bounded paired SIDD subset with actual notices.
+- [x] Prepare representative 512-pixel crops with filtering context and source attribution; retain originals outside Git. Derive documented camera-to-output matrices and inspect actual rendered previews.
+- [x] Implement native adapters, manifest-driven downloads/checksums, bundle I/O, CLI validation and output artifacts.
+- [x] Run data/CLI tests and a full real-data CLI run; commit code/manifests/permitted small bundles.
 
 ### Task 3: Interactive public tuning workbench
 
 **Files:** `web/index.html`, `web/styles.css`, `web/app.js`, `web/worker.js`, `web/state.js`, `tests/web-state.test.mjs`, `scripts/build_site.py`.
 **Interfaces:** worker messages `{id, sample, config}` return stage displays, final RGB bytes, statistics and timings; monotonically increasing request IDs. State logic imports/exports the same config schema.
-- [ ] Test latest-request handling, A/B snapshots and configuration round-trip in Node before implementing state logic.
-- [ ] Build a responsive scientific workbench with source/sample metadata, slider/numeric controls, stage selection, A/B wipe and linked zoom, histograms, pixel readout, saved settings, PNG export and accessible errors/loading states.
-- [ ] Use the exact Python core in a pinned Pyodide worker; recompute actual Bayer crops and cache sample loading. Bound pending work to the newest request.
-- [ ] Build static output, serve it, and verify sliders alter the rendered pixels; verify reset, A/B, sample change, configuration import/export, stale-result behavior and native/browser parity.
-- [ ] Commit UI, worker, build tool and verification evidence.
+- [x] Test latest-request handling, A/B snapshots and configuration round-trip in Node before implementing state logic.
+- [x] Build a responsive scientific workbench with source/sample metadata, slider/numeric controls, stage selection, A/B wipe and linked zoom, histograms, pixel readout, saved settings, PNG export and accessible errors/loading states.
+- [x] Use the exact Python core in a pinned Pyodide worker; recompute actual Bayer crops and cache sample loading. Bound pending work to the newest request.
+- [x] Build static output, serve it, and verify sliders alter the rendered pixels; verify reset, A/B, sample change, configuration import/export, stale-result behavior and native/browser parity.
+- [x] Commit UI, worker, build tool and verification evidence.
 
 ### Task 4: Studies, learning material and portfolio reports
 
 **Files:** `src/isp_lab/experiments.py`, `experiments/*.json`, `scripts/run_studies.py`, `docs/experiments/*.md`, `docs/learning.md`, `docs/methods.md`, `README.md`, `tests/test_experiments.py`.
 **Interfaces:** versioned experiment configurations and `results.json` with per-scene values, fixed evaluation settings, provenance, timing context and source revision.
-- [ ] Write tests preventing overlapping physical scenes, candidate-dependent reference rendering, and mismatched metric domains; confirm failure.
-- [ ] Implement and run shadow/color sensitivity, demosaicing comparison, paired denoising and stage-order/sharpening studies. Keep tuning decisions separate from held-out evaluation.
-- [ ] Generate actual figures/crops and publish measured values, including regressions. Explain missing evidence without inventing it.
-- [ ] Write learning exercises, equations/assumptions, algorithm sources, interpretation prompts and interview walkthrough; link from the live lab.
-- [ ] Run tests and reproducibility checks; commit reports and compact evidence.
+- [x] Write tests preventing overlapping physical scenes, candidate-dependent reference rendering, and mismatched metric domains; confirm failure.
+- [x] Implement and run shadow/color sensitivity, demosaicing comparison, paired denoising and stage-order/sharpening studies. Keep tuning decisions separate from held-out evaluation.
+- [x] Generate actual figures/crops and publish measured values, including regressions. Explain missing evidence without inventing it.
+- [x] Write learning exercises, equations/assumptions, algorithm sources, interpretation prompts and interview walkthrough; link from the live lab.
+- [x] Run tests and reproducibility checks; commit reports and compact evidence.
 
 ### Task 5: Validation, review and publication
 
